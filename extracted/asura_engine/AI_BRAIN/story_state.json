@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 8,
+  "next_episode_number": 9,
   "world_state": {
-    "current_location": "Portal Ring Dais, Cartel Archive Vault, The Silt Docks, Vaelen",
-    "portal_status": "Auxiliary gate activated but bifurcated and unstable; displaying a mixed reality of Chicago and Vaelen",
-    "environmental_features": "Shattered glass ceiling dome, descending Siphon Weaver needle drone, stasis tanks containing Earth rift debris, roaring dimensional vortex"
+    "current_location": "Alleyway Junction, Chicago / Silt Outskirts Borderland",
+    "portal_status": "The auxiliary gate has fused into a permanent hybrid borderland zone between Earth and Vaelen",
+    "environmental_features": "Hybrid architecture combining modern Chicago brick buildings with Vaelen crystalline flora, split sky showing both rain clouds and a violet nebula"
   },
   "characters": [
     {
@@ -80,34 +80,53 @@
     }
   ],
   "open_mysteries": [
-    "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment?",
-    "Who are the Siphon Weavers and why are they actively tracking and destroying dimensional rifts?",
-    "Why is the auxiliary portal bifurcated between rainy Chicago and Vaelen?",
-    "How long has the Dredge Cartel been secretly hoarding Earth artifacts in stasis?"
+    {
+      "mystery_id": "m1",
+      "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment?"
+    },
+    {
+      "mystery_id": "m2",
+      "description": "Who are the Siphon Weavers and why are they actively tracking and destroying dimensional rifts?"
+    },
+    {
+      "mystery_id": "m3",
+      "description": "How did the Cartel's vault collapse create a permanent hybridized borderland zone between Earth and Vaelen?"
+    },
+    {
+      "mystery_id": "m4",
+      "description": "What lurks within the hybrid borderland streets, and are other Cartel units trapped here too?"
+    }
   ],
   "important_events": [
-    "Kaelen used her induction gauntlet to bypass the pneumatic blast door of the Cartel Archive Annex.",
-    "The party discovered the Cartel's secret stash of Earth relics suspended in stasis pods, including a Chicago subway gate.",
-    "Kaelen immobilized Cartel Archivist Selas before he could trigger the vault's blast doors.",
-    "Orin engaged the auxiliary portal using his brass astrolabe, sparking an unstable bifurcated gate.",
-    "A Siphon Weaver drone detected the portal ignition and shattered the vault's glass dome to attack."
+    {
+      "event_id": "e1",
+      "description": "Kaelen's grapple caused the Siphon Weaver drone to crash into stasis tanks, triggering a massive spatial shockwave."
+    },
+    {
+      "event_id": "e2",
+      "description": "The unstable portal vortex expanded and sucked Leo, Mira, Orin, and Kaelen through an interdimensional conduit."
+    },
+    {
+      "event_id": "e3",
+      "description": "The group crash-landed in a strange hybridized borderland alleyway where Chicago and Vaelen are physically fused."
+    }
   ],
   "continuity_rules": [
     "Keep recurring character identities and visual traits consistent.",
     "Invent new characters, places and plotlines when narratively useful.",
     "Maintain cause and effect across episodes.",
-    "The Chicago anchor is destroyed; auxiliary crossings are unstable and risk interdimensional overlap."
+    "The Chicago anchor is destroyed; the party is now stranded in a fused hybrid borderland."
   ],
   "recent_episode_summaries": [
-    "Episode 5: Leo, Mira, Orin, and Kaelen board a rusted transit car to cross a subterranean chasm in Vaelen, surviving a silt-shark attack and crash-landing at the Silt Docks.",
-    "Episode 6: Leo, Mira, Orin, and Kaelen evade Dredge Cartel enforcer Varn at the Silt Docks using a crane distraction and Kaelen's magnetic grapple, escaping to the upper catwalks where Orin's astrolabe detects an auxiliary portal frequency.",
-    "Episode 7: Infiltrating the Cartel Archive Vault, Leo and the group discover hoarded Earth relics. Kaelen restrains Archivist Selas while Orin ignites the auxiliary portal ring, only for an unstable bifurcated rift to open just as a Siphon Weaver drone smashes through the ceiling dome.",
-    "Episode 7: Pursuing the harmonic frequency detected from the Silt Docks catwalks, Leo and his companions breach the Cartel's fortified archive annex and discover decades of salvaged Earth relics preserved in stasis pods. After neutralizing Archivist Selas, Orin uses his astrolabe to ignite an auxiliary portal, but the gate destabilizes into a bifurcated spatial tear between Chicago and Vaelen just as a predatory Siphon Weaver drone shatters the ceiling dome overhead, forcing an immediate blind leap into the unknown."
+    "Episode 6: Leo and companions evade Varn at the Silt Docks and escape to the upper catwalks where Orin's astrolabe detects an auxiliary portal frequency.",
+    "Episode 7: Infiltrating the Cartel Archive Vault, Leo and the group discover hoarded Earth relics. Kaelen restrains Archivist Selas while Orin ignites the auxiliary portal, only for an unstable bifurcated rift to open just as a Siphon Weaver drone smashes through the ceiling dome.",
+    "Episode 8: Kaelen's grapple downs the Siphon Weaver into stasis tanks, triggering a catastrophic vault explosion that sucks Leo, Mira, Orin, and Kaelen through an interdimensional vortex into a newly formed hybrid borderland fusing Chicago and Vaelen.",
+    "Episode 8: Leo, Mira, Orin, and Kaelen fight to survive a catastrophic spatial collapse when a Siphon Weaver drone crashes into stasis tanks inside the Cartel archive vault. The resulting explosion triggers an unstable dimensional vortex that sucks the companions through an interdimensional conduit. They crash-land in a strange, newly formed hybrid borderland where modern Chicago architecture and Vaelen's crystalline wilderness are physically fused together, stranding them in a volatile zone between worlds."
   ],
-  "last_episode_title": "The Vault of Echoes",
-  "last_updated_utc": "2026-11-28T15:57:14.707359+00:00",
+  "last_episode_title": "Bifurcated Fall",
+  "last_updated_utc": "2026-11-29T15:48:29.468367+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,
-  "last_episode_generation_model": "gemini-3.8-flash"
+  "last_episode_generation_model": "gemini-3.5-flash-lite"
 }

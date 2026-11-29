@@ -1,0 +1,199 @@
+{
+  "series": "THE OTHER SIDE",
+  "episode": 8,
+  "title": "Bifurcated Fall",
+  "character_reference_notes": [
+    {
+      "name": "Leo",
+      "age": 24,
+      "appearance": "Messy dark hair, expressive eyes, athletic build",
+      "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+      "voice": "Casual, grounded, increasingly bewildered",
+      "personality": "Inquisitive, reluctant hero, quick to react",
+      "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Mira",
+      "age": 26,
+      "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+      "clothing": "Teal trench coat over practical urban wear",
+      "voice": "Analytical, sharp, knowledgeable",
+      "personality": "Cautious scholar, resourceful, protective",
+      "distinctive_prop": "Leather-bound archive notebook",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Orin",
+      "age": 40,
+      "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+      "clothing": "Heavy leather traveler's cloak, reinforced boots",
+      "voice": "Gravelly, urgent, authoritative",
+      "personality": "Pragmatic survivalist, secretive, mission-driven",
+      "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Kaelen",
+      "age": 22,
+      "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+      "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+      "voice": "Brisk, irreverent, sharp-tongued",
+      "personality": "Street-smart scavenger, opportunistic, cautious ally",
+      "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+      "first_seen_episode": 3
+    },
+    {
+      "name": "A small",
+      "first_seen_episode": 5,
+      "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+    },
+    {
+      "name": "Varn",
+      "age": 45,
+      "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+      "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+      "voice": "Gruff, commanding, menacing",
+      "personality": "Ruthless enforcer, territorial, greedy",
+      "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+      "first_seen_episode": 6
+    },
+    {
+      "name": "Archivist Selas",
+      "age": 62,
+      "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+      "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+      "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+      "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+      "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+      "first_seen_episode": 7
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Portal Ring Dais, Cartel Archive Vault, The Silt Docks, Vaelen",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen",
+        "Archivist Selas"
+      ],
+      "action": "A massive Siphon Weaver needle drone slams through the shattered glass ceiling dome, firing a piercing blue resonance beam toward the unstable portal ring. Leo grabs Mira and dives sideways across the stone dais to avoid the searing energy blast, while Archivist Selas struggles against his motorized brass lumbar spine harness restraints in the background.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Get down! That thing is going to blow the whole vault!"
+        },
+        {
+          "character": "Mira",
+          "line": "The portal's feedback loop is destabilizing! If that beam hits the core, Chicago and Vaelen will collapse together!"
+        }
+      ],
+      "camera": "Dynamic low-angle tracking shot panning rapidly from the descending drone to the diving characters, emphasizing height and imminent danger.",
+      "visual_prompt": "Cinematic 3D animation style. Leo (24, messy dark hair, worn gray hoodie) and Mira (26, amber eyes, teal trench coat) diving across a stone portal ring dais as a towering robotic Siphon Weaver needle drone fires a bright blue energy beam through a shattered glass dome. Debris and stasis tanks in the background glow with harsh neon and magical light. Volumetric dust, high contrast, dramatic shadows. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Deafening mechanical screeching, glass shattering, deep resonant hum of an unstable dimensional portal, and sharp energy beam whines.",
+      "continuity_notes": "Maintains the immediate crisis from Episode 7's cliffhanger. All characters present in the vault."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 6,
+      "location": "Portal Ring Dais, Cartel Archive Vault, The Silt Docks, Vaelen",
+      "characters": [
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Orin furiously cranks his brass astrolabe, trying to force the bifurcated portal to stabilize, while Kaelen fires her magnetic grapple gauntlet at the descending Siphon Weaver drone to yank its targeting sensor off-axis.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "The tether won't hold! Kaelen, buy us three seconds!"
+        },
+        {
+          "character": "Kaelen",
+          "line": "Hook locked! Let's see how much your tin can likes a magnetic gut-punch!"
+        }
+      ],
+      "camera": "Medium close-up on Orin's weathered face illuminated by the golden glow of the astrolabe, cutting quickly to Kaelen's determined expression as her grapple fires.",
+      "visual_prompt": "Cinematic 3D animation style. Orin (40, silver hair, heavy leather traveler's cloak) spinning a glowing brass astrolabe. Next to him, Kaelen (22, copper skin, flight goggles, chitin-plated duster) aiming her magnetic grapple gauntlet with bright green induction coils sparking. Background features the swirling bifurcated portal showing rainy Chicago streets mixed with Vaelen's rocky spires. Rich textures, cinematic lighting. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Mechanical whirring of the astrolabe, pneumatic snap of the grapple cable, and heavy electrical buzzing.",
+      "continuity_notes": "Orin's astrolabe and Kaelen's grapple gauntlet remain central to the action."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Portal Ring Dais, Cartel Archive Vault, The Silt Docks, Vaelen",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Kaelen's grapple overloads the Siphon Weaver's sensor array, causing the drone to spin out of control and crash into a row of stasis tanks. The impact triggers a massive spatial shockwave that violently forces the unstable portal ring to expand, swallowing the entire center of the dais and pulling Leo and his companions toward the threshold.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The vortex threshold is breaking containment! Hold onto anything anchored to the floor!"
+        },
+        {
+          "character": "Leo",
+          "line": "We're not going to survive this if we stay! We have to jump through!"
+        }
+      ],
+      "camera": "Wider epic shot looking down on the expansive archive dais as the central portal vortex widens, swirling violently with blue and silver light and pulling loose debris inward.",
+      "visual_prompt": "Cinematic 3D animation style. Leo, Mira, Orin, and Kaelen grasping onto stone pillar remnants on the Portal Ring Dais as a massive, swirling dimensional vortex pulls them toward a tearing rift. In the background, the Siphon Weaver drone is half-crushed inside exploding stasis tanks. High-speed particle effects, swirling dust and glass shards, dramatic rim lighting. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Explosive roar of breaking stasis tanks, roaring wind of a dimensional vortex, and shouting voices struggling against the pull.",
+      "continuity_notes": "The portal's expansion forces a desperate transition into the unknown."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 5,
+      "location": "Interdimensional Rift Transition",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "One by one, the four companions are sucked into the dual-reality rift, tumbling weightlessly through a surreal corridor where rain-slicked Chicago skyscrapers bleed into ancient floating Vaelen monoliths.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Stay together! Do not let the current separate us in the fold!"
+        }
+      ],
+      "camera": "Floating first-person perspective spinning through the kaleidoscopic vortex, capturing distorted reflections of both worlds.",
+      "visual_prompt": "Cinematic 3D animation style. Leo, Mira, Orin, and Kaelen tumbling through a luminous interdimensional conduit. The tunnel walls display a fractured montage of Chicago's neon-lit rainy streets and Vaelen's towering stone arches. Surreal lighting, kaleidoscopic colors, high-speed motion blur. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Eerie echoing wind, distorted overlapping audio from both Chicago city streets and Vaelen wilderness, low bass thrum.",
+      "continuity_notes": "Direct consequence of the portal destabilization in the Cartel vault."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 6,
+      "location": "Alleyway Junction, Chicago / Silt Outskirts Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "The group crashes hard onto wet asphalt that instantly transitions into damp soil. Leo stumbles to his feet in a narrow alleyway surrounded by towering brick buildings that hum with an eerie blue aura, realizing they are trapped in a strange hybridized district where neither world is fully real.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Is this... my neighborhood? No, look at the sky. It's both places at once."
+        },
+        {
+          "character": "Mira",
+          "line": "It's not an ordinary rift. The Cartel's archive vault didn't just open a door—it fused the foundations."
+        }
+      ],
+      "camera": "Medium tracking shot circling the group as they pick themselves up from the ground, revealing the bizarre hybrid architecture of the alley.",
+      "visual_prompt": "Cinematic 3D animation style. Leo, Mira, Orin, and Kaelen standing in a gritty alleyway where modern brick Chicago buildings are fused with glowing crystalline Vaelen flora. Wet asphalt reflects a sky split between rainy gray clouds and a violet fantasy nebula. Moody overcast lighting, realistic material textures, subtle lens flare. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Distant siren blending with strange avian calls from Vaelen, pattering rain on asphalt, low atmospheric hum.",
+      "continuity_notes": "Establishes the new mystery setting: a fused borderland between Earth and Vaelen."
+    }
+  ]
+}
