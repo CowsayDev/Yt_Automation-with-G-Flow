@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 9,
+  "next_episode_number": 10,
   "world_state": {
-    "current_location": "Alleyway Junction, Chicago / Silt Outskirts Borderland",
+    "current_location": "Subterranean Transit Platform, Fused Chicago-Vaelen Borderland",
     "portal_status": "The auxiliary gate has fused into a permanent hybrid borderland zone between Earth and Vaelen",
-    "environmental_features": "Hybrid architecture combining modern Chicago brick buildings with Vaelen crystalline flora, split sky showing both rain clouds and a violet nebula"
+    "environmental_features": "Subway tunnels fused with glowing Vaelen crystal veins, bottomless abysses, unstable spatial frequencies"
   },
   "characters": [
     {
@@ -94,7 +94,7 @@
     },
     {
       "mystery_id": "m4",
-      "description": "What lurks within the hybrid borderland streets, and are other Cartel units trapped here too?"
+      "description": "What lurks within the hybrid borderland subterranean tunnels, and can the party escape before the spatial frequencies dissolve them?"
     }
   ],
   "important_events": [
@@ -109,22 +109,26 @@
     {
       "event_id": "e3",
       "description": "The group crash-landed in a strange hybridized borderland alleyway where Chicago and Vaelen are physically fused."
+    },
+    {
+      "event_id": "e4",
+      "description": "Varn tracked the group into the subterranean subway tunnels of the hybrid borderland before being attacked by a Siphon Weaver tentacle."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities and visual traits consistent.",
     "Invent new characters, places and plotlines when narratively useful.",
     "Maintain cause and effect across episodes.",
-    "The Chicago anchor is destroyed; the party is now stranded in a fused hybrid borderland."
+    "The group is stranded in the fused hybrid borderland, hunted by both Cartel enforcers and Siphon Weavers."
   ],
   "recent_episode_summaries": [
-    "Episode 6: Leo and companions evade Varn at the Silt Docks and escape to the upper catwalks where Orin's astrolabe detects an auxiliary portal frequency.",
     "Episode 7: Infiltrating the Cartel Archive Vault, Leo and the group discover hoarded Earth relics. Kaelen restrains Archivist Selas while Orin ignites the auxiliary portal, only for an unstable bifurcated rift to open just as a Siphon Weaver drone smashes through the ceiling dome.",
     "Episode 8: Kaelen's grapple downs the Siphon Weaver into stasis tanks, triggering a catastrophic vault explosion that sucks Leo, Mira, Orin, and Kaelen through an interdimensional vortex into a newly formed hybrid borderland fusing Chicago and Vaelen.",
-    "Episode 8: Leo, Mira, Orin, and Kaelen fight to survive a catastrophic spatial collapse when a Siphon Weaver drone crashes into stasis tanks inside the Cartel archive vault. The resulting explosion triggers an unstable dimensional vortex that sucks the companions through an interdimensional conduit. They crash-land in a strange, newly formed hybrid borderland where modern Chicago architecture and Vaelen's crystalline wilderness are physically fused together, stranding them in a volatile zone between worlds."
+    "Episode 9: Stranded in the hybrid borderland, Leo, Mira, Orin, and Kaelen navigate subterranean subway tunnels in search of a stable exit, only to be ambushed by surviving Cartel enforcer Varn before a Siphon Weaver attack disrupts the confrontation.",
+    "Episode 9: Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels in search of a stable exit. Pursued by surviving Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden attack by a massive Siphon Weaver tentacle drags Varn into the crystal abyss and leaves the survivors stranded on a tilting slab of concrete."
   ],
-  "last_episode_title": "Bifurcated Fall",
-  "last_updated_utc": "2026-11-29T15:48:29.468367+00:00",
+  "last_episode_title": "Fitted Shards",
+  "last_updated_utc": "2026-11-30T19:43:19.060435+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,

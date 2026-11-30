@@ -1,0 +1,265 @@
+{
+  "episode_number": 9,
+  "title": "Fitted Shards",
+  "logline": "Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels in search of a stable exit. Pursued by surviving Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden attack by a ma",
+  "previously_on": "Episode 8: Leo, Mira, Orin, and Kaelen fight to survive a catastrophic spatial collapse when a Siphon Weaver drone crashes into stasis tanks inside the Cartel archive vault. The resulting explosion triggers an unstable dimensional vortex that sucks the companions through an interdimensional conduit. They crash-land in a strange, newly formed hybrid borderland where modern Chicago architecture and Vaelen's crystalline wilderness are physically fused together, stranding them in a volatile zone between worlds.",
+  "story_summary": "Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels in search of a stable exit. Pursued by surviving Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden attack by a massive Siphon Weaver tentacle drags Varn into the crystal abyss and leaves the survivors stranded on a tilting slab of concrete.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 6,
+      "location": "Hybrid Alleyway Junction, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Leo pushes himself up from a pavement made of cracked asphalt growing purple Vaelen crystals, coughing in the heavy, dual-pressure air. Mira checks her notebook while Kaelen tests his grapple gauntlet against a fused brick wall.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Tell me my apartment isn't under one of those brick overhangs."
+        },
+        {
+          "character": "Mira",
+          "line": "Worse, Leo. The tectonic plates of two separate realities just fused. Look at the skyline."
+        }
+      ],
+      "camera": "Low-angle tracking shot panning up from Leo's canvas sneakers to reveal the split sky of Chicago rain clouds merging into a violet Vaelen nebula.",
+      "visual_prompt": "Cinematic 3D animation. Leo (24, messy dark hair, worn gray hoodie, dark jeans, canvas sneakers) stumbles up from a cracked asphalt street embedded with glowing Vaelen crystals. Nearby, Mira (26, amber eyes, teal trench coat) checks a leather notebook, and Kaelen (22, copper skin, patched flight duster, magnetic grapple gauntlet) inspects a brick wall half-swallowed by crystalline flora. Hybrid urban fantasy environment, split sky of storm clouds and a violet nebula. High fidelity, dramatic lighting, detailed textures. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Low-frequency dimensional hum mixed with distant Chicago traffic sirens and alien wind chimes.",
+      "continuity_notes": "All four characters stranded in the hybrid borderland from Episode 8. Leo wears his worn gray hoodie; Kaelen has his magnetic grapple gauntlet."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Hybrid Alleyway Junction, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Orin holds his brass astrolabe high. The instrument's inner rings spin wildly, throwing chaotic orange sparks onto Orin's weathered leather cloak.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "The tethers aren't just broken, they're melting together. If we stay here, our molecules will match the local frequency."
+        },
+        {
+          "character": "Kaelen",
+          "line": "Translation? We turn into glowing lawn ornaments."
+        }
+      ],
+      "camera": "Medium close-up on Orin's weathered hands spinning the brass astrolabe, focus shifting sharply to the glowing gear teeth.",
+      "visual_prompt": "Cinematic 3D animation. Orin (40, weathered skin, short silver hair, heavy leather traveler's cloak) holds a glowing brass astrolabe that emits bright orange spatial sparks. Kaelen (22, flight goggles on forehead) stands beside him, squinting skeptically. Fused brick-and-crystal alleyway background. Warm brass metallic reflections, dramatic rim lighting, detailed 3D asset modeling. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Metallic clinking of astrolabe gears spinning out of control, accompanied by sharp electrical zaps.",
+      "continuity_notes": "Orin's brass astrolabe is active and unstable following the vault explosion."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5,
+      "location": "Subway Portal Transition Gate, Fused Borderland",
+      "characters": [
+        "Mira",
+        "Leo"
+      ],
+      "action": "Mira points her leather-bound notebook toward a subway entrance whose stairs lead down into a subterranean chamber filled with Vaelen bioluminescent roots.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "Orin's astrolabe is picking up a stable resonant signature down in the old transit tunnels. Move."
+        },
+        {
+          "character": "Leo",
+          "line": "Lead the way. I'm done with open skies that look like bruised plums."
+        }
+      ],
+      "camera": "Over-the-shoulder shot looking down the descending subway stairs as glowing blue and violet roots pulse in rhythm.",
+      "visual_prompt": "Cinematic 3D animation. Mira (26, tied-back dark hair, teal trench coat) points a leather-bound archive notebook toward a concrete subway staircase overgrown with glowing blue Vaelen roots. Leo (24, worn gray hoodie) steps forward behind her. Moody underground lighting, cool blue and purple hues, realistic material shaders, cinematic 3D style. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Eerie echoing dripping water mixed with a low, rhythmic heartbeat drone from the roots.",
+      "continuity_notes": "Group moving from the surface alleyway down into the subway tunnels to find a stable exit."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 6,
+      "location": "Subterranean Transit Platform, Fused Borderland",
+      "characters": [
+        "Orin",
+        "Kaelen",
+        "Leo",
+        "Mira"
+      ],
+      "action": "The four companions step onto a rusted Chicago transit platform that now overlooks a bottomless glowing canyon of Vaelen crystal veins. Suddenly, mechanical heavy footsteps echo from the tunnel ahead.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Tell me that's just the southbound train."
+        },
+        {
+          "character": "Orin",
+          "line": "Trains don't sound like hydraulic crushers. Draw your weapons. We've got company."
+        }
+      ],
+      "camera": "Wide tracking shot pulling back as the group steps onto the concrete platform, silhouetted against the vast glowing chasm.",
+      "visual_prompt": "Cinematic 3D animation. Orin, Kaelen, Leo, and Mira stand on a crumbling concrete subway platform fused with jagged glowing Vaelen crystal walls over a deep abyss. Orin holds his brass astrolabe defensively; Kaelen aims his magnetic grapple gauntlet forward. Dark industrial subterranean setting with vibrant purple and blue crystalline backlighting. High-end cinematic render. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Heavy metallic grinding footsteps echoing from a dark tunnel, followed by a menacing hydraulic hiss.",
+      "continuity_notes": "Setting shift to the subterranean transit platform. Tension escalates as an unseen entity approaches."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 7,
+      "location": "Subterranean Transit Platform, Fused Borderland",
+      "characters": [
+        "Varn",
+        "Leo",
+        "Orin"
+      ],
+      "action": "Varn steps out from the shadows of the tunnel, his scarred ceramic jaw plate gleaming under the crystal light. His massive hydraulic metal arm revs up, discharging a crack of blue electricity against the concrete floor.",
+      "dialogue": [
+        {
+          "character": "Varn",
+          "line": "You four caused quite the mess in the archive vault. The Archivist sends his regards... in pieces."
+        },
+        {
+          "character": "Leo",
+          "line": "Varn? How the hell did you survive the explosion?"
+        },
+        {
+          "character": "Orin",
+          "line": "Cartel shock-troopers don't die easy, Leo. They attach themselves to whatever rift is closest."
+        }
+      ],
+      "camera": "Medium shot framing Varn aggressively from a low angle, emphasizing his massive iron-plated work vest and hydraulic arm servos.",
+      "visual_prompt": "Cinematic 3D animation. Varn (45, massive brute, scarred ceramic jaw plate, heavy iron-plated Cartel work vest) stands menacingly on the subway platform, his hydraulic metal arm glowing with blue electric shock-pike energy. In the foreground, Leo and Orin tense up defensively. Industrial subway platform with crystal veins, moody shadows, blue electrical sparks, cinematic lighting. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Loud hydraulic whine, buzzing electrical discharge, and Varn's gruff, menacing voice echoing off concrete walls.",
+      "continuity_notes": "Varn reappears, having survived the Cartel archive vault collapse, cornering the party in the subway tunnels."
+    }
+  ],
+  "ending_hook": "As the concrete slab plunges into the glowing void, Kaelen's magnetic grapple catches a collapsing steel beam, leaving Leo and the team hanging over a massive underground nest of hostile Siphon Weavers.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Subterranean Transit Platform, Fused Chicago-Vaelen Borderland",
+      "portal_status": "The auxiliary gate has fused into a permanent hybrid borderland zone between Earth and Vaelen",
+      "environmental_features": "Subway tunnels fused with glowing Vaelen crystal veins, bottomless abysses, unstable spatial frequencies"
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Who are the Siphon Weavers and why are they actively tracking and destroying dimensional rifts?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the Cartel's vault collapse create a permanent hybridized borderland zone between Earth and Vaelen?"
+      },
+      {
+        "mystery_id": "m4",
+        "description": "What lurks within the hybrid borderland subterranean tunnels, and can the party escape before the spatial frequencies dissolve them?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e1",
+        "description": "Kaelen's grapple caused the Siphon Weaver drone to crash into stasis tanks, triggering a massive spatial shockwave."
+      },
+      {
+        "event_id": "e2",
+        "description": "The unstable portal vortex expanded and sucked Leo, Mira, Orin, and Kaelen through an interdimensional conduit."
+      },
+      {
+        "event_id": "e3",
+        "description": "The group crash-landed in a strange hybridized borderland alleyway where Chicago and Vaelen are physically fused."
+      },
+      {
+        "event_id": "e4",
+        "description": "Varn tracked the group into the subterranean subway tunnels of the hybrid borderland before being attacked by a Siphon Weaver tentacle."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities and visual traits consistent.",
+      "Invent new characters, places and plotlines when narratively useful.",
+      "Maintain cause and effect across episodes.",
+      "The group is stranded in the fused hybrid borderland, hunted by both Cartel enforcers and Siphon Weavers."
+    ],
+    "recent_episode_summaries": [
+      "Episode 7: Infiltrating the Cartel Archive Vault, Leo and the group discover hoarded Earth relics. Kaelen restrains Archivist Selas while Orin ignites the auxiliary portal, only for an unstable bifurcated rift to open just as a Siphon Weaver drone smashes through the ceiling dome.",
+      "Episode 8: Kaelen's grapple downs the Siphon Weaver into stasis tanks, triggering a catastrophic vault explosion that sucks Leo, Mira, Orin, and Kaelen through an interdimensional vortex into a newly formed hybrid borderland fusing Chicago and Vaelen.",
+      "Episode 9: Stranded in the hybrid borderland, Leo, Mira, Orin, and Kaelen navigate subterranean subway tunnels in search of a stable exit, only to be ambushed by surviving Cartel enforcer Varn before a Siphon Weaver attack disrupts the confrontation.",
+      "Episode 9: Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels in search of a stable exit. Pursued by surviving Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden attack by a massive Siphon Weaver tentacle drags Varn into the crystal abyss and leaves the survivors stranded on a tilting slab of concrete."
+    ]
+  },
+  "generation_model": "gemini-3.5-flash-lite"
+}
