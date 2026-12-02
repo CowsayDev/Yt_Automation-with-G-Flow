@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 10,
+  "next_episode_number": 11,
   "world_state": {
-    "current_location": "Subterranean Transit Platform, Fused Chicago-Vaelen Borderland",
+    "current_location": "Hanging Transit Car, Fused Chicago-Vaelen Borderland",
     "portal_status": "The auxiliary gate has fused into a permanent hybrid borderland zone between Earth and Vaelen",
-    "environmental_features": "Subway tunnels fused with glowing Vaelen crystal veins, bottomless abysses, unstable spatial frequencies"
+    "environmental_features": "Subway tunnels fused with glowing Vaelen crystal veins, bottomless abysses, unstable spatial frequencies, dangling transit cars"
   },
   "characters": [
     {
@@ -95,6 +95,10 @@
     {
       "mystery_id": "m4",
       "description": "What lurks within the hybrid borderland subterranean tunnels, and can the party escape before the spatial frequencies dissolve them?"
+    },
+    {
+      "mystery_id": "m5",
+      "description": "Where do the Siphon Weaver scout drones anchor their central spire within the fused borderland zone?"
     }
   ],
   "important_events": [
@@ -112,7 +116,11 @@
     },
     {
       "event_id": "e4",
-      "description": "Varn tracked the group into the subterranean subway tunnels of the hybrid borderland before being attacked by a Siphon Weaver tentacle."
+      "description": "Varn tracked the group into the subterranean subway tunnels before being dragged into the crystal abyss by a Siphon Weaver tentacle."
+    },
+    {
+      "event_id": "e5",
+      "description": "Leo, Mira, Orin, and Kaelen escaped a collapsing transit platform using Kaelen's grapple and took refuge inside a dangling Chicago subway car, only to be cornered by a Siphon Weaver scout drone."
     }
   ],
   "continuity_rules": [
@@ -122,13 +130,13 @@
     "The group is stranded in the fused hybrid borderland, hunted by both Cartel enforcers and Siphon Weavers."
   ],
   "recent_episode_summaries": [
-    "Episode 7: Infiltrating the Cartel Archive Vault, Leo and the group discover hoarded Earth relics. Kaelen restrains Archivist Selas while Orin ignites the auxiliary portal, only for an unstable bifurcated rift to open just as a Siphon Weaver drone smashes through the ceiling dome.",
     "Episode 8: Kaelen's grapple downs the Siphon Weaver into stasis tanks, triggering a catastrophic vault explosion that sucks Leo, Mira, Orin, and Kaelen through an interdimensional vortex into a newly formed hybrid borderland fusing Chicago and Vaelen.",
-    "Episode 9: Stranded in the hybrid borderland, Leo, Mira, Orin, and Kaelen navigate subterranean subway tunnels in search of a stable exit, only to be ambushed by surviving Cartel enforcer Varn before a Siphon Weaver attack disrupts the confrontation.",
-    "Episode 9: Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels in search of a stable exit. Pursued by surviving Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden attack by a massive Siphon Weaver tentacle drags Varn into the crystal abyss and leaves the survivors stranded on a tilting slab of concrete."
+    "Episode 9: Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels. Pursued by Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden Siphon Weaver attack drags Varn into the crystal abyss.",
+    "Episode 10: As the transit platform shatters into the abyss, Kaelen anchors the group with his magnetic grapple, pulling them into a dangling Chicago subway car. Mira and Orin use the brass astrolabe to map the dimensional tethers, discovering a Siphon Weaver scout drone landing on the car's roof.",
+    "Episode 10: Following Varn's disappearance into the crystal abyss, Leo, Mira, Orin, and Kaelen scramble to survive a collapsing subterranean transit platform in the fused Chicago-Vaelen borderland. Using a high-tensile magnetic grapple, Kaelen pulls the group into a dangling, rusted El car suspended over the void. Inside, Mira and Orin consult an astrolabe and notebook to trace the spatial anomaly back to a Siphon Weaver central spire, only for a menacing organic scout drone to land on their roof, setting up an imminent, high-stakes confrontation."
   ],
-  "last_episode_title": "Fitted Shards",
-  "last_updated_utc": "2026-11-30T19:43:19.060435+00:00",
+  "last_episode_title": "Resonant Fracture",
+  "last_updated_utc": "2026-12-02T03:23:12.336748+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,

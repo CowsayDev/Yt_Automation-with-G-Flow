@@ -1,0 +1,198 @@
+{
+  "series": "THE OTHER SIDE",
+  "episode": 10,
+  "title": "Resonant Fracture",
+  "character_reference_notes": [
+    {
+      "name": "Leo",
+      "age": 24,
+      "appearance": "Messy dark hair, expressive eyes, athletic build",
+      "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+      "voice": "Casual, grounded, increasingly bewildered",
+      "personality": "Inquisitive, reluctant hero, quick to react",
+      "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Mira",
+      "age": 26,
+      "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+      "clothing": "Teal trench coat over practical urban wear",
+      "voice": "Analytical, sharp, knowledgeable",
+      "personality": "Cautious scholar, resourceful, protective",
+      "distinctive_prop": "Leather-bound archive notebook",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Orin",
+      "age": 40,
+      "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+      "clothing": "Heavy leather traveler's cloak, reinforced boots",
+      "voice": "Gravelly, urgent, authoritative",
+      "personality": "Pragmatic survivalist, secretive, mission-driven",
+      "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Kaelen",
+      "age": 22,
+      "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+      "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+      "voice": "Brisk, irreverent, sharp-tongued",
+      "personality": "Street-smart scavenger, opportunistic, cautious ally",
+      "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+      "first_seen_episode": 3
+    },
+    {
+      "name": "A small",
+      "first_seen_episode": 5,
+      "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+    },
+    {
+      "name": "Varn",
+      "age": 45,
+      "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+      "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+      "voice": "Gruff, commanding, menacing",
+      "personality": "Ruthless enforcer, territorial, greedy",
+      "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+      "first_seen_episode": 6
+    },
+    {
+      "name": "Archivist Selas",
+      "age": 62,
+      "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+      "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+      "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+      "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+      "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+      "first_seen_episode": 7
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 8,
+      "location": "Subterranean Transit Platform, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "The tilting concrete transit slab groans and shatters further, sending rubble tumbling into the bottomless crystal abyss. Leo pulls Mira back from the precipice while Orin anchors his brass astrolabe into a protruding steel rebar column to steady their footing.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Watch your step! The whole platform is breaking apart!"
+        },
+        {
+          "character": "Mira",
+          "line": "The spatial frequency isn't stabilizing. It's accelerating."
+        }
+      ],
+      "camera": "Dynamic low-angle tracking shot, starting on falling debris and rising to capture the panicked group clinging to the tilting slab.",
+      "visual_prompt": "Cinematic 3D animation style. Subject: Leo (24, messy dark hair, worn gray hoodie, dark jeans) pulling Mira (26, sharp amber eyes, teal trench coat) away from a crumbling edge. Environment: A shattered underground subway platform fused with glowing purple Vaelen crystals and plunging into a bottomless dark abyss. Lighting: Harsh blue crystal glow from below casting dramatic highlights and deep shadows. Composition: High contrast, diagonal composition emphasizing instability and vertigo. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Deafening sound of cracking concrete, echoing abyss winds, metallic groans, and urgent dialogue.",
+      "continuity_notes": "Direct continuation of Episode 9 ending. The platform is actively breaking apart after Varn's disappearance."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Subterranean Transit Platform, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Kaelen",
+        "Orin"
+      ],
+      "action": "Kaelen fires his magnetic grapple gauntlet across the chasm, anchoring the high-tensile cable to a rusted Chicago subway car dangling upside down in mid-air.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "I've got a line on that dangling El car! Grab on before this slab drops!"
+        },
+        {
+          "character": "Orin",
+          "line": "Move! Now!"
+        }
+      ],
+      "camera": "Over-the-shoulder medium shot tracking Kaelen's arm as the green induction coils flash and fire the steel cable into the distance.",
+      "visual_prompt": "Cinematic 3D animation style. Subject: Kaelen (22, copper skin, brass flight goggles, patched chitin flight duster) firing his magnetic grapple gauntlet with glowing green coils. Environment: Crumbling concrete platform overlooking a vast crystalline chasm with a dangling rusted Chicago transit car across the gap. Lighting: Pulsing green light from the gauntlet contrasting with cold subterranean blue tones. Composition: Action-oriented foreground focus on the gauntlet mechanism. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "High-pitched mechanical zip of the grapple firing, loud metallic clunk as the magnetic clamp secures.",
+      "continuity_notes": "Kaelen uses his established distinctive prop to create an escape route."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "location": "Hanging Transit Car, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "One by one, the group slides across the taut grapple cable. Leo helps Mira through the shattered window of the dangling subway car, followed quickly by Orin and Kaelen as the concrete platform behind them completely collapses into the void.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Got you! Pull yourself up!"
+        },
+        {
+          "character": "Mira",
+          "line": "We're inside, but look at the ceiling above us."
+        }
+      ],
+      "camera": "Wide interior shot looking out through the broken windows as the main platform crashes down into the darkness below.",
+      "visual_prompt": "Cinematic 3D animation style. Subject: Leo, Mira, Orin, and Kaelen crammed inside a tilted, rusted Chicago subway car whose interior walls are fused with glowing crystalline veins. Environment: Interior of a dangling transit car overlooking a dark abyss filled with floating debris. Lighting: Dim interior emergency lighting mixed with eerie violet crystal illumination filtering through cracked windows. Composition: Claustrophobic framing highlighting the precarious shelter. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Rushing wind, the distant thunderous roar of falling concrete, metallic groans of the swaying car.",
+      "continuity_notes": "The party is now inside the hanging subway car, temporarily safe from the abyss fall."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Hanging Transit Car, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Mira",
+        "Orin"
+      ],
+      "action": "Mira opens her leather-bound archive notebook while Orin taps his brass astrolabe. The astrolabe's rings spin wildly, projecting a holographic map that flickers between downtown Chicago street grids and Vaelen spire spoor.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "Orin, the dimensional tether isn't just unstable. It's mapping a direct route back to my apartment."
+        },
+        {
+          "character": "Orin",
+          "line": "Not just your apartment, Mira. Look at the coordinates. The Siphon Weavers are anchoring the entire hybrid zone from a central spire."
+        }
+      ],
+      "camera": "Close-up macro shot focusing on the spinning brass rings of the astrolabe and the glowing holographic map projected onto Mira's notebook pages.",
+      "visual_prompt": "Cinematic 3D animation style. Subject: Orin's weathered hands holding the spinning brass astrolabe projecting blue holographic schematics onto Mira's leather-bound archive notebook. Environment: Dark, cramped interior of the dangling subway car. Lighting: Intense blue holographic glow reflecting off Mira's amber eyes and Orin's silver hair. Composition: Intimate close-up emphasizing the mystery of the mapping device. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Complex mechanical whirring, chime-like holographic frequencies, low atmospheric hum.",
+      "continuity_notes": "Mira's leather-bound archive notebook and Orin's brass astrolabe are featured prominently."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Hanging Transit Car, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Leo",
+        "Kaelen"
+      ],
+      "action": "Leo looks out the cracked front door of the subway car as a massive, pulsing organic mass of tendrils and glowing eyes attaches itself to the exterior roof above them.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Guys... I don't think we're alone in this car anymore."
+        },
+        {
+          "character": "Kaelen",
+          "line": "Don't move. That's a Siphon Weaver scout drone. If it senses our heartbeat..."
+        }
+      ],
+      "camera": "Creeping push-in shot from Leo's terrified face up toward the ceiling panel where rhythmic pulsing vibrations shake the metal.",
+      "visual_prompt": "Cinematic 3D animation style. Subject: Leo (24, dark hair, worn gray hoodie) staring upward with wide, fearful eyes, standing beside Kaelen who raises a warning hand. Environment: Rusted interior of the hanging transit car with strange organic tendrils pressing against the roof glass. Lighting: Eerie pulsing red light bleeding through the ceiling from the Siphon Weaver drone outside. Composition: Suspenseful vertical framing connecting the characters to the looming threat above. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Low organic thrumming heartbeat sound, metallic scraping of tendrils against the roof, sharp intake of breath.",
+      "continuity_notes": "Sets up an immediate high-stakes confrontation with a Siphon Weaver scout drone in the next episode."
+    }
+  ]
+}
