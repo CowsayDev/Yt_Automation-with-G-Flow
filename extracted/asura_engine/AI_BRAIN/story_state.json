@@ -6,10 +6,10 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 11,
+  "next_episode_number": 12,
   "world_state": {
-    "current_location": "Hanging Transit Car, Fused Chicago-Vaelen Borderland",
-    "portal_status": "The auxiliary gate has fused into a permanent hybrid borderland zone between Earth and Vaelen",
+    "current_location": "Dangling Transit Car, Fused Chicago-Vaelen Borderland",
+    "portal_status": "The auxiliary gate has fused into a permanent hybrid borderland zone, currently targeted by a Siphon Weaver central anchoring spire.",
     "environmental_features": "Subway tunnels fused with glowing Vaelen crystal veins, bottomless abysses, unstable spatial frequencies, dangling transit cars"
   },
   "characters": [
@@ -121,6 +121,10 @@
     {
       "event_id": "e5",
       "description": "Leo, Mira, Orin, and Kaelen escaped a collapsing transit platform using Kaelen's grapple and took refuge inside a dangling Chicago subway car, only to be cornered by a Siphon Weaver scout drone."
+    },
+    {
+      "event_id": "e6",
+      "description": "The group successfully disables and repels the Siphon Weaver scout drone from the dangling transit car, tracing its transmission signal directly to the central spire."
     }
   ],
   "continuity_rules": [
@@ -130,13 +134,13 @@
     "The group is stranded in the fused hybrid borderland, hunted by both Cartel enforcers and Siphon Weavers."
   ],
   "recent_episode_summaries": [
-    "Episode 8: Kaelen's grapple downs the Siphon Weaver into stasis tanks, triggering a catastrophic vault explosion that sucks Leo, Mira, Orin, and Kaelen through an interdimensional vortex into a newly formed hybrid borderland fusing Chicago and Vaelen.",
     "Episode 9: Stranded in a newly formed hybrid borderland where Chicago and Vaelen fuse, Leo, Mira, Orin, and Kaelen navigate unstable subterranean subway tunnels. Pursued by Cartel enforcer Varn, the group is ambushed on a ruined transit platform, but a sudden Siphon Weaver attack drags Varn into the crystal abyss.",
-    "Episode 10: As the transit platform shatters into the abyss, Kaelen anchors the group with his magnetic grapple, pulling them into a dangling Chicago subway car. Mira and Orin use the brass astrolabe to map the dimensional tethers, discovering a Siphon Weaver scout drone landing on the car's roof.",
-    "Episode 10: Following Varn's disappearance into the crystal abyss, Leo, Mira, Orin, and Kaelen scramble to survive a collapsing subterranean transit platform in the fused Chicago-Vaelen borderland. Using a high-tensile magnetic grapple, Kaelen pulls the group into a dangling, rusted El car suspended over the void. Inside, Mira and Orin consult an astrolabe and notebook to trace the spatial anomaly back to a Siphon Weaver central spire, only for a menacing organic scout drone to land on their roof, setting up an imminent, high-stakes confrontation."
+    "Episode 10: Following Varn's disappearance into the crystal abyss, Leo, Mira, Orin, and Kaelen scramble to survive a collapsing subterranean transit platform in the fused Chicago-Vaelen borderland. Using a high-tensile magnetic grapple, Kaelen pulls the group into a dangling, rusted El car suspended over the void. Inside, Mira and Orin consult an astrolabe and notebook to trace the spatial anomaly back to a Siphon Weaver central spire, only for a menacing organic scout drone to land on their roof.",
+    "Episode 11: Leo and Kaelen battle a Siphon Weaver scout drone on the roof of the dangling transit car while Mira and Orin use the brass astrolabe to intercept its anchor frequency. Kaelen uses his magnetic grapple to disable and toss the drone into the abyss, and Orin discovers that the drone's data link points directly to the Siphon Weaver central spire.",
+    "Episode 11: Leo and Kaelen battle a Siphon Weaver scout drone on the roof of a dangling Chicago El car while Mira and Orin intercept its anchor frequency inside. Kaelen disables the drone with his magnetic grapple, sending it plunging into the abyss. Orin discovers the data points straight to a looming Siphon Weaver central spire, setting the stage for a dangerous confrontation with Archivist Selas."
   ],
-  "last_episode_title": "Resonant Fracture",
-  "last_updated_utc": "2026-12-02T03:23:12.336748+00:00",
+  "last_episode_title": "Drone Protocol",
+  "last_updated_utc": "2026-12-03T08:03:59.291469+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,
