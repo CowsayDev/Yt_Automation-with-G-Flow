@@ -1,0 +1,305 @@
+{
+  "episode_number": 12,
+  "title": "Spire of Glass",
+  "logline": "Leo, Mira, Orin, and Kaelen cross a high-tension cable over a terrifying dimensional abyss to reach the obsidian Siphon Weaver central spire in the fused Chicago-Vaelen borderland. There, they are cornered by Archivist Selas, who uses his motorized lumbar spine harness to pin Orin. While Kaelen dist",
+  "previously_on": "Episode 11: Leo and Kaelen battle a Siphon Weaver scout drone on the roof of a dangling Chicago El car while Mira and Orin intercept its anchor frequency inside. Kaelen disables the drone with his magnetic grapple, sending it plunging into the abyss. Orin discovers the data points straight to a looming Siphon Weaver central spire, setting the stage for a dangerous confrontation with Archivist Selas.",
+  "story_summary": "Leo, Mira, Orin, and Kaelen cross a high-tension cable over a terrifying dimensional abyss to reach the obsidian Siphon Weaver central spire in the fused Chicago-Vaelen borderland. There, they are cornered by Archivist Selas, who uses his motorized lumbar spine harness to pin Orin. While Kaelen distracts Selas, Mira slides beneath the mechanical caliper clamps and jams Orin's brass astrolabe directly into the spire's core data port. The action triggers a blinding energy surge that overloads the entire structure, setting off a massive spatial shockwave across both fused worlds.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 6,
+      "location": "Dangling Transit Car, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Leo, Mira, Orin, and Kaelen look out the shattered windows of the suspended subway car as a massive, obsidian Siphon Weaver central spire pierces the sky above a fused city street.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "That thing wasn't there ten minutes ago. It's anchoring the whole borderland."
+        },
+        {
+          "character": "Orin",
+          "line": "And it's generating a feedback loop. If it stabilizes, Chicago and Vaelen lock permanently."
+        }
+      ],
+      "camera": "Medium tracking shot inside the rusted subway car, pushing past the characters toward the massive obsidian spire looming through the blown-out windows.",
+      "visual_prompt": "Subject: Leo (24, messy dark hair, worn gray hoodie), Mira, Orin, and Kaelen. Action: Looking out shattered windows at an obsidian spire. Environment: Interior of a dangling rusted Chicago subway car fused with glowing Vaelen crystal veins, bottomless abyss below. Framing: Medium tracking shot. Lighting: Eerie purple and green bioluminescent glow from crystal veins. Style: Cinematic 3D animation, high detail. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Low-frequency dimensional hum rising in pitch, distant metallic grinding, wind rushing through the abyss.",
+      "continuity_notes": "The party is still inside the dangling El car from Episode 11, now observing the central spire."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Suspended Cable Bridge, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Kaelen",
+        "Leo",
+        "Mira",
+        "Orin"
+      ],
+      "action": "Kaelen fires his magnetic grapple gauntlet across the chasm, anchoring a high-tension cable to a protruding concrete pillar from a half-sunken Chicago skyscraper. Leo tests the line.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Grab on tight. This cable is our only bridge across the void straight to Selas's doorstep."
+        },
+        {
+          "character": "Leo",
+          "line": "Easy for you to say, your boots have magnetic locks."
+        }
+      ],
+      "camera": "Wide side-angle framing the immense drop between the dangling transit car and the jagged skyscraper pillar, tracking Kaelen as he launches the grapple.",
+      "visual_prompt": "Subject: Kaelen (22, lean build, brass flight goggles, patched flight duster) firing a magnetic grapple gauntlet. Action: Anchoring a glowing green induction cable across a chasm to a Chicago skyscraper pillar. Environment: Suspended transit car and skyscraper ruins over a glowing crystal abyss. Framing: Wide side-angle. Lighting: Harsh blue light from the abyss casting deep shadows. Style: Cinematic 3D animation. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Whirring mechanical winch, sharp pneumatic zip of the grapple cable latching onto concrete.",
+      "continuity_notes": "Kaelen uses his distinctive grapple gauntlet with glowing green induction coils."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 5,
+      "location": "Suspended Cable Bridge, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Mira",
+        "Orin"
+      ],
+      "action": "Mira leads the crossing, holding Orin's brass astrolabe steady as dimensional static crackles along the cable and distorts the air around them.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The spatial frequency is shifting. We have to move before the tether shears in half."
+        },
+        {
+          "character": "Orin",
+          "line": "Keep your eyes on the platform ahead, not the drop below."
+        }
+      ],
+      "camera": "Close-up profile shot focusing on Mira's sharp amber eyes and the spinning brass dials of the astrolabe.",
+      "visual_prompt": "Subject: Mira (26, amber eyes, teal trench coat) and Orin (40, weathered skin, leather cloak). Action: Crossing a high-tension cable over the abyss while holding a glowing brass astrolabe. Environment: Mid-air chasm between fused Chicago and Vaelen architecture. Framing: Close-up profile. Lighting: Flickering neon and crystal glow. Style: Cinematic 3D animation. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Crackling electrical static, howling wind, metallic strain.",
+      "continuity_notes": "Mira holds Orin's distinctive brass astrolabe."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 6,
+      "location": "Plaza of the Central Spire, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen",
+        "Archivist Selas"
+      ],
+      "action": "The group scrambles onto the paved plaza surrounding the central spire, only to be blocked by Archivist Selas, who stands atop an elevated platform with his motorized brass lumbar spine harness humming loudly.",
+      "dialogue": [
+        {
+          "character": "Archivist Selas",
+          "line": "Fascinating. Rats attempting to chew through the foundations of order itself."
+        },
+        {
+          "character": "Leo",
+          "line": "Selas. Turn off this spire before it rips both our worlds apart!"
+        }
+      ],
+      "camera": "Low-angle tracking shot panning up from Leo's determined expression to Archivist Selas towering above on the platform with his brass monocular lenses gleaming.",
+      "visual_prompt": "Subject: Archivist Selas (62, gaunt, white cropped hair, milky blind eyes with brass monocular lenses, motorized brass lumbar spine harness, leaded burgundy velvet robes) and Leo, Mira, Orin, Kaelen facing him. Action: Selas blocking the group at the base of a massive obsidian spire plaza. Environment: Urban plaza fused with glowing Vaelen crystal monoliths. Framing: Low-angle tracking shot. Lighting: Pulsing red warning light from the spire base. Style: Cinematic 3D animation. Character continuity anchor for Archivist Selas: Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.; Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces..",
+      "audio_prompt": "Heavy whirring of articulated brass caliper clamps, menacing low thrum of the spire.",
+      "continuity_notes": "Archivist Selas is present with his motorized brass spine harness."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 6,
+      "location": "Plaza of the Central Spire, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Archivist Selas",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Selas activates the spire's defense matrix; mechanical caliper clamps shoot from his harness to pin Orin's arms while Kaelen readies his grapple to strike.",
+      "dialogue": [
+        {
+          "character": "Archivist Selas",
+          "line": "You understand nothing of the architecture of realities, Orin. This borderland belongs to the Cartel archive."
+        },
+        {
+          "character": "Kaelen",
+          "line": "Let him go, old man, or I'll wire your spine directly into the crystal core!"
+        }
+      ],
+      "camera": "Dynamic over-the-shoulder action framing Kaelen launching his grapple toward Selas's brass harness while Orin struggles against the caliper clamps.",
+      "visual_prompt": "Subject: Archivist Selas, Orin pinned by brass caliper clamps, Kaelen aiming his magnetic grapple gauntlet. Action: Selas subduing Orin with mechanical harness arms while Kaelen attacks. Environment: Obsidian spire plaza with cracked crystal pavement. Framing: Dynamic over-the-shoulder action shot. Lighting: Crimson alert glow reflecting off polished brass and steel. Style: Cinematic 3D animation. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Clanking mechanical limbs, sharp energy discharge, shouting voices.",
+      "continuity_notes": "Orin is temporarily restrained by Selas's lumbar spine harness clamps."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 6,
+      "location": "Plaza of the Central Spire, Fused Chicago-Vaelen Borderland",
+      "characters": [
+        "Mira",
+        "Leo",
+        "Archivist Selas"
+      ],
+      "action": "While Kaelen distracts Selas, Mira slides beneath the caliper clamps and drives the edge of Orin's astrolabe into the central data port of the spire, triggering a blinding burst of white light.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "Overload the core port now! Break the sync!"
+        },
+        {
+          "character": "Leo",
+          "line": "Do it, Mira!"
+        }
+      ],
+      "camera": "Close-up push-in on the brass astrolabe connecting with the spire's glowing port, flaring with intense white illumination that blinds the frame.",
+      "visual_prompt": "Subject: Mira holding the brass astrolabe against a glowing receptacle on the obsidian spire. Action: Jamming the astrolabe into the port to trigger a massive data surge. Environment: Plaza of the Central Spire with crackling dimensional energy. Framing: Close-up push-in. Lighting: Blinding white flare overtaking the scene. Style: Cinematic 3D animation. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Deafening digital shriek, glass-shattering sonic boom, sudden absolute silence.",
+      "continuity_notes": "Mira uses the brass astrolabe to breach the spire's core port, setting up the cliffhanger."
+    }
+  ],
+  "ending_hook": "As the blinding white energy clears, the entire fused plaza fractures beneath their feet, revealing a hidden subterranean vault glowing with ancient Cartel symbols—and a massive, multi-eyed Siphon Weaver entity waking up directly beneath them.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Plaza of the Central Spire, Fused Chicago-Vaelen Borderland",
+      "portal_status": "The Siphon Weaver central spire has been actively breached by Mira using the brass astrolabe, causing a massive energy overload across the hybrid borderland.",
+      "environmental_features": "Obsidian spire plaza, fused skyscraper ruins, suspended transit cable bridge, bottomless crystal abyss"
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Who are the Siphon Weavers and why are they actively tracking and destroying dimensional rifts?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the Cartel's vault collapse create a permanent hybridized borderland zone between Earth and Vaelen?"
+      },
+      {
+        "mystery_id": "m4",
+        "description": "What lurks within the hybrid borderland subterranean tunnels, and can the party escape before the spatial frequencies dissolve them?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What happens when the Siphon Weaver central spire is overloaded by the brass astrolabe's frequency?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e1",
+        "description": "Kaelen's grapple caused the Siphon Weaver drone to crash into stasis tanks, triggering a massive spatial shockwave."
+      },
+      {
+        "event_id": "e2",
+        "description": "The unstable portal vortex expanded and sucked Leo, Mira, Orin, and Kaelen through an interdimensional conduit."
+      },
+      {
+        "event_id": "e3",
+        "description": "The group crash-landed in a strange hybridized borderland alleyway where Chicago and Vaelen are physically fused."
+      },
+      {
+        "event_id": "e4",
+        "description": "Varn tracked the group into the subterranean subway tunnels before being dragged into the crystal abyss by a Siphon Weaver tentacle."
+      },
+      {
+        "event_id": "e5",
+        "description": "Leo, Mira, Orin, and Kaelen escaped a collapsing transit platform using Kaelen's grapple and took refuge inside a dangling Chicago subway car, only to be cornered by a Siphon Weaver scout drone."
+      },
+      {
+        "event_id": "e6",
+        "description": "The group successfully disables and repels the Siphon Weaver scout drone from the dangling transit car, tracing its transmission signal directly to the central spire."
+      },
+      {
+        "event_id": "e7",
+        "description": "The group crosses the abyss to the Siphon Weaver central spire plaza, confronts Archivist Selas, and Mira jams the brass astrolabe into the spire's core port, initiating a massive data overload."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities and visual traits consistent.",
+      "Invent new characters, places and plotlines when narratively useful.",
+      "Maintain cause and effect across episodes.",
+      "The group is stranded in the fused hybrid borderland, hunted by both Cartel enforcers and Siphon Weavers."
+    ],
+    "recent_episode_summaries": [
+      "Episode 10: Following Varn's disappearance, Leo, Mira, Orin, and Kaelen escape a collapsing subterranean transit platform using Kaelen's grapple, pulling themselves into a dangling Chicago El car suspended over the void. Inside, they analyze the spatial anomaly and discover a Siphon Weaver scout drone landing on their roof.",
+      "Episode 11: Leo and Kaelen battle a Siphon Weaver scout drone on the roof of the dangling El car while Mira and Orin intercept its anchor frequency inside. Kaelen disables the drone with his magnetic grapple, sending it plunging into the abyss, and Orin discovers the data points straight to a looming Siphon Weaver central spire guarded by Archivist Selas.",
+      "Episode 12: Leo, Mira, Orin, and Kaelen cross a high-tension magnetic cable over the abyss to reach the Siphon Weaver central spire plaza. Confronted and temporarily pinned by Archivist Selas and his motorized lumbar spine harness, Mira outmaneuvers him and drives Orin's brass astrolabe directly into the spire's core port, triggering a blinding energy overload.",
+      "Episode 12: Leo, Mira, Orin, and Kaelen cross a high-tension cable over a terrifying dimensional abyss to reach the obsidian Siphon Weaver central spire in the fused Chicago-Vaelen borderland. There, they are cornered by Archivist Selas, who uses his motorized lumbar spine harness to pin Orin. While Kaelen distracts Selas, Mira slides beneath the mechanical caliper clamps and jams Orin's brass astrolabe directly into the spire's core data port. The action triggers a blinding energy surge that overloads the entire structure, setting off a massive spatial shockwave across both fused worlds."
+    ]
+  },
+  "generation_model": "gemini-3.5-flash-lite"
+}
