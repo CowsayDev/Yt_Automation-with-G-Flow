@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 13,
+  "next_episode_number": 14,
   "world_state": {
-    "current_location": "Plaza of the Central Spire, Fused Chicago-Vaelen Borderland",
-    "portal_status": "The Siphon Weaver central spire has been actively breached by Mira using the brass astrolabe, causing a massive energy overload across the hybrid borderland.",
-    "environmental_features": "Obsidian spire plaza, fused skyscraper ruins, suspended transit cable bridge, bottomless crystal abyss"
+    "current_location": "Sub-Spire Conduit, Subterranean Fused Borderland",
+    "portal_status": "The Central Spire has imploded into a spatial vortex after the astrolabe overload, broadcasting Earth's dimensional coordinates directly to Weaver Prime and causing Chicago's skyline to manifest inverted in the borderland sky.",
+    "environmental_features": "Collapsing obsidian spire ruins, inverted gravity pockets, subterranean pneumatic transit chutes, spatial rift storms"
   },
   "characters": [
     {
@@ -77,6 +77,16 @@
       "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
       "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
       "first_seen_episode": 7
+    },
+    {
+      "name": "Tarek",
+      "age": 29,
+      "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+      "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+      "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+      "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+      "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+      "first_seen_episode": 13
     }
   ],
   "open_mysteries": [
@@ -86,7 +96,7 @@
     },
     {
       "mystery_id": "m2",
-      "description": "Who are the Siphon Weavers and why are they actively tracking and destroying dimensional rifts?"
+      "description": "Who or what is Weaver Prime, and how soon will their dimensional fleet reach Earth now that its coordinates have been broadcast?"
     },
     {
       "mystery_id": "m3",
@@ -94,59 +104,43 @@
     },
     {
       "mystery_id": "m4",
-      "description": "What lurks within the hybrid borderland subterranean tunnels, and can the party escape before the spatial frequencies dissolve them?"
+      "description": "What network lies at the bottom of the Sub-Spire Conduit, and does it lead back to Chicago or deeper into Vaelen territory?"
     },
     {
       "mystery_id": "m5",
-      "description": "What happens when the Siphon Weaver central spire is overloaded by the brass astrolabe's frequency?"
+      "description": "What modifications did the spire core's energy surge permanently impart onto Orin's brass astrolabe?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e1",
-      "description": "Kaelen's grapple caused the Siphon Weaver drone to crash into stasis tanks, triggering a massive spatial shockwave."
-    },
-    {
-      "event_id": "e2",
-      "description": "The unstable portal vortex expanded and sucked Leo, Mira, Orin, and Kaelen through an interdimensional conduit."
-    },
-    {
-      "event_id": "e3",
-      "description": "The group crash-landed in a strange hybridized borderland alleyway where Chicago and Vaelen are physically fused."
-    },
-    {
-      "event_id": "e4",
-      "description": "Varn tracked the group into the subterranean subway tunnels before being dragged into the crystal abyss by a Siphon Weaver tentacle."
-    },
-    {
-      "event_id": "e5",
-      "description": "Leo, Mira, Orin, and Kaelen escaped a collapsing transit platform using Kaelen's grapple and took refuge inside a dangling Chicago subway car, only to be cornered by a Siphon Weaver scout drone."
-    },
-    {
-      "event_id": "e6",
-      "description": "The group successfully disables and repels the Siphon Weaver scout drone from the dangling transit car, tracing its transmission signal directly to the central spire."
-    },
-    {
       "event_id": "e7",
-      "description": "The group crosses the abyss to the Siphon Weaver central spire plaza, confronts Archivist Selas, and Mira jams the brass astrolabe into the spire's core port, initiating a massive data overload."
+      "description": "The group crossed the abyss to the Central Spire; Mira jammed the brass astrolabe into the core port to trigger an overload."
+    },
+    {
+      "event_id": "e8",
+      "description": "The astrolabe overload incapacitated Archivist Selas and fractured the Central Spire, but inadvertently broadcast Earth's dimensional coordinates to Weaver Prime."
+    },
+    {
+      "event_id": "e9",
+      "description": "Rogue Weaver operative Tarek intervened, neutralised Selas, and led Leo, Mira, Orin, and Kaelen down into the shielded Sub-Spire Conduit as the Spire collapsed into a gravity vortex."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities and visual traits consistent.",
     "Invent new characters, places and plotlines when narratively useful.",
     "Maintain cause and effect across episodes.",
-    "The group is stranded in the fused hybrid borderland, hunted by both Cartel enforcers and Siphon Weavers."
+    "The Central Spire is now destroyed; the upside-down Chicago skyline is visible in the borderland sky."
   ],
   "recent_episode_summaries": [
-    "Episode 10: Following Varn's disappearance, Leo, Mira, Orin, and Kaelen escape a collapsing subterranean transit platform using Kaelen's grapple, pulling themselves into a dangling Chicago El car suspended over the void. Inside, they analyze the spatial anomaly and discover a Siphon Weaver scout drone landing on their roof.",
-    "Episode 11: Leo and Kaelen battle a Siphon Weaver scout drone on the roof of the dangling El car while Mira and Orin intercept its anchor frequency inside. Kaelen disables the drone with his magnetic grapple, sending it plunging into the abyss, and Orin discovers the data points straight to a looming Siphon Weaver central spire guarded by Archivist Selas.",
-    "Episode 12: Leo, Mira, Orin, and Kaelen cross a high-tension magnetic cable over the abyss to reach the Siphon Weaver central spire plaza. Confronted and temporarily pinned by Archivist Selas and his motorized lumbar spine harness, Mira outmaneuvers him and drives Orin's brass astrolabe directly into the spire's core port, triggering a blinding energy overload.",
-    "Episode 12: Leo, Mira, Orin, and Kaelen cross a high-tension cable over a terrifying dimensional abyss to reach the obsidian Siphon Weaver central spire in the fused Chicago-Vaelen borderland. There, they are cornered by Archivist Selas, who uses his motorized lumbar spine harness to pin Orin. While Kaelen distracts Selas, Mira slides beneath the mechanical caliper clamps and jams Orin's brass astrolabe directly into the spire's core data port. The action triggers a blinding energy surge that overloads the entire structure, setting off a massive spatial shockwave across both fused worlds."
+    "Episode 11: Leo and Kaelen battled a Siphon Weaver scout drone on the roof of a dangling El car while Mira and Orin intercepted its frequency, tracing the signal to the central spire.",
+    "Episode 12: Leo, Mira, Orin, and Kaelen crossed a high-tension cable to reach the Central Spire. Pinned by Archivist Selas, Mira managed to drive Orin's brass astrolabe into the core console, initiating a massive spatial overload.",
+    "Episode 13: The core overload shatters the Central Spire and damages Selas's harness. Weaver defector Tarek arrives through a rift, revealing that the surge broadcast Earth's coordinates to Weaver Prime. As an inverted Chicago skyline appears in the sky and the spire disintegrates, Mira reclaims the scorched astrolabe and Tarek guides the group into a subterranean conduit escape hatch.",
+    "Episode 13: Triggered by Mira's astrolabe overload, the Central Spire fractures into an anti-gravity cascade as Leo disables Archivist Selas's mechanical harness. Rogue operative Tarek intervenes to reveal the surge broadcast Earth's dimensional coordinates to Weaver Prime, causing Chicago to invert in the sky above. Mira reclaims the scorched relic, and the team dives down an unmapped pneumatic transit chute to escape the spire's catastrophic implosion."
   ],
-  "last_episode_title": "Spire of Glass",
-  "last_updated_utc": "2026-12-04T15:18:21.693552+00:00",
+  "last_episode_title": "Fracture Horizon",
+  "last_updated_utc": "2026-12-05T15:56:45.510556+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,
-  "last_episode_generation_model": "gemini-3.5-flash-lite"
+  "last_episode_generation_model": "gemini-3.7-flash"
 }

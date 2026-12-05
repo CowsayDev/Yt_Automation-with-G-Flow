@@ -1,0 +1,334 @@
+{
+  "episode_number": 13,
+  "title": "Fracture Horizon",
+  "logline": "Triggered by Mira's astrolabe overload, the Central Spire fractures into an anti-gravity cascade as Leo disables Archivist Selas's mechanical harness. Rogue operative Tarek intervenes to reveal the surge broadcast Earth's dimensional coordinates to Weaver Prime, causing Chicago to invert in the sky",
+  "previously_on": "Episode 12: Leo, Mira, Orin, and Kaelen cross a high-tension cable over a terrifying dimensional abyss to reach the obsidian Siphon Weaver central spire in the fused Chicago-Vaelen borderland. There, they are cornered by Archivist Selas, who uses his motorized lumbar spine harness to pin Orin. While Kaelen distracts Selas, Mira slides beneath the mechanical caliper clamps and jams Orin's brass astrolabe directly into the spire's core data port. The action triggers a blinding energy surge that overloads the entire structure, setting off a massive spatial shockwave across both fused worlds.",
+  "story_summary": "Triggered by Mira's astrolabe overload, the Central Spire fractures into an anti-gravity cascade as Leo disables Archivist Selas's mechanical harness. Rogue operative Tarek intervenes to reveal the surge broadcast Earth's dimensional coordinates to Weaver Prime, causing Chicago to invert in the sky above. Mira reclaims the scorched relic, and the team dives down an unmapped pneumatic transit chute to escape the spire's catastrophic implosion.",
+  "new_characters": [
+    {
+      "name": "Tarek",
+      "age": 29,
+      "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+      "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+      "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+      "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+      "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies."
+    }
+  ],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 6,
+      "location": "Central Spire Core Dais, Fused Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Archivist Selas"
+      ],
+      "action": "A blinding cyan and gold shockwave erupts from the astrolabe lodged in the spire console, throwing Archivist Selas backward onto the obsidian floor while Leo dives forward, shielding Mira from flying crystal shards.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "It took! The core frequency is cascading!"
+        },
+        {
+          "character": "Leo",
+          "line": "Get down, the whole pillar is cracking!"
+        }
+      ],
+      "camera": "Low-angle dynamic tracking shot pushing rapidly past the radiant brass astrolabe toward Leo throwing his arms over Mira as Selas skids across the polished stone.",
+      "visual_prompt": "Cinematic 3D animation. Central Spire Core Dais in fused Chicago-Vaelen borderland. At center, an intricate brass astrolabe is embedded in a glowing obsidian spire console, discharging blinding cyan and amber prismatic energy pulses. In foreground, Leo (24, messy dark hair, athletic build, worn gray hoodie, dark jeans, canvas sneakers) dives over Mira (26, sharp amber eyes, tied-back dark hair, teal trench coat over urban attire) to shield her as floating crystalline shards detonate around them. In background, Archivist Selas (62, gaunt, pale, white hair, brass monocular lenses, leaded burgundy velvet robes, motorized brass spine harness) skids across the floor with sparking harness servos. Volumetric light rays, high-contrast bloom, stylized photorealistic textures, dynamic particle motion. Character continuity anchor for Archivist Selas: Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.; Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces..",
+      "audio_prompt": "Deafening acoustic resonance chord swelling into a sharp spatial crack, shattered glass tinkling through vibrating bass hum, sparks discharging, frantic breathing.",
+      "continuity_notes": "Directly picks up from Episode 12 where Mira drove Orin's brass astrolabe into the spire's core data port."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Plaza Promenade of the Central Spire",
+      "characters": [
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Orin loses his footing as gravity fluctuates and sidewalk slabs float upward; Kaelen fires his magnetic grapple gauntlet into a steel Chicago street lamp fused into the ground, locking his arm around Orin's cloak to anchor them both.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Anchor down! Gravity's unraveling!"
+        },
+        {
+          "character": "Orin",
+          "line": "The tether network is fracturing the city's bedrock!"
+        }
+      ],
+      "camera": "Wide Dutch-angle tracking shot tilting upward as debris and paving stones levitate, following Kaelen's green-glowing cable zip straight into the iron lamp post.",
+      "visual_prompt": "Cinematic 3D animation. Plaza Promenade of the Central Spire overlooking the bottomless void. Kaelen (22, lean athletic build, copper skin, cropped black hair, brass flight goggles, patched chitin-plated flight duster, dark utility trousers) braces on floating obsidian flagstones, extending his magnetic grapple gauntlet with glowing green induction coils. A bright tether secures them to a rusted Chicago street lamp embedded in crystalline bedrock. Orin (40, silver hair, rugged build, weathered leather traveler's cloak, reinforced boots) clings to Kaelen's shoulder as fractured chunks of pavement and street signs float upward in anti-gravity pockets. Deep atmospheric haze, violet-cyan ambient light, wind-whipped cloak physics. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Whir of magnetic grapple firing, metallic clang of the clamp securing to iron, low-frequency gravitational rumbling, howling wind rush.",
+      "continuity_notes": "Kaelen's grapple gauntlet retains its glowing green induction coils; the hybrid borderland is experiencing spatial destabilization."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 6,
+      "location": "Central Spire Core Dais, Fused Borderland",
+      "characters": [
+        "Archivist Selas",
+        "Leo"
+      ],
+      "action": "Archivist Selas forces himself upright using his motorized brass lumbar harness and lunges with his mechanical caliper clamps toward the core; Leo lunges forward and rams a loose obsidian capacitor rod directly into the harness's main drive gear, grinding it to a sparking halt.",
+      "dialogue": [
+        {
+          "character": "Archivist Selas",
+          "line": "You insolent parasites! You have opened the Siphon Horizon!"
+        },
+        {
+          "character": "Leo",
+          "line": "Stay away from the console!"
+        }
+      ],
+      "camera": "Over-the-shoulder medium shot behind Selas's brass caliper arm snapping forward, suddenly interrupted as Leo's rod jams into the spinning brass cogs with a spray of sparks.",
+      "visual_prompt": "Cinematic 3D animation. Archivist Selas (62, gaunt, milky blind eyes under magnifying brass monocular lenses, burgundy robes, brass lumbar spine harness) aggressively extends articulated brass calipers toward the pulsing core console. Leo (24, messy dark hair, athletic build, worn gray hoodie, determined expression) forcefully drives a heavy jagged obsidian capacitor rod into the spinning gears on Selas's brass backpack spine. Brilliant orange mechanical sparks spray across the dark reflective floor. Dramatic rim lighting from the cyan energy core, intense cinematic framing. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Violent mechanical grinding of brass gears jamming, shrill metal squeal, electric arc snap, Selas's enraged hoarse snarl.",
+      "continuity_notes": "Selas's motorized harness drive gear is critically damaged by Leo's improvised weapon."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 8,
+      "location": "Spire Core Data Rift, Fused Borderland",
+      "characters": [
+        "Tarek",
+        "Archivist Selas",
+        "Mira",
+        "Leo"
+      ],
+      "action": "A tear in reality splits open beside the spire core and Tarek steps out from the portal mist, striking Selas's chest with a sonic resonance dagger that emits an acoustic shockwave, knocking the archivist flat across the dais.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Stand down, Archivist. Your registry is obsolete."
+        },
+        {
+          "character": "Mira",
+          "line": "Who are you? Another Weaver?"
+        }
+      ],
+      "camera": "Mid-shot tilting from the vertical spatial tear as Tarek materializes in smooth fluid motion, followed by a sudden snap-zoom onto the acoustic dagger releasing a rippling concentric shock ring into Selas.",
+      "visual_prompt": "Cinematic 3D animation. In front of the unstable spatial rift beside the overloaded core console, Tarek (29, lean and agile, iridescent pale skin with glowing cyan geometric resonance lines tracing along his neck, asymmetrical silver pauldron over charcoal silk tuning tunic, short silver-blue parted hair) thrusts forward a dual-pronged tuning-fork resonance dagger. A visible transparent ripple wave blasts outward from the dagger tip, impacting the chest of Archivist Selas (sprawling backward in burgundy robes). In the background, Mira (teal trench coat, alert amber eyes) and Leo (gray hoodie) watch in shock. Atmospheric mist, glowing spatial distortion slit, ultra-detailed 3D lighting. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Crystal harmonic hum, deep sub-bass thump on impact, concentric acoustic ring whistle, heavy body hitting stone floor.",
+      "continuity_notes": "Introduction of Tarek, an acoustic rogue Weaver operative who uses resonance tuning daggers."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 7,
+      "location": "Central Spire Core Dais, Fused Borderland",
+      "characters": [
+        "Tarek",
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Orin and Kaelen sprint up the dais stairs to regroup with Leo and Mira; Tarek points his glowing tuning dagger toward the sky as the ceiling of the spire dissolves into a mirror image of the Chicago skyline hovering directly upside down.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Weaver blade! Are you with the Cartel or the Spire?"
+        },
+        {
+          "character": "Tarek",
+          "line": "Neither. And you didn't shut down the Spire—you broadcast Earth's dimensional coordinates to Weaver Prime."
+        }
+      ],
+      "camera": "Wide full-group composition starting on Orin and Kaelen arriving weapon-ready, then panning vertically upward through the shattered ceiling to reveal the terrifying inverted city skyline.",
+      "visual_prompt": "Cinematic 3D animation. On the cracked Central Spire Core Dais, five figures stand grouped. In center, Tarek (iridescent skin, cyan glowing skin markings, charcoal silk tunic, holding vibrating tuning dagger) points upward. Orin (leather cloak, short silver hair, stern battle posture) and Kaelen (brass flight goggles, chitin duster, glowing grapple gauntlet) stand flanking Leo (gray hoodie) and Mira (teal trench coat). Far above through the collapsing obsidian dome, the massive night skyline of downtown Chicago hangs inverted in the sky, its lit windows mirroring across violet auroral clouds. Scale-defining grand composition, deep volumetric shadows, epic atmospheric perspective. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Ominous ambient synth drone building, distant wailing city sirens mixed with alien choir harmonies, crackle of spatial static.",
+      "continuity_notes": "Reveals the true consequence of overloading the spire: broadcasting Earth's coordinates to the primary Weaver command."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 6,
+      "location": "Shattering Spire Balcony, Fused Borderland",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Tarek"
+      ],
+      "action": "The floor fissures beneath their feet as massive structural cables snap, and Mira scrambles to wrench the smoking astrolabe from the console, its metal searing hot in her gloved grip.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "I'm not leaving the astrolabe! It's our only anchor!"
+        },
+        {
+          "character": "Leo",
+          "line": "Mira, the balcony's breaking off!"
+        }
+      ],
+      "camera": "Close-up on Mira's gloved hands gripping the smoking brass astrolabe as sparks arc into her sleeve, cutting quickly to a wide tracking shot of the floor splitting beneath her boots.",
+      "visual_prompt": "Cinematic 3D animation. Shattering Spire Balcony. Mira (tied-back dark hair, focused fierce amber eyes, teal trench coat) firmly yanks the glowing brass astrolabe free from the smoking terminal as white-hot electrical discharge arcs along the brass gears. Leo (messy dark hair, gray hoodie, dark jeans) reaches out an urgent hand to pull her back as a jagged fault line tears through the obsidian stone beneath her feet. In the background, Tarek watches the perimeter with daggers drawn. High tension, kinetic debris flying, warm spark illumination against cold dark stone. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Violent mechanical release clonk, hiss of searing steam and heat, explosive crack of stone fracturing under shear stress.",
+      "continuity_notes": "Mira recovers Orin's astrolabe, but it is superheated and structurally altered by the overload."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 7,
+      "location": "Plaza Transit Bridge Chute, Fused Borderland",
+      "characters": [
+        "Tarek",
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "Tarek kicks open a heavy armored pneumatic hatch leading down into an underground transit chute, motioning the group into the dark vacuum tunnel as the upper spire collapses into a vertical light vortex behind them.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Jump! The sub-spire conduit is the only place shielded from the Weaver Prime sweep!"
+        },
+        {
+          "character": "Kaelen",
+          "line": "Blind dive into an abyss? My specialty!"
+        }
+      ],
+      "camera": "High-angle plunge camera looking down the dark spiraling pneumatic chute as Kaelen and Orin leap in first, framing Leo, Mira, and Tarek silhouetted against the collapsing obsidian spire behind them.",
+      "visual_prompt": "Cinematic 3D animation. Edge of the Plaza Transit Bridge. Tarek (charcoal tuning tunic, glowing cyan skin conduits) holds open a heavy round industrial pneumatic hatch radiating faint amber emergency strobe light down a vertical chute. Kaelen (brass goggles, chitin duster) leaps in feet first, followed by Orin (leather traveler's cloak). Leo (gray hoodie) and Mira (teal trench coat, clutching smoking brass astrolabe) turn to jump. Behind them in the background, the colossal obsidian central spire disintegrates upward into a spiraling vortex of white energy and inverted skyscraper debris. Deep depth of field, dramatic motion blur, apocalyptic scale. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Massive structural implosion roar behind, rushing wind updraft from the chute, pneumatic hiss, echoing footsteps and descending shouts.",
+      "continuity_notes": "The Central Spire is destroyed; the party escapes into the underground sub-spire conduit guided by Tarek."
+    }
+  ],
+  "ending_hook": "As the team plummets into the pitch-black sub-spire conduit, the superheated astrolabe flares with an automated Weaver Prime countdown projection, and heavy mechanized hunting skiffs screech to life in the darkness directly beneath them.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Sub-Spire Conduit, Subterranean Fused Borderland",
+      "portal_status": "The Central Spire has imploded into a spatial vortex after the astrolabe overload, broadcasting Earth's dimensional coordinates directly to Weaver Prime and causing Chicago's skyline to manifest inverted in the borderland sky.",
+      "environmental_features": "Collapsing obsidian spire ruins, inverted gravity pockets, subterranean pneumatic transit chutes, spatial rift storms"
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Who or what is Weaver Prime, and how soon will their dimensional fleet reach Earth now that its coordinates have been broadcast?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the Cartel's vault collapse create a permanent hybridized borderland zone between Earth and Vaelen?"
+      },
+      {
+        "mystery_id": "m4",
+        "description": "What network lies at the bottom of the Sub-Spire Conduit, and does it lead back to Chicago or deeper into Vaelen territory?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What modifications did the spire core's energy surge permanently impart onto Orin's brass astrolabe?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e7",
+        "description": "The group crossed the abyss to the Central Spire; Mira jammed the brass astrolabe into the core port to trigger an overload."
+      },
+      {
+        "event_id": "e8",
+        "description": "The astrolabe overload incapacitated Archivist Selas and fractured the Central Spire, but inadvertently broadcast Earth's dimensional coordinates to Weaver Prime."
+      },
+      {
+        "event_id": "e9",
+        "description": "Rogue Weaver operative Tarek intervened, neutralised Selas, and led Leo, Mira, Orin, and Kaelen down into the shielded Sub-Spire Conduit as the Spire collapsed into a gravity vortex."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities and visual traits consistent.",
+      "Invent new characters, places and plotlines when narratively useful.",
+      "Maintain cause and effect across episodes.",
+      "The Central Spire is now destroyed; the upside-down Chicago skyline is visible in the borderland sky."
+    ],
+    "recent_episode_summaries": [
+      "Episode 11: Leo and Kaelen battled a Siphon Weaver scout drone on the roof of a dangling El car while Mira and Orin intercepted its frequency, tracing the signal to the central spire.",
+      "Episode 12: Leo, Mira, Orin, and Kaelen crossed a high-tension cable to reach the Central Spire. Pinned by Archivist Selas, Mira managed to drive Orin's brass astrolabe into the core console, initiating a massive spatial overload.",
+      "Episode 13: The core overload shatters the Central Spire and damages Selas's harness. Weaver defector Tarek arrives through a rift, revealing that the surge broadcast Earth's coordinates to Weaver Prime. As an inverted Chicago skyline appears in the sky and the spire disintegrates, Mira reclaims the scorched astrolabe and Tarek guides the group into a subterranean conduit escape hatch.",
+      "Episode 13: Triggered by Mira's astrolabe overload, the Central Spire fractures into an anti-gravity cascade as Leo disables Archivist Selas's mechanical harness. Rogue operative Tarek intervenes to reveal the surge broadcast Earth's dimensional coordinates to Weaver Prime, causing Chicago to invert in the sky above. Mira reclaims the scorched relic, and the team dives down an unmapped pneumatic transit chute to escape the spire's catastrophic implosion."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
