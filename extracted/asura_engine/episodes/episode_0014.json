@@ -1,0 +1,481 @@
+{
+  "episode_number": 14,
+  "title": "Below the Inversion",
+  "logline": "Plummeting through an exhaust chute after the Central Spire's collapse, Leo and his companions crash into an inverted subterranean junction where Chicago transit infrastructure merges with alien bedrock. After repelling a predatory Weaver Infiltrator drone with Tarek's sonic blades and Leo's brute f",
+  "previously_on": "Episode 13: Triggered by Mira's astrolabe overload, the Central Spire fractures into an anti-gravity cascade as Leo disables Archivist Selas's mechanical harness. Rogue operative Tarek intervenes to reveal the surge broadcast Earth's dimensional coordinates to Weaver Prime, causing Chicago to invert in the sky above. Mira reclaims the scorched relic, and the team dives down an unmapped pneumatic transit chute to escape the spire's catastrophic implosion.",
+  "story_summary": "Plummeting through an exhaust chute after the Central Spire's collapse, Leo and his companions crash into an inverted subterranean junction where Chicago transit infrastructure merges with alien bedrock. After repelling a predatory Weaver Infiltrator drone with Tarek's sonic blades and Leo's brute force, the group is sheltered inside a retrofitted CTA signal station by stranded Chicago engineer Cidra Vance. Docking the scorched astrolabe into Cidra's comm array projects a terrifying volumetric broadcast of three colossal Weaver dreadnoughts breaching storm clouds over downtown Chicago, leaving the team less than an hour to board an armored hybrid locomotive and race up the rift tracks to save Earth.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Sub-Spire Pneumatic Chute Terminus",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen",
+        "Tarek"
+      ],
+      "action": "Leo, Mira, Orin, Kaelen, and Tarek slide violently out of an oxidized bronze pneumatic exhaust chute and tumble onto a damp grated iron platform surrounded by dripping bioluminescent teal runoff.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Everyone still in one piece?"
+        },
+        {
+          "character": "Kaelen",
+          "line": "Barely. Remind me never to take the trash chute again."
+        }
+      ],
+      "camera": "Low-angle wide shot looking up at the angled chute opening as characters spill onto the grated floor, tilting down to follow their impact.",
+      "visual_prompt": "Cinematic 3D animation. Leo (24, messy dark hair, worn gray hoodie, dark jeans, sneakers), Mira (dark hair tied back, teal trench coat), Orin (silver hair, leather cloak), Kaelen (brass flight goggles, chitin duster), and Tarek (iridescent pale skin, cyan bioluminescent lines on jaw, charcoal tuning tunic) tumbling out of a massive ribbed bronze chute mouth onto a rusted iron drainage deck. Green-teal water drips around them. Low-angle dynamic framing, moody subterranean rim lighting with emerald runoff highlights. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Metallic clang of bodies hitting steel grating, rushing air from pneumatic pipe dying down, sloshing shallow water, heavy breathing.",
+      "continuity_notes": "Direct continuation from Episode 13 escape; clothes are scuffed and damp from the transit chute descent."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 6,
+      "location": "Sub-Spire Pneumatic Chute Basin",
+      "characters": [
+        "Mira",
+        "Tarek",
+        "Leo"
+      ],
+      "action": "Mira kneels on the wet grating, holding Orin's scorched brass astrolabe as its core rings spin rapidly on their own, casting pulsed geometric violet shadows across Tarek's watchful face.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The overload didn't burn it out. It recalibrated."
+        },
+        {
+          "character": "Tarek",
+          "line": "Not recalibrated. It is transmitting."
+        }
+      ],
+      "camera": "Medium close-up focusing on Mira's hands holding the glowing astrolabe, rack-focusing to Tarek's tense expression over her shoulder.",
+      "visual_prompt": "Cinematic 3D animation. Close-up on Mira holding a scorched brass astrolabe with spinning nested concentric rings emitting violet geometric light rays. In the background, Tarek (sharp silver-blue parted hair, glowing cyan jaw marks, charcoal tunic) looks downward with deep concern. Intricate lens flare, high contrast shadows, metallic reflections on wet iron. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "High-pitched vibrational hum rising in frequency, soft rhythmic clicks of interlocking brass gears, wet footsteps.",
+      "continuity_notes": "The brass astrolabe is visibly blackened around the edges from the Spire core overload in Ep 13."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Inversion Underflow Junction",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Kaelen",
+        "Mira",
+        "Tarek"
+      ],
+      "action": "The party steps to the edge of the catwalk, gazing out at a cavernous underground transit junction where rusted Chicago CTA Blue Line train cars hang inverted from the ceiling alongside giant glowing crystalline conduits.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Those are CTA cars... welded right into the bedrock."
+        },
+        {
+          "character": "Orin",
+          "line": "The initial rift pulled entire city blocks down into the sub-crust thirty years ago."
+        }
+      ],
+      "camera": "Extreme wide establishing shot panning slowly from the characters on the rusted catwalk to the massive cavern filled with inverted subway tracks and glowing crystalline root systems.",
+      "visual_prompt": "Cinematic 3D animation. Vast underground subterranean cavern where the top ceiling is lined with upside-down vintage Chicago El train tracks and silver subway cars, dripping water upwards toward the ceiling. Giant glowing cyan and amber crystal roots entwine with concrete pillars. Leo, Mira, Orin, Kaelen, and Tarek stand on a rusted catwalk in silhouette against the cavernous expanse. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Deep reverberating subterranean rumble, reverse water droplets splashing upwards, distant electrical hum of high-voltage conduits.",
+      "continuity_notes": "Visually confirms the hybridized borderland geology merging Chicago municipal infrastructure with Vaelen fantasy technology."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Inversion Underflow Junction - Rail Siding",
+      "characters": [
+        "Tarek",
+        "Orin",
+        "Mira"
+      ],
+      "action": "Tarek unholsters his dual-pronged acoustic tuning daggers, driving their tips into a copper junction track, causing a ringing pulse to damp the astrolabe's erratic violet beacon.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Weaver Prime uses harmonic homing spikes. If this relic hums for two minutes more, a hunter will drop."
+        },
+        {
+          "character": "Orin",
+          "line": "Then muffle it, boy. We didn't survive the spire just to be hunted like vermin."
+        }
+      ],
+      "camera": "Low medium shot centering on Tarek kneeling with his silver tuning blades buried into the copper rail, blue vibrational shockwaves rippling out in dust rings.",
+      "visual_prompt": "Cinematic 3D animation. Tarek (iridescent skin, charcoal tunic, silver pauldron) kneeling on a railroad tie, plunging two slender silver-pronged tuning daggers into a copper rail track. Concentric blue harmonic rings distort the air around him. Orin (rugged traveler, leather cloak) stands tall behind him with folded arms. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Loud bell-like acoustic strike resonating into a low bass harmonic drone, air pressure thrumming, dampening of the high-pitched astrolabe ring.",
+      "continuity_notes": "Demonstrates Tarek's acoustic tuning abilities established in his character profile."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 6,
+      "location": "Inversion Underflow Junction - Rail Siding",
+      "characters": [
+        "Mira",
+        "Leo",
+        "Orin"
+      ],
+      "action": "Mira flips open her leather-bound archive notebook with one hand while holding the dimmed astrolabe, comparing the newly revealed engraved runes against her hand-drawn Cartel border maps.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "Look at these new radial marks. They aren't Vaelen script. They're Chicago geographic coordinates—specifically Dearborn Street."
+        },
+        {
+          "character": "Leo",
+          "line": "My apartment is four blocks from Dearborn."
+        }
+      ],
+      "camera": "Over-the-shoulder shot looking past Mira's shoulder at her handwritten notes and the glowing brass astrolabe face, showing Leo leaning in.",
+      "visual_prompt": "Cinematic 3D animation. Over-the-shoulder medium shot. Mira's leather notebook filled with intricate ink sketches of dimensional portals and transit maps. In her hand, the brass astrolabe reveals tiny glowing numerical latitude and longitude etchings alongside alien runes. Leo leans in from the right, brow furrowed in sudden realization. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Paper rustling, faint metallic tick of astrolabe gears, distant metallic screeching from overhead tracks.",
+      "continuity_notes": "Advances Mystery m1 and m5 regarding why Chicago's coordinates are bound to the astrolabe."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 7,
+      "location": "Inversion Underflow Junction - Suspended Ceiling Track",
+      "characters": [
+        "Kaelen",
+        "Leo",
+        "Tarek"
+      ],
+      "action": "A six-legged Weaver Infiltrator drone, clad in segmented obsidian carapace plates with a pulsing red optical sensor, uncoils from the undercarriage of an inverted CTA car overhead and drops toward the catwalk.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Too late on the muffling, silver-hair! We got company dropping from the ceiling!"
+        }
+      ],
+      "camera": "High-angle plunge shot tracking behind the predatory obsidian drone as it detaches from the upside-down subway car and dives toward the characters below.",
+      "visual_prompt": "Cinematic 3D animation. A sleek, terrifying biomechanical Weaver Infiltrator construct—spider-like with obsidian chitin plates, razor limbs, and a central crimson-ringed optic sensor—dropping through zero-gravity mist from an inverted rusty Chicago El train car above toward the catwalk. Dramatic vertical composition.",
+      "audio_prompt": "Piercing mechanical screech, hiss of pneumatic hydraulic limbs releasing, wind rushing as the drone falls.",
+      "continuity_notes": "First physical encounter with a Weaver Prime frontline combat construct following the broadcast in Episode 13."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 7,
+      "location": "Inversion Underflow Junction - Central Track Bed",
+      "characters": [
+        "Kaelen",
+        "Leo"
+      ],
+      "action": "Kaelen aims her magnetic grapple gauntlet at an overhead iron girder, firing the tether to swing horizontally through the inverted gravity pocket and kick the descending drone off course.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Kaelen, watch the tether line!"
+        }
+      ],
+      "camera": "Dynamic tracking shot following Kaelen as she swings through the air in an arc, her boots slamming into the drone's armored thorax.",
+      "visual_prompt": "Cinematic 3D animation. Kaelen (brass flight goggles down over eyes, chitin duster flaring, glowing green coils on her magnetic gauntlet) swings horizontally across a cavernous rift on a steel cable, delivering a two-footed kick into the side of the obsidian Weaver drone. Sparks and green induction lightning flare upon impact. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Whir and clatter of pneumatic grapple cable firing, resonant metallic thud of boots striking chitin armor, electrical spark burst.",
+      "continuity_notes": "Kaelen's grapple gauntlet induction coils are visibly green, consistent with her character anchor."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 6,
+      "location": "Inversion Underflow Junction - Central Track Bed",
+      "characters": [
+        "Tarek",
+        "Leo",
+        "Kaelen"
+      ],
+      "action": "The staggered drone rights itself on the iron rails, but Tarek hurls one of his tuning daggers straight through its crimson optic lens, pinning its head to the steel track while Leo smashes a dislodged steel rebar into its power coupler.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Now, Leo! Break the resonance node!"
+        }
+      ],
+      "camera": "Tight medium action shot. Tarek's dagger strikes the optic in slow motion, followed instantly by Leo swinging the heavy rebar bar down with full force.",
+      "visual_prompt": "Cinematic 3D animation. Tarek's dual-pronged acoustic dagger vibrating violently as it impales the red sensor lens of the obsidian drone. Leo (gray hoodie sleeves pulled up, athletic build, determined grimace) drives a heavy jagged steel rebar bar directly into the creature's glowing violet thoracic core, showering sparks. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Shattering glass and ceramic crack, resonant tuning-fork vibration, heavy blunt impact of rebar on metal, mechanical whir winding down to dead silence.",
+      "continuity_notes": "Leo displays increasing physical competence and combat reflexes gained across recent encounters."
+    },
+    {
+      "scene_number": 9,
+      "duration_seconds": 6,
+      "location": "Subterranean CTA Signal Station Exterior",
+      "characters": [
+        "Mira",
+        "Orin",
+        "Kaelen"
+      ],
+      "action": "As the drone's lights fade, a heavy blast door marked with a faded Chicago Transit Authority logo and Cartel ward runes unseals with a hiss of steam behind them.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Behind us. Someone opened the bunker hatch."
+        },
+        {
+          "character": "Kaelen",
+          "line": "If it's more Cartel thugs, I'm out of ammo."
+        }
+      ],
+      "camera": "Medium shot framing Mira and Orin turning rapidly toward a heavily reinforced pneumatic bulkhead door sliding open in a cloud of pressurized vapor.",
+      "visual_prompt": "Cinematic 3D animation. A massive circular steel bunker door with a weathered Chicago CTA Blue Line logo stenciled across it, reinforced with glowing brass Cartel geometric wards. The hatch slides open horizontally, billowing white steam into the dark cavern. Mira draws her notebook close, while Orin raises his travel staff. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Deep mechanical clunk, hiss of releasing pressurized steam, scraping of heavy steel plates.",
+      "continuity_notes": "Introduces the entrance to a long-isolated hybrid survival bunker beneath the borderland."
+    },
+    {
+      "scene_number": 10,
+      "duration_seconds": 7,
+      "location": "Subterranean CTA Signal Station Airhead",
+      "characters": [
+        "Cidra Vance",
+        "Leo",
+        "Mira"
+      ],
+      "action": "A broad-shouldered woman wearing a hi-vis CTA jacket patched with chitin plates steps out of the steam, leveling a customized pneumatic torque wrench like a shotgun before lowering it upon seeing Leo's sneakers.",
+      "dialogue": [
+        {
+          "character": "Cidra Vance",
+          "line": "Canvas sneakers? Nobody from this godforsaken dust heap wears vintage Chicago footwear. Who the hell are you kids?"
+        },
+        {
+          "character": "Leo",
+          "line": "I'm Leo. We just dropped out of the Central Spire."
+        }
+      ],
+      "camera": "Over-the-shoulder shot looking past Cidra's pneumatic tool barrel at Leo and Mira, cutting to a low-angle hero framing of Cidra stepping into the station light.",
+      "visual_prompt": "Cinematic 3D animation. Cidra Vance (38, warm brown skin, braided dark hair in a red bandana, grease-stained cheeks, orange hi-vis CTA work jacket patched with insectoid chitin plates) holding a heavy pneumatic torque wrench with a glowing amber gauge. She stares in disbelief at Leo (wearing worn sneakers and hoodie). Warm industrial incandescent lighting spills from behind her. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Hiss of pneumatic valve on Cidra's tool, footsteps clacking on dry concrete, low hum of diesel-magic generator inside.",
+      "continuity_notes": "First appearance of Cidra Vance, establishing her distinctive hybrid survivor aesthetic."
+    },
+    {
+      "scene_number": 11,
+      "duration_seconds": 7,
+      "location": "Subterranean CTA Signal Station Interior",
+      "characters": [
+        "Cidra Vance",
+        "Orin",
+        "Tarek"
+      ],
+      "action": "Cidra waves the group into her cluttered maintenance station, filled with vacuum-tube CTA dispatch boards retrofitted with glowing Vaelen crystal cores and Cartel telegraph wires.",
+      "dialogue": [
+        {
+          "character": "Cidra Vance",
+          "line": "Get inside before the rest of the swarm locks onto your signatures. You broke the spire, didn't you?"
+        },
+        {
+          "character": "Tarek",
+          "line": "We neutralized the spire's siphon, but opened the threshold. Weaver Prime has locked onto Earth."
+        }
+      ],
+      "camera": "Medium pan shot through the cramped signal station, showing retrofitted 1990s CTA transit monitors, maps of Chicago subways crossed with glowing dimensional fault lines.",
+      "visual_prompt": "Cinematic 3D animation. Interior of a retrofitted underground CTA signal dispatch booth. Vintage green CRT monitors and brass-cased Vaelen crystals pulse with synchronized telemetry. Cidra leads Orin, Tarek, and the party past workbenches covered in disassembled transit parts, copper coils, and dimensional compasses. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Chatter of high-speed mechanical relays, CRT static buzz, footsteps on metal flooring, door slamming shut and locking with heavy deadbolts.",
+      "continuity_notes": "Explains how someone could survive in the borderland using Chicago infrastructure."
+    },
+    {
+      "scene_number": 12,
+      "duration_seconds": 8,
+      "location": "Subterranean CTA Signal Station Comm Array",
+      "characters": [
+        "Cidra Vance",
+        "Leo",
+        "Mira",
+        "Orin",
+        "Tarek"
+      ],
+      "action": "Cidra plugs Orin's astrolabe into a central bronze-and-copper interface cradle; instantly, the main panoramic projector blazes to life, projecting a volumetric live feed of Chicago's skyline above them.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "It's a live optical relay. That's Lake Michigan."
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Look closer, kid. Look at what's coming through the clouds."
+        }
+      ],
+      "camera": "Slow dolly-in toward the volumetric holographic projection floating in the center of the dark room, illuminating all five characters' stunned faces in blue light.",
+      "visual_prompt": "Cinematic 3D animation. A large volumetric 3D hologram hovering over a round console. The hologram shows Chicago's night skyline under torrential rain, with Lake Michigan and the Sears Tower clearly visible—but descending through storm clouds above the city are three colossal, black geometric Weaver dreadnoughts trailing violet lightning tethers. Blue light reflects on Leo, Mira, Orin, Tarek, and Cidra. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Deep booming volumetric hum, crackle of static electricity, distant thunder sound transmitted through the audio receiver, stunned silence from the group.",
+      "continuity_notes": "Reveals the catastrophic consequence of Episode 13's broadcast: Weaver Prime's fleet is already entering Earth's atmosphere."
+    },
+    {
+      "scene_number": 13,
+      "duration_seconds": 8,
+      "location": "Subterranean CTA Signal Station Maintenance Bay",
+      "characters": [
+        "Leo",
+        "Cidra Vance",
+        "Tarek",
+        "Kaelen",
+        "Mira",
+        "Orin"
+      ],
+      "action": "Leo steps up to the glass observation portal pointing toward a sealed subterranean rail tunnel where an armored, dual-drive hybrid CTA locomotive sits idling on a reinforced track.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "That tunnel... does it lead back to the surface in Chicago?"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Straight under the Loop. But we've got less than an hour before those Weaver dreadnoughts sever the dimensional anchor and seal Earth off forever."
+        }
+      ],
+      "camera": "Low-angle dramatic slow push-in on Leo's determined face silhouetted against the armored hybrid locomotive, ending on a tight shot of his eyes reflecting the train's amber headlamp.",
+      "visual_prompt": "Cinematic 3D animation. In the dark maintenance bay behind reinforced glass, a heavy, armored vintage CTA train engine modified with chitin armor plates and brass resonance exhaust pipes sits ready on tracks. Leo (dark hair, gray hoodie, resolute expression) stares into the reflection as the train's dual amber headlights flare to life, casting dramatic golden beams across his face. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Heavy diesel turbine turning over, deep rumbling engine ignition, resonant horn blast echoing down the subterranean tunnel, sharp cinematic cliffhanger sting.",
+      "continuity_notes": "Direct launchpad hook for Episode 15: an urgent race on the hybrid locomotive back to Chicago to stop Weaver Prime."
+    }
+  ],
+  "ending_hook": "With less than an hour before Weaver Prime's dreadnoughts sever Earth's dimensional anchor above Chicago, Leo and his allies fire up Cidra's armored hybrid CTA locomotive to launch a desperate, high-speed charge up the inverted rift tracks straight into the heart of the Loop.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Subterranean CTA Signal Station, Sub-Spire Borderland Basin",
+      "portal_status": "The Central Spire is destroyed. Weaver Prime has locked onto Earth's broadcast coordinates, and three colossal Weaver dreadnoughts have begun descending through storm clouds over Chicago's Loop, threatening to sever the dimensional anchor within the hour.",
+      "environmental_features": "Subterranean inverted gravity cavern, hybridized Chicago CTA subway tracks and Vaelen crystalline conduit roots, retrofitted Cartel-CTA survival bunker with working rail access to Earth."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party intercept the three Weaver dreadnoughts over Chicago before they sever Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m4",
+        "description": "Will the modified hybrid CTA locomotive withstand the dimensional pressure of traveling directly up through the rift track to the Chicago Loop?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e10",
+        "description": "The party escaped through the chute into the Inversion Underflow Junction and defeated a pursuing Weaver Infiltrator drone with Tarek and Leo's coordinated strike."
+      },
+      {
+        "event_id": "e11",
+        "description": "They encountered stranded CTA engineer Cidra Vance inside a fortified subterranean signal station."
+      },
+      {
+        "event_id": "e12",
+        "description": "The astrolabe interfaced with Cidra's comm array, revealing a live holographic transmission showing Weaver Prime dreadnoughts arriving over Chicago."
+      },
+      {
+        "event_id": "e13",
+        "description": "Cidra revealed a hybrid armored CTA locomotive that can travel the subterranean rift track directly beneath the Chicago Loop before the threshold is sealed."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities and visual traits consistent.",
+      "Invent new characters, places and plotlines when narratively useful.",
+      "Maintain cause and effect across episodes.",
+      "Weaver dreadnoughts are currently in Chicago's atmosphere; a ticking clock of under one hour exists to return to Earth."
+    ],
+    "recent_episode_summaries": [
+      "Episode 12: Leo, Mira, Orin, and Kaelen crossed a high-tension cable to reach the Central Spire. Pinned by Archivist Selas, Mira managed to drive Orin's brass astrolabe into the core console, initiating a massive spatial overload.",
+      "Episode 13: Triggered by Mira's astrolabe overload, the Central Spire fractured into an anti-gravity cascade as Selas was incapacitated. Rogue operative Tarek intervened to reveal the surge broadcast Earth's coordinates to Weaver Prime, causing Chicago to invert in the sky. Mira reclaimed the scorched relic, and the team escaped down a pneumatic chute.",
+      "Episode 14: After tumbling into an inverted underground junction, the team destroyed a Weaver Infiltrator drone and took refuge in a retrofitted CTA signal station maintained by stranded engineer Cidra Vance. Interfacing the astrolabe with the station revealed Weaver dreadnoughts already descending on Chicago, prompting a desperate plan to ride an armored hybrid locomotive straight back to the Loop.",
+      "Episode 14: Plummeting through an exhaust chute after the Central Spire's collapse, Leo and his companions crash into an inverted subterranean junction where Chicago transit infrastructure merges with alien bedrock. After repelling a predatory Weaver Infiltrator drone with Tarek's sonic blades and Leo's brute force, the group is sheltered inside a retrofitted CTA signal station by stranded Chicago engineer Cidra Vance. Docking the scorched astrolabe into Cidra's comm array projects a terrifying volumetric broadcast of three colossal Weaver dreadnoughts breaching storm clouds over downtown Chicago, leaving the team less than an hour to board an armored hybrid locomotive and race up the rift tracks to save Earth."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
