@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 15,
+  "next_episode_number": 16,
   "world_state": {
-    "current_location": "Subterranean CTA Signal Station, Sub-Spire Borderland Basin",
-    "portal_status": "The Central Spire is destroyed. Weaver Prime has locked onto Earth's broadcast coordinates, and three colossal Weaver dreadnoughts have begun descending through storm clouds over Chicago's Loop, threatening to sever the dimensional anchor within the hour.",
-    "environmental_features": "Subterranean inverted gravity cavern, hybridized Chicago CTA subway tracks and Vaelen crystalline conduit roots, retrofitted Cartel-CTA survival bunker with working rail access to Earth."
+    "current_location": "Jackson Red Line Subway Station, Chicago Loop Subterranean",
+    "portal_status": "The team successfully crossed the rift tracks into Earth. The rift tunnel behind them collapsed due to dimensional shear. Dreadnoughts are maneuvering in the storm above Chicago while Weaver vanguard spires have already anchored within the subway infrastructure.",
+    "environmental_features": "Flooded subterranean concrete Chicago CTA subway tunnels, shattered white-tiled platforms impaled by bioluminescent Weaver resonance spires, flickering fluorescent city transit power mixed with alien energy."
   },
   "characters": [
     {
@@ -106,55 +106,54 @@
     },
     {
       "mystery_id": "m2",
-      "description": "Can the party intercept the three Weaver dreadnoughts over Chicago before they sever Earth's dimensional anchor?"
+      "description": "Can the party destroy or deactivate the Weaver resonance spires in Chicago's subway network before the orbital dreadnoughts sever Earth's dimensional anchor?"
     },
     {
       "mystery_id": "m3",
       "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
     },
     {
-      "mystery_id": "m4",
-      "description": "Will the modified hybrid CTA locomotive withstand the dimensional pressure of traveling directly up through the rift track to the Chicago Loop?"
+      "mystery_id": "m5",
+      "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
     },
     {
-      "mystery_id": "m5",
-      "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe?"
+      "mystery_id": "m6",
+      "description": "How far into downtown Chicago has the Weaver ground vanguard spread from Jackson Station?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e10",
-      "description": "The party escaped through the chute into the Inversion Underflow Junction and defeated a pursuing Weaver Infiltrator drone with Tarek and Leo's coordinated strike."
+      "event_id": "e14",
+      "description": "Orin mounted the scorched astrolabe into Cidra's hybrid CTA locomotive navigation array."
     },
     {
-      "event_id": "e11",
-      "description": "They encountered stranded CTA engineer Cidra Vance inside a fortified subterranean signal station."
+      "event_id": "e15",
+      "description": "Weaver Phase Stalkers breached the depot, forcing Leo and Mira to manually free the track switch under fire."
     },
     {
-      "event_id": "e12",
-      "description": "The astrolabe interfaced with Cidra's comm array, revealing a live holographic transmission showing Weaver Prime dreadnoughts arriving over Chicago."
+      "event_id": "e16",
+      "description": "The hybrid locomotive launched up the inverted vertical rift incline and crossed the dimensional threshold back to Chicago."
     },
     {
-      "event_id": "e13",
-      "description": "Cidra revealed a hybrid armored CTA locomotive that can travel the subterranean rift track directly beneath the Chicago Loop before the threshold is sealed."
+      "event_id": "e17",
+      "description": "The party arrived at the Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities and visual traits consistent.",
-    "Invent new characters, places and plotlines when narratively useful.",
-    "Maintain cause and effect across episodes.",
-    "Weaver dreadnoughts are currently in Chicago's atmosphere; a ticking clock of under one hour exists to return to Earth."
+    "The team is now physically back on Earth (Chicago Loop subway), but the rift behind them has collapsed.",
+    "Ticking clock continues: Weaver dreadnoughts are in the atmosphere above Chicago, and ground spires are actively anchoring below."
   ],
   "recent_episode_summaries": [
-    "Episode 12: Leo, Mira, Orin, and Kaelen crossed a high-tension cable to reach the Central Spire. Pinned by Archivist Selas, Mira managed to drive Orin's brass astrolabe into the core console, initiating a massive spatial overload.",
-    "Episode 13: Triggered by Mira's astrolabe overload, the Central Spire fractured into an anti-gravity cascade as Selas was incapacitated. Rogue operative Tarek intervened to reveal the surge broadcast Earth's coordinates to Weaver Prime, causing Chicago to invert in the sky. Mira reclaimed the scorched relic, and the team escaped down a pneumatic chute.",
-    "Episode 14: After tumbling into an inverted underground junction, the team destroyed a Weaver Infiltrator drone and took refuge in a retrofitted CTA signal station maintained by stranded engineer Cidra Vance. Interfacing the astrolabe with the station revealed Weaver dreadnoughts already descending on Chicago, prompting a desperate plan to ride an armored hybrid locomotive straight back to the Loop.",
-    "Episode 14: Plummeting through an exhaust chute after the Central Spire's collapse, Leo and his companions crash into an inverted subterranean junction where Chicago transit infrastructure merges with alien bedrock. After repelling a predatory Weaver Infiltrator drone with Tarek's sonic blades and Leo's brute force, the group is sheltered inside a retrofitted CTA signal station by stranded Chicago engineer Cidra Vance. Docking the scorched astrolabe into Cidra's comm array projects a terrifying volumetric broadcast of three colossal Weaver dreadnoughts breaching storm clouds over downtown Chicago, leaving the team less than an hour to board an armored hybrid locomotive and race up the rift tracks to save Earth."
+    "Episode 13: Central Spire collapsed into anti-gravity cascade; Tarek joined the group; Earth coordinates broadcast to Weaver Prime.",
+    "Episode 14: Team sheltered in subterranean signal station with engineer Cidra Vance and discovered Weaver dreadnoughts invading Chicago.",
+    "Episode 15: The team launches Cidra's armored hybrid locomotive under heavy attack by Weaver Phase Stalkers, rocketing up the inverted rift tracks back to Earth only to emerge in a dark, flooded Chicago subway station already infested with alien resonance spires.",
+    "Episode 15: With less than an hour before Weaver Prime's dreadnoughts sever Chicago's dimensional anchor, the team must launch Cidra Vance's retrofitted hybrid CTA locomotive. When Weaver Phase Stalkers breach the depot to destroy the engine, Leo and Mira make a desperate sprint to clear the calcified track switch, sending the armored train hurtling up the inverted rift rail directly into Chicago's infested subway system."
   ],
-  "last_episode_title": "Below the Inversion",
-  "last_updated_utc": "2026-12-06T16:00:50.402800+00:00",
+  "last_episode_title": "Express Track Zero",
+  "last_updated_utc": "2026-12-07T20:15:02.103554+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,
-  "last_episode_generation_model": "gemini-3.7-flash"
+  "last_episode_generation_model": "gemini-3.8-flash"
 }
