@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 16,
+  "next_episode_number": 17,
   "world_state": {
-    "current_location": "Jackson Red Line Subway Station, Chicago Loop Subterranean",
-    "portal_status": "The team successfully crossed the rift tracks into Earth. The rift tunnel behind them collapsed due to dimensional shear. Dreadnoughts are maneuvering in the storm above Chicago while Weaver vanguard spires have already anchored within the subway infrastructure.",
-    "environmental_features": "Flooded subterranean concrete Chicago CTA subway tunnels, shattered white-tiled platforms impaled by bioluminescent Weaver resonance spires, flickering fluorescent city transit power mixed with alien energy."
+    "current_location": "Jackson Red Line Subway Station & Mezzanine Stairs to Dearborn Street, Chicago Loop",
+    "portal_status": "Dimensional rift tunnel behind them remains collapsed. The underground Weaver siphon spire tapping Chicago's 600V third-rail transit grid has been physically severed, shutting down local ground anchoring; however, Weaver dreadnoughts have entered lower atmosphere directly over the Chicago Loop.",
+    "environmental_features": "Flooded CTA subway platforms with shattered tiles, smoking disconnected electrical substations, dissolving cyan crystal dust, street exits shaking under the weight of atmospheric warship thrusters, flashing emergency lights from surface traffic."
   },
   "characters": [
     {
@@ -97,6 +97,16 @@
       "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
       "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
       "first_seen_episode": 14
+    },
+    {
+      "name": "Hector Cruz",
+      "age": 44,
+      "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+      "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+      "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+      "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+      "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+      "first_seen_episode": 16
     }
   ],
   "open_mysteries": [
@@ -106,7 +116,7 @@
     },
     {
       "mystery_id": "m2",
-      "description": "Can the party destroy or deactivate the Weaver resonance spires in Chicago's subway network before the orbital dreadnoughts sever Earth's dimensional anchor?"
+      "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
     },
     {
       "mystery_id": "m3",
@@ -119,6 +129,10 @@
     {
       "mystery_id": "m6",
       "description": "How far into downtown Chicago has the Weaver ground vanguard spread from Jackson Station?"
+    },
+    {
+      "mystery_id": "m7",
+      "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
     }
   ],
   "important_events": [
@@ -136,22 +150,27 @@
     },
     {
       "event_id": "e17",
-      "description": "The party arrived at the Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
+      "description": "The party arrived at Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
+    },
+    {
+      "event_id": "e18",
+      "description": "The team allied with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and manually severed Jackson substation's high-voltage busbar, detonating the subway's alien siphon spire as dreadnoughts descended over downtown Chicago."
     }
   ],
   "continuity_rules": [
-    "Keep recurring character identities and visual traits consistent.",
-    "The team is now physically back on Earth (Chicago Loop subway), but the rift behind them has collapsed.",
-    "Ticking clock continues: Weaver dreadnoughts are in the atmosphere above Chicago, and ground spires are actively anchoring below."
+    "Keep recurring character identities and visual traits consistent across all scenes.",
+    "The team is on Earth in the Chicago Loop; the subway third-rail siphon in Jackson station is offline, but surface invasion is now visible.",
+    "Hector Cruz is allied with the group and brings CTA subway access keys and technical knowledge of Loop infrastructure.",
+    "Tarek's acoustic daggers specifically counter Weaver crystalline structures by tuning into their vibrational harmonic frequencies."
   ],
   "recent_episode_summaries": [
-    "Episode 13: Central Spire collapsed into anti-gravity cascade; Tarek joined the group; Earth coordinates broadcast to Weaver Prime.",
     "Episode 14: Team sheltered in subterranean signal station with engineer Cidra Vance and discovered Weaver dreadnoughts invading Chicago.",
-    "Episode 15: The team launches Cidra's armored hybrid locomotive under heavy attack by Weaver Phase Stalkers, rocketing up the inverted rift tracks back to Earth only to emerge in a dark, flooded Chicago subway station already infested with alien resonance spires.",
-    "Episode 15: With less than an hour before Weaver Prime's dreadnoughts sever Chicago's dimensional anchor, the team must launch Cidra Vance's retrofitted hybrid CTA locomotive. When Weaver Phase Stalkers breach the depot to destroy the engine, Leo and Mira make a desperate sprint to clear the calcified track switch, sending the armored train hurtling up the inverted rift rail directly into Chicago's infested subway system."
+    "Episode 15: The team launched Cidra's armored hybrid locomotive under heavy attack by Weaver Phase Stalkers, rocketing up inverted rift tracks back to Earth only to crash-land in a flooded Chicago subway station infested with alien resonance spires.",
+    "Episode 16: Arriving in the flooded Jackson Red Line station, the team discovers Weaver vanguard spires siphoning the city's 600V third-rail grid. Joining forces with barricaded CTA supervisor Hector Cruz, Leo and the party defeat Weaver Skitter-Drones and manually trip the substation breaker, shattering the local spire just as Weaver dreadnoughts begin blotting out the Chicago skyline above.",
+    "Episode 16: Following their crash-landing into the flooded Jackson Red Line station, Leo and his crew discover that Weaver vanguard spires are tapping the third-rail electrical transit grid to ground their orbital invasion fleet. Teaming up with trapped CTA supervisor Hector Cruz, the group battles swarming Skitter-Drones to reach the high-voltage transformer vault. Using Tarek's acoustic resonance daggers to crack the alien crystal and Hector's insulated crowbar to force the mechanical switch, they sever the primary busbar and shatter the underground anchor spire—only to hear emergency sirens and look up toward the street exits, where massive Weaver dreadnoughts have already breached the storm clouds directly above downtown Chicago."
   ],
-  "last_episode_title": "Express Track Zero",
-  "last_updated_utc": "2026-12-07T20:15:02.103554+00:00",
+  "last_episode_title": "Third Rail Harmonic",
+  "last_updated_utc": "2026-12-08T19:05:42.925149+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,

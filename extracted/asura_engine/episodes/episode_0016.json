@@ -1,0 +1,408 @@
+{
+  "episode_number": 16,
+  "title": "Third Rail Harmonic",
+  "logline": "Back on Earth in the flooded tunnels of Jackson Station, Leo and the team discover the Weaver vanguard is hijacking Chicago's third-rail transit grid to anchor orbital dreadnoughts, forcing a desperate raid on the substation breakers alongside a barricaded CTA supervisor.",
+  "previously_on": "Episode 15: With less than an hour before Weaver Prime's dreadnoughts sever Chicago's dimensional anchor, the team must launch Cidra Vance's retrofitted hybrid CTA locomotive. When Weaver Phase Stalkers breach the depot to destroy the engine, Leo and Mira make a desperate sprint to clear the calcified track switch, sending the armored train hurtling up the inverted rift rail directly into Chicago's infested subway system.",
+  "story_summary": "Following their crash-landing into the flooded Jackson Red Line station, Leo and his crew discover that Weaver vanguard spires are tapping the third-rail electrical transit grid to ground their orbital invasion fleet. Teaming up with trapped CTA supervisor Hector Cruz, the group battles swarming Skitter-Drones to reach the high-voltage transformer vault. Using Tarek's acoustic resonance daggers to crack the alien crystal and Hector's insulated crowbar to force the mechanical switch, they sever the primary busbar and shatter the underground anchor spire—only to hear emergency sirens and look up toward the street exits, where massive Weaver dreadnoughts have already breached the storm clouds directly above downtown Chicago.",
+  "new_characters": [
+    {
+      "name": "Hector Cruz",
+      "age": 44,
+      "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+      "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+      "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+      "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+      "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape."
+    }
+  ],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 6,
+      "location": "Jackson Red Line Subway Station - Northbound Track Bed",
+      "characters": [
+        "Cidra Vance",
+        "Leo",
+        "Orin"
+      ],
+      "action": "The armored hybrid CTA locomotive grinds along flooded steel rails with screeching sparks and thrown spray, slamming to a halt against a buckled track bumper beside shattered white subway tile.",
+      "dialogue": [
+        {
+          "character": "Cidra Vance",
+          "line": "Emergency brakes locked. Keep your heads down!"
+        }
+      ],
+      "camera": "Low-angle tracking shot skimming inches above turbulent tunnel water as iron locomotive wheels lock and spark against flooded rails, settling on the battered cowcatcher.",
+      "visual_prompt": "Cinematic 3D animation. Low-angle tracking shot of a heavy armored CTA subway train skidding along submerged rails in Jackson Red Line station Chicago. Sparks shower into murky knee-deep water. Crumbling white-tiled subway tunnel walls are split by glowing cyan alien crystalline roots. Cidra Vance (38, brown skin, red bandana, hi-vis orange jacket) visible through cab glass hauling emergency air levers beside Leo (24, messy dark hair, gray hoodie). Volumetric damp subway atmosphere, flickering fluorescent tubes mixing with pulsating alien bioluminescence. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Deafening screech of metal train wheels locking on wet steel rails, explosive water spray, pneumatic brake hiss, followed by distant low atmospheric drone vibrating subterranean concrete.",
+      "continuity_notes": "Locomotive just emerged from the collapsed rift track seen in Episode 15; train is dented, steaming, and stationary in Jackson Red Line."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Jackson Red Line Subway Station - Platform Track 1",
+      "characters": [
+        "Orin",
+        "Mira",
+        "Leo"
+      ],
+      "action": "Orin kicks open the reinforced cab hatch and steps onto the cracked concrete platform, holding his glowing brass astrolabe which spins violently out of control.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "The astrolabe is screaming. We're on Earth, but the bedrock is warping."
+        },
+        {
+          "character": "Mira",
+          "line": "Look at the third rail. It isn't just carrying transit voltage."
+        }
+      ],
+      "camera": "Medium profile moving shot following Orin as he exits the steaming cab, panning across Mira and Leo as they look toward the electrified track bed.",
+      "visual_prompt": "Cinematic 3D animation. Medium shot. Orin (40, silver hair, rugged traveler's build, heavy leather cloak) steps onto a cracked concrete CTA subway platform holding a rapidly spinning brass astrolabe emitting frantic amber light. Beside him, Mira (26, dark tied-back hair, teal trench coat) and Leo (24, dark messy hair, worn gray hoodie) step into view. Murky water laps at the platform edge. White rectangular CTA columns and classic blue 'Jackson' station signage are cracked and threaded by pulsating cyan crystal tendrils. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Heavy boot steps on wet grit, whirring metallic clockwork gears of the astrolabe, electric crackle of live subway power surging with harmonic alien hum.",
+      "continuity_notes": "Orin holds the astrolabe mounted back into a handheld gimbal; platform signage confirms Jackson station in Chicago."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 7,
+      "location": "Jackson Red Line Subway Station - Central Platform Mezzanine Base",
+      "characters": [
+        "Tarek",
+        "Kaelen"
+      ],
+      "action": "Tarek glides silently onto the platform, unsheathing his dual-pronged acoustic daggers as he points toward a ten-foot Weaver resonance spire impaling a live CTA 600-volt power box.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "A Weaver siphon spire. It feeds on your city's electric pulse to anchor the sky."
+        },
+        {
+          "character": "Kaelen",
+          "line": "Then we pull the plug before their heavy cruisers park on Michigan Avenue."
+        }
+      ],
+      "camera": "Wide dynamic tilt shot starting from Tarek's glowing cyan jawline markings and drawn acoustic blades up to the towering translucent crystalline spire pulsing with electrical arcs.",
+      "visual_prompt": "Cinematic 3D animation. Wide tilt shot. Tarek (29, pale iridescent skin, short silver-blue hair, silk tuning tunic) unsheathes two-pronged acoustic daggers humming with cyan light. Beside him, Kaelen (22, brass flight goggles, chitin flight duster, glowing green grapple gauntlet) charges his weapon. A massive jagged translucent crystal spire is impaled straight through a metal CTA high-voltage relay box, drawing bright blue electrical arcs that surge up into the station ceiling. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "High-pitched vibrational drone of acoustic tuning daggers, mechanical whine of magnetic grapple coils, intense 600V electric hum and alien rhythmic throb.",
+      "continuity_notes": "Tarek's bioluminescent jaw markings pulse synchronously with the spire's alien resonance."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 8,
+      "location": "Jackson Red Line Subway Station - Turnstile Concourse",
+      "characters": [
+        "Leo",
+        "Cidra Vance",
+        "Kaelen"
+      ],
+      "action": "Three four-legged Weaver Skitter-Drones crawl down the tiled ceiling above the turnstiles, snapping razor mandibles, while Cidra unholsters her pneumatic torque wrench and points toward the locked substation iron door.",
+      "dialogue": [
+        {
+          "character": "Cidra Vance",
+          "line": "Substation breaker room is behind that steel cage. We dump the primary rail switch!"
+        },
+        {
+          "character": "Leo",
+          "line": "They know it too. Heads up!"
+        }
+      ],
+      "camera": "Over-the-shoulder shot from behind Leo and Cidra looking up the tiled stairs toward ceiling-mounted alien drones scuttling upside down toward them.",
+      "visual_prompt": "Cinematic 3D animation. Over-the-shoulder perspective behind Leo (24, gray hoodie) and Cidra Vance (38, hi-vis orange jacket, pneumatic wrench with amber pressure dial) facing the mezzanine stairs. Above them on the water-streaked white subway tiles, three Weaver Skitter-Drones (translucent geometric chitin, quadrupedal, glowing cyan eye clusters) scuttle upside down. In the background, steel turnstiles and an iron security gate marked 'CTA SUBSTATION - HIGH VOLTAGE'. Gritty, cinematic teal and amber lighting. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Skittering chitinous claws on wet ceramic tile, menacing insectoid chatter, pneumatic wrench pressure purge, splashing footsteps in standing water.",
+      "continuity_notes": "Weaver ground forces are active inside Chicago transit lines as dreadnoughts descend overhead."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 6,
+      "location": "Jackson Red Line Subway Station - Turnstile Concourse",
+      "characters": [
+        "Kaelen",
+        "Mira",
+        "Tarek"
+      ],
+      "action": "Kaelen fires his magnetic grapple gauntlet into a reinforced steel support beam, swinging around to deliver a two-boot dropkick into a descending drone, while Mira hurls an explosive archive canister to repel another.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Not on my watch, bugs!"
+        }
+      ],
+      "camera": "Rapid rotating orbital tracking shot following Kaelen's high-speed grapple swing across the concourse pillars into the impact against the drone.",
+      "visual_prompt": "Cinematic 3D animation. Dynamic action shot. Kaelen (22, chitin flight duster, brass goggles) swings on a glowing green magnetic cable tethered to a steel CTA I-beam, dropkicking a Weaver Skitter-Drone into a concrete pillar, shattering its crystalline carapace into luminous fragments. Mira (26, teal coat) in the background throws an alchemical brass canister that detonates in a flash of amber smoke against a second drone. Chicago transit posters and broken glass illuminate in the blast. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Cable zip and high-tension strain, heavy crunch of robotic carapace impact, concussive canister explosion, alien screech.",
+      "continuity_notes": "Kaelen's grapple gauntlet remains intact and functioning as established in earlier episodes."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 7,
+      "location": "Jackson Substation Gate - Mezzanine Corridor",
+      "characters": [
+        "Leo",
+        "Hector Cruz",
+        "Cidra Vance"
+      ],
+      "action": "Leo and Cidra reach the reinforced substation door to find it barred from the inside, but Hector Cruz kicks open the heavy steel access hatch from within, brandishing an insulated yellow bypass crowbar.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Get your asses inside! These glass roaches are chewing the primary transformers!"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Hector! You're alive! Tell me the Loop substation busbar still has manual release."
+        }
+      ],
+      "camera": "Medium low-angle shot pushing through the opening steel security hatch as Hector Cruz reveals himself against sparks inside the dark electrical control room.",
+      "visual_prompt": "Cinematic 3D animation. Medium shot. Heavy steel CTA utility door swings open. Hector Cruz (44, stocky Latino man, salt-and-pepper beard, CTA navy jumpsuit, white hardhat, soot on brow) grips an insulated yellow bypass crowbar and waves Leo (24, hoodie) and Cidra Vance (38, hi-vis jacket) inside. Behind Hector, massive industrial transformer cabinets and copper busbars spark violently with mixed orange electrical fire and creeping cyan crystal veins. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Heavy iron door clanking open, roaring electrical arc sizzle, Hector's gruff Chicago voice shouting over the industrial rumble.",
+      "continuity_notes": "First introduction of Hector Cruz, CTA transit supervisor trapped inside the Jackson substation."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 8,
+      "location": "Jackson Substation - Main Transformer Vault",
+      "characters": [
+        "Hector Cruz",
+        "Leo",
+        "Tarek"
+      ],
+      "action": "Inside the smoke-filled vault, Hector points to a massive mechanical rotary cutoff lever that has been frozen in place by crystalline root growth; Tarek strikes his acoustic dagger against the crystal, inducing a fracture frequency.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "The manual trip is calcified! When the grid blows, the whole Loop goes dark!"
+        },
+        {
+          "character": "Tarek",
+          "line": "Hold your ears. I am shattering the crystal lattice now."
+        }
+      ],
+      "camera": "Close-up tracking shot moving along the glowing alien crystal encasing the massive iron rotary switch, then pulling back to Tarek thrusting his acoustic blade into the core.",
+      "visual_prompt": "Cinematic 3D animation. Close-up to medium shot. A heavy industrial cast-iron high-voltage trip lever is trapped in thick crystalline tendrils glowing neon-cyan. Tarek (iridescent skin, silver-blue hair) plunges his double-pronged acoustic dagger directly into the crystal base. A violent circular sonic shockwave ripples through the air, causing micro-fractures to spiderweb rapidly across the alien mineral. Leo (gray hoodie) and Hector Cruz (white hardhat) shield their faces from flying glass shards. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Piercing acoustic resonance frequency hum, glass cracking and splintering under sonic stress, deep electrical 60 Hz hum rattling the room.",
+      "continuity_notes": "Tarek's acoustic tuning daggers are specifically designed to disrupt Weaver crystalline resonance structures."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 8,
+      "location": "Jackson Substation - Main Transformer Vault",
+      "characters": [
+        "Leo",
+        "Hector Cruz",
+        "Cidra Vance"
+      ],
+      "action": "With the crystal lattice cracked, Leo and Hector slam the insulated crowbar into the lever arm while Cidra hits the trip piston with her pneumatic wrench, hauling the colossal mechanical cutoff downward.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Pull! All together—now!"
+        },
+        {
+          "character": "Hector Cruz",
+          "line": "Down, damn it, down!"
+        }
+      ],
+      "camera": "Dynamic Dutch-angle medium two-shot focused on Leo and Hector straining their muscles against the crowbar, cutting into a close shot of the massive copper contact breaker slamming open.",
+      "visual_prompt": "Cinematic 3D animation. Dynamic Dutch-angle shot. Leo (24, gripping the insulated crowbar with both hands, veins showing on his neck) and Hector Cruz (44, straining his broad shoulders) haul down the massive cast-iron transformer cutoff lever. Cidra Vance fires her pneumatic wrench into the release catch with a hiss of amber steam. Giant 600V copper contact jaws snap open with a blinding white-and-cyan electrical arc flash, severing the conduit. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Strained vocal grunts, loud pneumatic release hiss, thunderous mechanical CLANG of high-voltage busbars disconnecting, followed by a violent electrical discharge pop.",
+      "continuity_notes": "Third-rail power to Jackson Station and the siphon spire is physically severed."
+    },
+    {
+      "scene_number": 9,
+      "duration_seconds": 9,
+      "location": "Jackson Red Line Subway Station - Street Stairs to Dearborn & Adams",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Tarek",
+        "Kaelen",
+        "Cidra Vance",
+        "Hector Cruz"
+      ],
+      "action": "The central spire out on the platform implodes into dissolving cyan dust; the team regroups at the base of the street exit stairs as city emergency sirens echo down from above, accompanied by the bone-shaking atmospheric thunder of a descending dreadnought.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The spire collapsed, but the ground shook from above. Not below."
+        },
+        {
+          "character": "Orin",
+          "line": "The sky has breached. The invasion has reached the surface of Chicago."
+        }
+      ],
+      "camera": "Slow crane-up shot from the smoke-filled flooded station floor, rising up the tiled staircase toward the street-level grates where flashing red and blue police lights and ominous dark cloud shadows filter through.",
+      "visual_prompt": "Cinematic 3D animation. Cinematic slow crane shot looking up the tiled stairs leading from Jackson station toward the Dearborn and Adams street exit. The central alien spire behind them shatters into harmless sparkling cyan dust. Leo (24, hoodie drenched and face smudged with soot), Mira, Orin, Kaelen, Tarek, Cidra, and Hector Cruz stand gathered at the stairs, looking upward in dread. Through the street grate above, turbulent storm clouds cast violet lightning shadows, red-and-blue Chicago police cruiser strobes flash, and the colossal hull shadow of a Weaver dreadnought glides across the cloudy sky. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Distant wailing Chicago police and fire sirens, fading hiss of alien dust settling, transitioning into an immense, bass-heavy sky rumble of an extraterrestrial warship's atmospheric engines shaking the street above.",
+      "continuity_notes": "The subway third-rail siphon has been neutralized, but Weaver Prime's dreadnought fleet is now visibly establishing low-altitude atmospheric presence over downtown Chicago."
+    }
+  ],
+  "ending_hook": "As the exhausted crew ascends toward the street grates at Dearborn and Adams, a descending Weaver dreadnought sweeps a blinding tractor beam across the Loop, triggering a citywide blackout that leaves Leo and his alien companions cornered between advancing drone swarms and a terrified, armed Chicago police perimeter.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Jackson Red Line Subway Station & Mezzanine Stairs to Dearborn Street, Chicago Loop",
+      "portal_status": "Dimensional rift tunnel behind them remains collapsed. The underground Weaver siphon spire tapping Chicago's 600V third-rail transit grid has been physically severed, shutting down local ground anchoring; however, Weaver dreadnoughts have entered lower atmosphere directly over the Chicago Loop.",
+      "environmental_features": "Flooded CTA subway platforms with shattered tiles, smoking disconnected electrical substations, dissolving cyan crystal dust, street exits shaking under the weight of atmospheric warship thrusters, flashing emergency lights from surface traffic."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
+      },
+      {
+        "mystery_id": "m6",
+        "description": "How far into downtown Chicago has the Weaver ground vanguard spread from Jackson Station?"
+      },
+      {
+        "mystery_id": "m7",
+        "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e14",
+        "description": "Orin mounted the scorched astrolabe into Cidra's hybrid CTA locomotive navigation array."
+      },
+      {
+        "event_id": "e15",
+        "description": "Weaver Phase Stalkers breached the depot, forcing Leo and Mira to manually free the track switch under fire."
+      },
+      {
+        "event_id": "e16",
+        "description": "The hybrid locomotive launched up the inverted vertical rift incline and crossed the dimensional threshold back to Chicago."
+      },
+      {
+        "event_id": "e17",
+        "description": "The party arrived at Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
+      },
+      {
+        "event_id": "e18",
+        "description": "The team allied with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and manually severed Jackson substation's high-voltage busbar, detonating the subway's alien siphon spire as dreadnoughts descended over downtown Chicago."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities and visual traits consistent across all scenes.",
+      "The team is on Earth in the Chicago Loop; the subway third-rail siphon in Jackson station is offline, but surface invasion is now visible.",
+      "Hector Cruz is allied with the group and brings CTA subway access keys and technical knowledge of Loop infrastructure.",
+      "Tarek's acoustic daggers specifically counter Weaver crystalline structures by tuning into their vibrational harmonic frequencies."
+    ],
+    "recent_episode_summaries": [
+      "Episode 14: Team sheltered in subterranean signal station with engineer Cidra Vance and discovered Weaver dreadnoughts invading Chicago.",
+      "Episode 15: The team launched Cidra's armored hybrid locomotive under heavy attack by Weaver Phase Stalkers, rocketing up inverted rift tracks back to Earth only to crash-land in a flooded Chicago subway station infested with alien resonance spires.",
+      "Episode 16: Arriving in the flooded Jackson Red Line station, the team discovers Weaver vanguard spires siphoning the city's 600V third-rail grid. Joining forces with barricaded CTA supervisor Hector Cruz, Leo and the party defeat Weaver Skitter-Drones and manually trip the substation breaker, shattering the local spire just as Weaver dreadnoughts begin blotting out the Chicago skyline above.",
+      "Episode 16: Following their crash-landing into the flooded Jackson Red Line station, Leo and his crew discover that Weaver vanguard spires are tapping the third-rail electrical transit grid to ground their orbital invasion fleet. Teaming up with trapped CTA supervisor Hector Cruz, the group battles swarming Skitter-Drones to reach the high-voltage transformer vault. Using Tarek's acoustic resonance daggers to crack the alien crystal and Hector's insulated crowbar to force the mechanical switch, they sever the primary busbar and shatter the underground anchor spire—only to hear emergency sirens and look up toward the street exits, where massive Weaver dreadnoughts have already breached the storm clouds directly above downtown Chicago."
+    ]
+  },
+  "generation_model": "gemini-3.8-flash"
+}
