@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 18,
+  "next_episode_number": 19,
   "world_state": {
-    "current_location": "Abandoned 1906 Chicago Freight Tunnel System, directly beneath Dearborn Street, Chicago Loop",
-    "portal_status": "Dimensional rift tunnel closed. Weaver dreadnoughts have entered lower atmosphere over downtown Chicago and deployed a massive crystalline grounding harpoon directly into Dearborn Street, establishing an electromagnetic extraction field that has paralyzed civilian communications and municipal power in the Loop.",
-    "environmental_features": "Flooded narrow-gauge subterranean freight tunnels built of aged white-painted brick and concrete, shielded from Weaver orbital radar; surface level above in full panic with rain, shattered glass, alien shock-lancers, and hovering dreadnought searchlights."
+    "current_location": "Subterranean 1906 Chicago Freight Tunnel System, junction beneath Dearborn and Adams Street, Chicago Loop",
+    "portal_status": "Dearborn Street grounding harpoon successfully shattered; local Loop electromagnetic pulse neutralized and emergency municipal power restored. Weaver orbital dreadnoughts breaking aerial holding patterns to regroup over Lake Michigan.",
+    "environmental_features": "Subterranean white-brick tunnels flooded with shallow rainwater and smoking crystal residue; surface emergency sirens and restored streetlights active across the Chicago Loop; secondary colossal alien construct emerging from Lake Michigan off Navy Pier."
   },
   "characters": [
     {
@@ -141,8 +141,8 @@
       "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
     },
     {
-      "mystery_id": "m8",
-      "description": "How can the team shatter the massive crystalline extraction harpoon planted in Dearborn Street before it pulls downtown Chicago into phase-collapse?"
+      "mystery_id": "m9",
+      "description": "What massive alien construct is surfacing from Lake Michigan off Navy Pier, and was the Dearborn Street harpoon merely a diversion to draw defense forces inland?"
     }
   ],
   "important_events": [
@@ -157,23 +157,28 @@
     {
       "event_id": "e19",
       "description": "Leo and the party breached street level at Dearborn Street during an active aerial invasion, teamed up with CPD Captain Angela Reyes at Federal Plaza, witnessed a Weaver orbital harpoon impale the street, and retreated into Chicago's abandoned 1906 freight tunnel system."
+    },
+    {
+      "event_id": "e20",
+      "description": "In the 1906 freight tunnels, Leo, Cidra, and Tarek linked acoustic tuning daggers to the city copper grounding grid and shattered the subterranean root of the Weaver harpoon, restoring Loop power as Coast Guard reports revealed an alien mega-construct surfacing in Lake Michigan."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities and visual traits consistent across all scenes.",
     "The team is on Earth in the Chicago Loop, currently operating within the abandoned subterranean 1906 Chicago Freight Tunnel system below Dearborn Street.",
     "Hector Cruz and Captain Angela Reyes are both allied with the party; Reyes brings CPD authority and tactical combat experience, while Cruz provides transit master keys and tunnel schematics.",
-    "Weaver atmospheric forces have deployed an EMP extraction harpoon on Dearborn Street that disables standard municipal electronics, making old non-electric infrastructure essential.",
-    "Tarek's acoustic tuning daggers specifically crack Weaver crystalline harmonics."
+    "The Dearborn Street EMP is neutralized and emergency municipal power is restoring across the Loop, reactivating police and transit radios.",
+    "Tarek's acoustic tuning daggers specifically crack Weaver crystalline harmonics.",
+    "A massive Weaver structure is now emerging three miles off Navy Pier in Lake Michigan."
   ],
   "recent_episode_summaries": [
-    "Episode 15: The team launched Cidra's armored hybrid locomotive under heavy attack by Weaver Phase Stalkers, rocketing up inverted rift tracks back to Earth only to crash-land in a flooded Chicago subway station infested with alien resonance spires.",
     "Episode 16: Arriving in flooded Jackson Red Line station, the team joined forces with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and severed the third-rail substation busbar to destroy an underground alien anchor spire just as Weaver dreadnoughts descended over the Chicago skyline.",
-    "Episode 17: Emerging onto rain-soaked Dearborn Street amidst total civilian panic, Leo and his crew witness Weaver dreadnoughts commanding the Chicago skyline. At Federal Plaza, they rescue pinned CPD Captain Angela Reyes from Weaver Shock-Lancers. When an orbital crystalline harpoon impales Dearborn Street and EMP-shuts down downtown, Hector and Orin guide the group down into Chicago's secret 1906 freight tunnel network to launch a subterranean counterstrike.",
-    "Episode 17: Breaching street level onto rain-slicked Dearborn Street, Leo and his companions discover downtown Chicago gripped by total panic as colossal Weaver dreadnoughts descend through storm clouds. When alien vanguard infantry assault a pinned Chicago Police unit at Federal Plaza, the team intervenes alongside veteran CTA supervisor Hector Cruz to rescue Captain Angela Reyes. With the city's power grid collapsing under orbital harpoons, Orin's astrolabe reveals their only path: Chicago's century-old subterranean freight tunnels."
+    "Episode 17: Breaching street level onto rain-slicked Dearborn Street, Leo and his companions discover downtown Chicago gripped by total panic as colossal Weaver dreadnoughts descend through storm clouds. When alien vanguard infantry assault a pinned Chicago Police unit at Federal Plaza, the team intervenes alongside veteran CTA supervisor Hector Cruz to rescue Captain Angela Reyes. With the city's power grid collapsing under orbital harpoons, Orin's astrolabe reveals their only path: Chicago's century-old subterranean freight tunnels.",
+    "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop—only for Hector's radio to intercept emergency reports of a colossal alien structure rising from Lake Michigan.",
+    "Episode 18: Sheltered inside the narrow 1906 Chicago Freight Tunnels beneath Dearborn Street, Leo and his allies discover the crystalline tip of the Weaver grounding harpoon penetrating subterranean bedrock. As alien hunter-drones descend through the fracture, Captain Reyes and Hector Cruz hold the perimeter while Leo, Tarek, and Cidra coordinate an acoustic-kinetic frequency strike that shatters the harpoon's anchor, re-energizing Chicago's emergency grid but exposing an ominous signal deep within the lakefront."
   ],
-  "last_episode_title": "Skyline Incursion",
-  "last_updated_utc": "2026-12-09T21:36:07.504290+00:00",
+  "last_episode_title": "The Hollow Grid",
+  "last_updated_utc": "2026-12-10T23:23:26.171876+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,

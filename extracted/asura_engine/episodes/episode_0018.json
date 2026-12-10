@@ -1,0 +1,377 @@
+{
+  "episode_number": 18,
+  "title": "The Hollow Grid",
+  "logline": "Sheltered inside the narrow 1906 Chicago Freight Tunnels beneath Dearborn Street, Leo and his allies discover the crystalline tip of the Weaver grounding harpoon penetrating subterranean bedrock. As alien hunter-drones descend through the fracture, Captain Reyes and Hector Cruz hold the perimeter wh",
+  "previously_on": "Episode 17: Breaching street level onto rain-slicked Dearborn Street, Leo and his companions discover downtown Chicago gripped by total panic as colossal Weaver dreadnoughts descend through storm clouds. When alien vanguard infantry assault a pinned Chicago Police unit at Federal Plaza, the team intervenes alongside veteran CTA supervisor Hector Cruz to rescue Captain Angela Reyes. With the city's power grid collapsing under orbital harpoons, Orin's astrolabe reveals their only path: Chicago's century-old subterranean freight tunnels.",
+  "story_summary": "Sheltered inside the narrow 1906 Chicago Freight Tunnels beneath Dearborn Street, Leo and his allies discover the crystalline tip of the Weaver grounding harpoon penetrating subterranean bedrock. As alien hunter-drones descend through the fracture, Captain Reyes and Hector Cruz hold the perimeter while Leo, Tarek, and Cidra coordinate an acoustic-kinetic frequency strike that shatters the harpoon's anchor, re-energizing Chicago's emergency grid but exposing an ominous signal deep within the lakefront.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Subterranean 1906 Freight Tunnel Junction beneath Dearborn and Adams Street",
+      "characters": [
+        "Leo",
+        "Hector Cruz",
+        "Captain Angela Reyes"
+      ],
+      "action": "Hector Cruz shines a halogen work lamp onto the curved white-brick tunnel ceiling where a colossal, glowing violet crystalline barb from the surface harpoon has punched down through fractured limestone.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Direct hit. That thing drove forty feet through Chicago bedrock like butter."
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "It's humming. It's drawing power straight into the municipal substrate."
+        }
+      ],
+      "camera": "Low-angle medium tracking shot pushing past Hector's raised lantern toward the pulsing, jagged crystal spear tip embedded overhead.",
+      "visual_prompt": "Cinematic 3D animation. In a narrow, arched 1906 freight tunnel of aged white-painted brick and rusty narrow-gauge rails, Hector Cruz (44, stocky, navy CTA jumpsuit, white hardhat) lifts a heavy halogen work lamp. Beside him stands Captain Angela Reyes (42, CPD tactical ballistic vest, badge #104, scar on left cheek). Leo (24, messy dark hair, gray hoodie, dark jeans) looks upward in dread. Above them, an enormous jagged crystalline harpoon tip glows with intense violet energy, spiderwebbing cracks across the damp vaulted ceiling. Atmospheric dust motes, water dripping, dark moody industrial lighting with vivid purple crystal illumination. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Deep, rumbling subterranean acoustic drone vibrating concrete, dripping water echoing in narrow tunnel, metallic click of lantern toggle, crisp commanding dialogue.",
+      "continuity_notes": "Directly continues from Episode 17 retreat into the 1906 freight tunnels; harpoon was dropped onto Dearborn Street above."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 6,
+      "location": "Subterranean 1906 Freight Tunnel Junction beneath Dearborn and Adams Street",
+      "characters": [
+        "Mira",
+        "Orin",
+        "Tarek"
+      ],
+      "action": "Mira unrolls Hector's archival transit blueprint across a rusted iron drainage conduit while Orin's brass astrolabe clicks frantically and Tarek draws a tuning dagger to test the crystal's vibration.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "It isn't an explosive. It's a phase-anchor syphon."
+        },
+        {
+          "character": "Tarek",
+          "line": "Harmonic frequency is Weaver-Prime standard. We shatter the core node, the surface lance rejects Earth's gravity."
+        }
+      ],
+      "camera": "Over-the-shoulder shot over Mira's teal trench coat toward Tarek tapping his dual-pronged blade against the air, visual harmonic rings expanding.",
+      "visual_prompt": "Cinematic 3D animation. Inside the damp 1906 Chicago freight tunnel, Mira (26, amber eyes, dark hair tied back, teal trench coat) leans over a faded blue linen tunnel map. Orin (40, silver hair, heavy traveler's cloak) monitors his brass astrolabe, its interlocking rings spinning in discordant spasms. Tarek (29, iridescent pale skin, glowing cyan geometric jawline lines, silver-blue hair) draws an acoustic tuning dagger. The fork emits faint cyan circular acoustic ripples through the humid air. Industrial grime, water puddle reflections, crisp stylized rendering. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "High-pitched crystalline ring from tuning fork reverberating against brick, mechanical ticking of astrolabe gears, rustling paper.",
+      "continuity_notes": "Tarek's acoustic tuning daggers were established in Episode 13 as specifically resonant against Weaver crystalline matrices."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Freight Tunnel Track Spur 4A, beneath Dearborn Street",
+      "characters": [
+        "Kaelen",
+        "Cidra Vance",
+        "Captain Angela Reyes"
+      ],
+      "action": "Kaelen spots skittering bioluminescent Weaver drone scavengers crawling through the fractured ceiling breach, prompting Captain Reyes to raise her tactical carbine and Cidra to ready her pneumatic torque wrench.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Hostiles dropping through the breach! Four... no, six of them!"
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Hold the choke point! Nothing reaches the core team!"
+        }
+      ],
+      "camera": "Rapid Dutch-angle tilt from Kaelen's pointing brass-goggled gauntlet up toward multiple multi-legged crystalline drones scuttling upside-down along the vaulted brickwork.",
+      "visual_prompt": "Cinematic 3D animation. Narrow curved brick tunnel. Kaelen (22, copper skin, brass flight goggles pushed to forehead, chitin flight duster) aims his magnetic grapple gauntlet upward with green induction coils flaring. Beside him, Cidra Vance (38, hi-vis orange CTA work jacket, red bandana) brandishes an amber-lit pneumatic torque wrench. Captain Angela Reyes fires a tactical CPD carbine with bright orange muzzle flashes. From the jagged ceiling fissure around the violet crystal, six translucent crystalline spider-drones skitter rapidly down the wet masonry. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Staccato tactical rifle gunfire echoing loudly in an enclosed brick tunnel, skittering chitinous claws on wet brick, hiss of pneumatic pressure from Cidra's wrench.",
+      "continuity_notes": "Weaver drone infiltrators follow the path carved by the harpoon; Reyes and Cidra establish defense perimeter."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Freight Tunnel Track Spur 4A, beneath Dearborn Street",
+      "characters": [
+        "Kaelen",
+        "Hector Cruz"
+      ],
+      "action": "Hector slams his insulated steel crowbar into an ancient tunnel gate switch, dropping a heavy iron floodgate down to slice one alien drone in half while Kaelen grapples another into the masonry.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Welcome to Chicago municipal engineering, you creepy bastard!"
+        }
+      ],
+      "camera": "Dynamic low tracking shot as the heavy rusted iron gate crashes downward into the shallow water, spraying rusty droplets across the lens.",
+      "visual_prompt": "Cinematic 3D animation. Hector Cruz (44, CTA supervisor uniform, white hardhat) throws his full weight onto a heavy cast-iron lever with his yellow-taped steel crowbar. A massive rusted iron floodgate violently slams down along ceiling tracks, smashing through a crystalline Weaver skitter-drone. Kaelen fires a glowing green magnetic grapple tether that yanks a second drone violently into the brick wall, causing it to shatter into glittering purple shards. Murky water splashes across rusted rails, cinematic motion blur. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Loud metallic clang of falling iron gate, screeching alien chitter cut off abruptly, hiss of green magnetic cable, rushing water splash.",
+      "continuity_notes": "Hector Cruz utilizes 1906 freight tunnel floodgate mechanisms known only to seasoned CTA maintenance staff."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Base of the Crystalline Harpoon Root, Central Tunnel Vault",
+      "characters": [
+        "Leo",
+        "Tarek",
+        "Cidra Vance",
+        "Orin"
+      ],
+      "action": "Cidra wrenches open an inspection panel on the ancient tunnel electrical grounding conduit, wiring Tarek's tuning dagger directly to the building's massive copper grounding strap while Leo steadies the resonant blade.",
+      "dialogue": [
+        {
+          "character": "Cidra Vance",
+          "line": "Hooked into the municipal copper return! We feed your acoustic spike into the entire Loop grounding grid!"
+        },
+        {
+          "character": "Leo",
+          "line": "If this backfires, the whole street drops on top of us!"
+        }
+      ],
+      "camera": "Tight two-shot on Leo's tense face and Cidra's grease-smudged hands bolting copper grounding clamps around Tarek's vibrating cyan blade.",
+      "visual_prompt": "Cinematic 3D animation. In the center of the subterranean vault, Leo (24, messy dark hair, gray hoodie soaked at cuffs) grips the hilt of a glowing cyan acoustic dagger with both hands, stabilizing it against intense vibration. Cidra Vance (38, hi-vis orange CTA jacket, amber pressure gauge glowing) uses her pneumatic torque wrench to secure thick braided copper electrical cables around the blade's base, anchoring it to a heavy industrial copper wall plate. Violet energy arcs from the crystal harpoon tip above, crackling against the cyan acoustic hum. Dramatic lighting, blue and violet electrical sparks. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Humming electrical feedback, high-voltage crackle, whining torque wrench tightening bolts, tense breathing and industrial clanking.",
+      "continuity_notes": "Leo demonstrates growing mechanical-tactical confidence; Cidra utilizes city grounding infrastructure to amplify Tarek's alien technology."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 9,
+      "location": "Base of the Crystalline Harpoon Root, Central Tunnel Vault",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Mira"
+      ],
+      "action": "Orin presses his brass astrolabe against Leo's shoulder, transferring the harmonic resonance coordinates into Leo, who drives the charged tuning dagger into the pulsating focal node of the alien crystal.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Now, Leo! Strike the harmonic node!"
+        },
+        {
+          "character": "Mira",
+          "line": "Channel the inversion frequency!"
+        }
+      ],
+      "camera": "Slow-motion push-in tracking Leo's thrust, swirling brass light from the astrolabe blending into the blinding cyan blade as it penetrates the deep purple crystal.",
+      "visual_prompt": "Cinematic 3D animation. Heroic focal shot. Leo (24, intense determined gaze, messy hair swept back by kinetic wind, worn gray hoodie) thrusts Tarek's cyan tuning dagger deep into a glowing violet nodal sphere embedded in the crystal harpoon root. Behind him, Orin (40, rugged, leather cloak) holds the glowing brass astrolabe, casting intricate golden celestial ring patterns over Leo's arms. Fractures of brilliant white-cyan light explode across the purple crystal, shattering its surface into thousands of luminous fractures. Volumetric light rays, intense chromatic aberration, cinematic particle effects. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Piercing acoustic glass-shattering sonic boom, deep sub-bass vibration echoing through bedrock, shimmering harmonic frequency chord.",
+      "continuity_notes": "Astrolabe provides dimensional coordinate calibration; Leo actively triggers the acoustic counter-frequency."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 8,
+      "location": "Dearborn Street Surface Intersection at Adams Street",
+      "characters": [
+        "Captain Angela Reyes"
+      ],
+      "action": "On the rain-swept street above, viewed through a storm grate, the massive three-story crystalline harpoon violently fractures into glowing dust, releasing a shockwave that knocks hovering Weaver skiff drones out of the rainy night sky.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "The anchor is gone! Power's rebooting across the block!"
+        }
+      ],
+      "camera": "Extreme wide establishing shot looking up from street level along Dearborn Street as the crystal spire detonates into a geyser of violet sparks, restoring streetlights in cascading sequence.",
+      "visual_prompt": "Cinematic 3D animation. Rain-drenched Dearborn Street, Chicago Loop at night. In the middle of the cracked asphalt between Federal Plaza and historic stone facades, the gigantic crystalline Weaver harpoon shatters in an upward eruption of sparkling violet-cyan dust. A colossal acoustic shockwave ripples outward, blowing back rain and causing two alien hovering skiff drones to tumble and crash into the street. Simultaneously, Chicago streetlamps and office tower emergency lights flicker back to amber and white life down the canyon of skyscrapers.",
+      "audio_prompt": "Massive outward acoustic implosion followed by thunderous shattering sound, raining glass and crystal dust, municipal power surge humming to life, Chicago sirens in the distant rain.",
+      "continuity_notes": "Shattering the underground root destabilizes the surface harpoon, restoring municipal Loop emergency power and ending the EMP blackout."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 7,
+      "location": "Subterranean 1906 Freight Tunnel Junction beneath Dearborn and Adams Street",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Hector Cruz",
+        "Tarek"
+      ],
+      "action": "In the smoking tunnel junction, Leo catches his breath among glittering crystal debris as Hector's handheld transit radio squawks to life with an urgent military and naval distress transmission.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The dreadnoughts above are breaking formation... but they aren't retreating."
+        },
+        {
+          "character": "Hector Cruz",
+          "line": "Listen to this radio traffic. Coast Guard says something's rising out of Lake Michigan."
+        }
+      ],
+      "camera": "Medium tracking shot circling Leo resting against the brick wall, pulling back to Hector holding up his static-crackling CTA radio as Mira and Tarek exchange grim glances.",
+      "visual_prompt": "Cinematic 3D animation. Subterranean 1906 freight tunnel littered with smoking violet crystal shards and trickling water. Leo (24, breathless, soot on cheek, gray hoodie sleeves damp) sits on an exposed steel conduit. Mira (26, analytical posture, notebook tucked in coat) looks upward toward the cracked ceiling. Hector Cruz (44, holding a yellow heavy-duty radio emitting green LED static light) stares at the speaker in disbelief. Tarek (29, wiping glowing blue dust from his tunic) listens intently. Warm emergency lights from restored CTA circuits illuminate the tunnel in dramatic contrast. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Crackling two-way emergency radio static, panicked Coast Guard dispatcher voice over radio: 'Mayday, all stations, colossal submerged structure surfacing three miles off Navy Pier...', low ambient hum of restored electrical conduits.",
+      "continuity_notes": "Sets up Episode 19 hook: Weaver dreadnoughts deployed the harpoon as a distraction while a secondary, colossal structure emerges from Lake Michigan."
+    }
+  ],
+  "ending_hook": "As restored municipal power lights up the Loop above, panicked Coast Guard distress calls broadcast over Hector's radio that a colossal Weaver continental siphon platform is breaching Lake Michigan off Navy Pier—locking onto Chicago's offshore water intake cribs to drain the city's power and fresh water into the dimensional rift unless Leo's team navigates the flooded deep-water lakefront tunnels to intercept it before total breach.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Subterranean 1906 Chicago Freight Tunnel System, junction beneath Dearborn and Adams Street, Chicago Loop",
+      "portal_status": "Dearborn Street grounding harpoon successfully shattered; local Loop electromagnetic pulse neutralized and emergency municipal power restored. Weaver orbital dreadnoughts breaking aerial holding patterns to regroup over Lake Michigan.",
+      "environmental_features": "Subterranean white-brick tunnels flooded with shallow rainwater and smoking crystal residue; surface emergency sirens and restored streetlights active across the Chicago Loop; secondary colossal alien construct emerging from Lake Michigan off Navy Pier."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
+      },
+      {
+        "mystery_id": "m7",
+        "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
+      },
+      {
+        "mystery_id": "m9",
+        "description": "What massive alien construct is surfacing from Lake Michigan off Navy Pier, and was the Dearborn Street harpoon merely a diversion to draw defense forces inland?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e17",
+        "description": "The party arrived at Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
+      },
+      {
+        "event_id": "e18",
+        "description": "The team allied with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and manually severed Jackson substation's high-voltage busbar, detonating the subway's alien siphon spire as dreadnoughts descended over downtown Chicago."
+      },
+      {
+        "event_id": "e19",
+        "description": "Leo and the party breached street level at Dearborn Street during an active aerial invasion, teamed up with CPD Captain Angela Reyes at Federal Plaza, witnessed a Weaver orbital harpoon impale the street, and retreated into Chicago's abandoned 1906 freight tunnel system."
+      },
+      {
+        "event_id": "e20",
+        "description": "In the 1906 freight tunnels, Leo, Cidra, and Tarek linked acoustic tuning daggers to the city copper grounding grid and shattered the subterranean root of the Weaver harpoon, restoring Loop power as Coast Guard reports revealed an alien mega-construct surfacing in Lake Michigan."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities and visual traits consistent across all scenes.",
+      "The team is on Earth in the Chicago Loop, currently operating within the abandoned subterranean 1906 Chicago Freight Tunnel system below Dearborn Street.",
+      "Hector Cruz and Captain Angela Reyes are both allied with the party; Reyes brings CPD authority and tactical combat experience, while Cruz provides transit master keys and tunnel schematics.",
+      "The Dearborn Street EMP is neutralized and emergency municipal power is restoring across the Loop, reactivating police and transit radios.",
+      "Tarek's acoustic tuning daggers specifically crack Weaver crystalline harmonics.",
+      "A massive Weaver structure is now emerging three miles off Navy Pier in Lake Michigan."
+    ],
+    "recent_episode_summaries": [
+      "Episode 16: Arriving in flooded Jackson Red Line station, the team joined forces with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and severed the third-rail substation busbar to destroy an underground alien anchor spire just as Weaver dreadnoughts descended over the Chicago skyline.",
+      "Episode 17: Breaching street level onto rain-slicked Dearborn Street, Leo and his companions discover downtown Chicago gripped by total panic as colossal Weaver dreadnoughts descend through storm clouds. When alien vanguard infantry assault a pinned Chicago Police unit at Federal Plaza, the team intervenes alongside veteran CTA supervisor Hector Cruz to rescue Captain Angela Reyes. With the city's power grid collapsing under orbital harpoons, Orin's astrolabe reveals their only path: Chicago's century-old subterranean freight tunnels.",
+      "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop—only for Hector's radio to intercept emergency reports of a colossal alien structure rising from Lake Michigan.",
+      "Episode 18: Sheltered inside the narrow 1906 Chicago Freight Tunnels beneath Dearborn Street, Leo and his allies discover the crystalline tip of the Weaver grounding harpoon penetrating subterranean bedrock. As alien hunter-drones descend through the fracture, Captain Reyes and Hector Cruz hold the perimeter while Leo, Tarek, and Cidra coordinate an acoustic-kinetic frequency strike that shatters the harpoon's anchor, re-energizing Chicago's emergency grid but exposing an ominous signal deep within the lakefront."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
