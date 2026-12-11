@@ -1,0 +1,428 @@
+{
+  "episode_number": 19,
+  "title": "The Abyssal Intake",
+  "logline": "Prompted by urgent Coast Guard reports of a massive aquatic emergence off Navy Pier, Leo and his companions navigate flooded Victorian-era subterranean freight tunnels toward the Chicago lakefront. Infiltrating the Jardine Water Purification Plant, they ally with veteran Chief Engineer Frank Kowalsk",
+  "previously_on": "Episode 18: Sheltered inside the narrow 1906 Chicago Freight Tunnels beneath Dearborn Street, Leo and his allies discover the crystalline tip of the Weaver grounding harpoon penetrating subterranean bedrock. As alien hunter-drones descend through the fracture, Captain Reyes and Hector Cruz hold the perimeter while Leo, Tarek, and Cidra coordinate an acoustic-kinetic frequency strike that shatters the harpoon's anchor, re-energizing Chicago's emergency grid but exposing an ominous signal deep within the lakefront.",
+  "story_summary": "Prompted by urgent Coast Guard reports of a massive aquatic emergence off Navy Pier, Leo and his companions navigate flooded Victorian-era subterranean freight tunnels toward the Chicago lakefront. Infiltrating the Jardine Water Purification Plant, they ally with veteran Chief Engineer Frank Kowalski to exterminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth.",
+  "new_characters": [
+    {
+      "name": "Frank Kowalski",
+      "age": 54,
+      "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+      "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+      "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+      "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+      "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun."
+    }
+  ],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Subterranean 1906 Chicago Freight Tunnel System, junction beneath Dearborn and Adams Street",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen",
+        "Tarek",
+        "Cidra Vance",
+        "Hector Cruz",
+        "Captain Angela Reyes"
+      ],
+      "action": "Restored municipal emergency bulbs flicker amber along the curved white-brick ceiling; Hector Cruz pins a linen 1910 freight spur map across a rusted transformer box as Captain Reyes adjusts her screeching tactical radio while Leo examines Orin's glowing astrolabe.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Coast Guard dispatch just confirmed: that thing breaching off Navy Pier is three miles wide and dragging the lake into the sky."
+        },
+        {
+          "character": "Hector Cruz",
+          "line": "Old coal spur connects to the 1950s intake bypass under Jardine Plant. We can reach the harbor waterline unseen."
+        }
+      ],
+      "camera": "Medium tracking shot gliding past the shattered crystalline harpoon debris, resting on Hector's weathered map, then tilting up to Leo and Orin as the astrolabe rings rotate toward the east.",
+      "visual_prompt": "Cinematic 3D animation. Subterranean 1906 Chicago freight tunnel with arched whitewashed brick walls and shallow pooling water. Leo (24, messy dark hair, worn gray hoodie, dark jeans), Mira (26, amber eyes, teal trench coat), Orin (40, silver hair, heavy leather cloak), Kaelen (22, copper skin, chitin-plated flight duster), Tarek (29, bioluminescent cyan resonance marks along jawline, charcoal tunic), Cidra Vance (38, hi-vis orange CTA jacket, braided hair), Hector Cruz (44, navy CTA jumpsuit, hardhat), and Captain Angela Reyes (42, CPD tactical vest with gold badge #104) huddled around an old linen architectural blueprint. Warm amber incandescent industrial bulb light mixing with faint cyan alien crystal residue. Volumetric dust, shallow reflective puddle reflections, stylized realistic rendering. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Flickering electric bulb hum, steady water dripping, crackling CPD police tactical radio static with fragmented frantic dispatch voices, heavy metallic click of Hector's bypass crowbar resting against iron.",
+      "continuity_notes": "Follows immediately from Episode 18. Emergency power has returned to the Loop grid; the shattered harpoon lies inactive on the tunnel floor; radio comms are restored."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 8,
+      "location": "Abandoned Illinois Tunnel Company Lakefront Spur, beneath Michigan Avenue and Randolph Street",
+      "characters": [
+        "Leo",
+        "Cidra Vance",
+        "Kaelen",
+        "Orin"
+      ],
+      "action": "Cidra Vance drives her heavy pneumatic torque wrench into the seized locking wheel of a massive 1950s cast-iron floodgate, forcing it open as Kaelen illuminates the rushing subterranean sluice water with her magnetic gauntlet while Leo braces the gate frame.",
+      "dialogue": [
+        {
+          "character": "Cidra Vance",
+          "line": "Gears are rusted solid, but the municipal bypass holds! Put your back into it, kid!"
+        },
+        {
+          "character": "Leo",
+          "line": "Water’s flowing backwards... the lake isn't draining into the river, it's getting pulled up!"
+        }
+      ],
+      "camera": "Low-angle dynamic push-in toward Cidra and Leo straining against the industrial iron valve wheel, then whip-panning down to turbulent black water flowing unnaturally against gravity through the culvert.",
+      "visual_prompt": "Cinematic 3D animation. Dark Victorian-era concrete culvert beneath Michigan Avenue, flooded shin-deep with rushing cold water. Cidra Vance (38, braided hair in red bandana, hi-vis orange CTA jacket) and Leo (24, messy dark hair, wet gray hoodie) wrenching open an immense corroded iron bulkhead. Kaelen (22, cropped black hair, brass goggles, chitin-plated duster) aiming her green-glowing electromagnetic gauntlet into the churning black water. Orin (40, silver hair, traveler's cloak) keeping watch behind them. Green magnetic arcs and cold tunnel shadows, crisp splashing water effects. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "High-torque pneumatic wrench screech, deep grinding groans of ancient cast-iron gears, rushing unnatural torrent of subterranean water splashing violently against concrete.",
+      "continuity_notes": "The party is traveling east toward the lakefront using forgotten subterranean logistics bypasses. Water flow reversal indicates the massive construct offshore is drawing immense fluid volume."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Jardine Water Purification Plant, Sub-Basement Intake Vault beneath Chicago Harbor",
+      "characters": [
+        "Frank Kowalski",
+        "Captain Angela Reyes",
+        "Mira",
+        "Hector Cruz"
+      ],
+      "action": "Inside a cavernous concrete pump chamber, Chief Engineer Frank Kowalski wrenches a colossal hydraulic pressure lever as crystalline black-ice veins creep out of an intake pipe; he spins around startled, aiming an orange marine flare gun at Captain Reyes as she emerges from the tunnel conduit.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Stand down! The intake screens are freezing from the inside out—who the hell breached my service bulkhead?!"
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "CPD Captain Reyes, Frank! We've got seven people and the only team on Earth that knows how to crack those crystals!"
+        }
+      ],
+      "camera": "Wide establishing angle of the massive industrial pump station with vibrating turquoise pipes, sweeping smoothly to a medium two-shot of Kowalski in lime coveralls aiming the flare gun at Reyes stepping through the hatch.",
+      "visual_prompt": "Cinematic 3D animation. Cavernous brutalist concrete water purification pump vault. Frank Kowalski (54, thick mustache, yellow-lime coveralls, hard hat with halogen beam) brandishing a safety-orange flare gun, standing over massive six-foot-diameter turquoise municipal pipes encrusted with jagged creeping black crystalline frost. Captain Angela Reyes (42, CPD tactical vest, badge gleaming) raising open palms with Hector Cruz (44, navy CTA jumpsuit) and Mira (26, teal coat) right behind her. Dramatic stark industrial lighting, sharp cold shadows, frost vapors rising from freezing steel. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Deep rhythmic industrial turbine hum, metallic hydraulic hiss of emergency relief valves, sharp cocking click of an emergency flare gun, echoing footsteps on wet diamond-plate steel flooring.",
+      "continuity_notes": "Introduces Frank Kowalski, chief operating engineer holding the line at Jardine Plant, the largest water filtration facility in the world located immediately north of Navy Pier."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 8,
+      "location": "Jardine Water Purification Plant, Central Filtration Sluice Catwalk",
+      "characters": [
+        "Leo",
+        "Tarek",
+        "Mira",
+        "Frank Kowalski",
+        "Orin"
+      ],
+      "action": "Frank leads the group across a trembling steel grate catwalk above churning filtration basins; Tarek kneels, touching his acoustic tuning dagger to the trembling metal railing as bioluminescent cyan resonance ripples spread across the frozen crust of the water.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "That spire rising off the harbor crib... it's pulling four million gallons a minute straight up into the clouds."
+        },
+        {
+          "character": "Tarek",
+          "line": "Not just water. Weaver dreadnoughts use pure freshwater to synthesize high-yield dimensional coolant. If they fill their fuel matrices, the entire atmospheric rift stabilizes permanently."
+        }
+      ],
+      "camera": "High-angle crane shot looking straight down through the steel catwalk mesh at the foaming, black-ice rimmed water basins, descending into a tight close-up of Tarek's glowing blade and Leo's alarmed expression.",
+      "visual_prompt": "Cinematic 3D animation. Industrial catwalk inside a vast filtration plant. Leo (24, messy dark hair, tense athletic stance) listening intently to Tarek (29, pale iridescent skin, glowing cyan jawline markings, charcoal tunic) kneeling on a wet diamond-plate walkway, pressing a bifurcated metallic tuning dagger against the steel handrail. Frank Kowalski (54, lime coveralls, safety glasses) pointing out the frozen basin below. Mira (26, dark hair, leather archive notebook tucked under arm) analyzing the frost formations. Cold blue atmospheric haze, vibrating industrial steam, vivid cyan energy veins. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Resonant metallic ring of Tarek's tuning dagger vibrating through the steel structure, deep bass aquatic undertow, distant muffled tectonic groans from Lake Michigan.",
+      "continuity_notes": "Tarek reveals the purpose of the Weaver mega-construct: freshwater extraction to cool and permanently anchor orbital Weaver dreadnoughts on Earth."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 7,
+      "location": "Jardine Water Purification Plant, Sub-Basement Intake Vault",
+      "characters": [
+        "Leo",
+        "Kaelen",
+        "Cidra Vance",
+        "Tarek"
+      ],
+      "action": "A three-foot intake grate violently blows outward in a geyser of pressurized black lake water as two amphibious Weaver 'Depth-Drifters'—multi-legged chitinous arachnid scouts with bioluminescent crystalline fins—scramble onto the catwalk, hissing shrilly.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Inbound! Crawlers with fins! Watch the catwalk!"
+        },
+        {
+          "character": "Leo",
+          "line": "They're guarding the intake valves—don't let them seal this floor!"
+        }
+      ],
+      "camera": "Over-the-shoulder shot behind Leo and Kaelen as the steel iron grate explodes toward the camera in slow motion, followed by a rapid zoom-in on the lead Depth-Drifter baring needle-sharp crystalline mandibles.",
+      "visual_prompt": "Cinematic 3D animation. Wet industrial chamber suddenly flooded with spraying cold lake water. Two Weaver Depth-Drifters—sleek, biomechanical four-legged arachnid creatures with dark chitinous carapaces, translucent crystalline swimming rudders, and pulsing violet sensory clusters—lunging across a wet yellow metal catwalk. Leo (24, sneakers skidding on wet steel) throwing up his arms defensively; Kaelen (22, brass flight goggles lowered) powering up her green-glowing grapple gauntlet; Cidra Vance (38) raising her heavy steel torque wrench. Splashing water droplets frozen in dynamic cinematic lighting. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Violent explosive rupture of metal bolts popping, explosive water geyser, piercing chitinous insectoid shriek, high-frequency electric hum of Kaelen's gauntlet charging.",
+      "continuity_notes": "Weaver ground forces include amphibious Depth-Drifters adapted for pipeline and aquatic infiltration."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 8,
+      "location": "Jardine Water Purification Plant, Sub-Basement Intake Vault",
+      "characters": [
+        "Tarek",
+        "Captain Angela Reyes",
+        "Frank Kowalski",
+        "Leo"
+      ],
+      "action": "Captain Reyes fires two tactical rounds into the lead Depth-Drifter's armored flank, staggering it; Frank Kowalski fires his marine flare gun point-blank into its underbelly, igniting a blinding crimson magnesium flare that illuminates Tarek slicing cleanly through its sensory core with an acoustic tuning dagger.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Eat maritime emergency flare, you oversized tick!"
+        },
+        {
+          "character": "Tarek",
+          "line": "Their shell is brittle under heat—strike the nodal joints now!"
+        }
+      ],
+      "camera": "Tight, fast-paced action sequence: three quick cuts tracking Reyes's muzzle flashes, Frank's flare ignition in blazing red light, culminating in Tarek's acrobatic jump strike severing the alien's crystalline dorsal fin.",
+      "visual_prompt": "Cinematic 3D animation. Intense close-quarters battle in a narrow industrial vault. Frank Kowalski (54, gritted teeth under mustache, lime coveralls) discharging a brilliant red magnesium flare from an orange flare gun directly into the thorax of a rearing Weaver Depth-Drifter. Captain Angela Reyes (42, tactical vest, fierce expression) firing a CPD standard-issue sidearm. Tarek (29, agile aerial leap, silver-blue hair) plunging a cyan-vibrating acoustic dagger down into the creature's shattered carapace. Brilliant contrast of crimson flare smoke, cyan vibrational shockwaves, and dark splashing water. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Sharp echoing gunshot cracks, blinding whoosh of the magnesium flare igniting with intense sizzling hiss, alien crystalline screech of agony, resonant harmonic slash as Tarek's blade connects.",
+      "continuity_notes": "The alien Depth-Drifter is vulnerable to combined thermal and acoustic disruption."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 7,
+      "location": "Jardine Water Purification Plant, East Service Stairwell to Lakeside Terrace",
+      "characters": [
+        "Leo",
+        "Hector Cruz",
+        "Mira",
+        "Orin"
+      ],
+      "action": "The party rushes up an emergency concrete stairwell as tremors shake dust from the ceiling; Hector slams the heavy crash bar of an exterior reinforced storm door open, exposing the team to howling lakeward gale winds and freezing rain.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Out the east exit! Leads straight to the harbor lock jetty!"
+        },
+        {
+          "character": "Mira",
+          "line": "Look at the atmospheric pressure readings—the whole lakefront is becoming a low-pressure vortex!"
+        }
+      ],
+      "camera": "Low-angle tracking shot running upward alongside Leo's muddy sneakers on industrial steel stairs, sweeping around as Hector shoves the crash door open to reveal whipping gray storm clouds and driving rain.",
+      "visual_prompt": "Cinematic 3D animation. Concrete stairwell with emergency exit signage. Leo (24, breathing heavily, soaking wet gray hoodie) bounding up the steps alongside Mira (26, holding her wind-blown teal coat shut) and Orin (40, cloak billowing). Hector Cruz (44, yellow harness, hardhat) shoving open a heavy industrial steel exterior door. Rain, gray mist, and storm winds immediately rushing inward, backlighting the characters in cold daylight. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Heavy panting breaths, steel stair treads clattering, massive metallic thud of the crash bar, followed by a sudden overwhelming roar of gale-force lake wind and lashing rain.",
+      "continuity_notes": "The team transitions from the subterranean infrastructure out onto the surface of the Lake Michigan shoreline."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 9,
+      "location": "Jardine Plant Lakeside Promenade, overlooking Chicago Harbor and Navy Pier",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Captain Angela Reyes",
+        "Frank Kowalski"
+      ],
+      "action": "The entire group steps out onto the wet concrete terrace gripping the safety rail; they stare out in sheer awe and horror at Lake Michigan where an eight-hundred-foot crystalline Weaver Siphon-Citadel towers out of the churning black waves off Navy Pier, drawing a cyclonic vertical water funnel directly into the belly of an orbital dreadnought.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "It’s not just a siphon... it’s an anchor gate. They're pulling the lake up to drop something else down."
+        },
+        {
+          "character": "Orin",
+          "line": "The Cradle of Weaver Prime. If that anchor locks into the lakebed, Earth becomes their permanent shipyard."
+        }
+      ],
+      "camera": "Epic panoramic pull-back: beginning tight on Leo’s rain-streaked, wide-eyed face and wind-blown dark hair, then executing a sweeping crane shot high above the Jardine Plant promenade to reveal Navy Pier's Ferris wheel dwarfed by the colossal alien crystalline citadel rising from the storm-tossed lake.",
+      "visual_prompt": "Cinematic 3D animation. Grand scale environmental vista. Leo (24, worn gray hoodie soaked in rain, expression of stunned realization), Captain Angela Reyes, Frank Kowalski, Orin, and Mira standing along the wet concrete railing of the Jardine Plant lakeside terrace. In the background across stormy Lake Michigan, Navy Pier and its iconic Ferris wheel stand silhouetted against a monstrous 800-foot geometric black-and-cyan crystalline alien citadel emerging from the churning whitecaps. A colossal cyclonic vortex of lake water swirls upward into the clouds, connecting the lake to a massive shadow of a Weaver orbital dreadnought hovering within the storm front. Epic cinematic lighting, cold gray-blue storm palette, dramatic scale. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Howling gale-force storm wind, roaring thunderous crash of millions of gallons of lake water being drawn upward into the sky, ominous low-frequency sub-bass acoustic drone resonating across the entire lakefront.",
+      "continuity_notes": "Earned cliffhanger hook: The true nature of the Lake Michigan emergence is revealed as the 'Cradle of Weaver Prime', turning Chicago Harbor into the planetary harvesting and anchoring gate for the entire invasion fleet."
+    }
+  ],
+  "ending_hook": "With Lake Michigan being drawn upward in a cyclonic vortex to cool the descending Weaver dreadnoughts, Frank Kowalski reveals an unmapped 1950s raw-water intake tunnel running straight beneath the offshore citadel, forcing the team to attempt a suicidal aquatic sabotage mission before the alien anchoring array permanently locks Earth into the Weaver fleet's grasp.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Jardine Water Purification Plant, lakeside observation promenade overlooking Chicago Harbor and Navy Pier",
+      "portal_status": "Dearborn Street grounding harpoon remains neutralized; Weaver forces have activated the Siphon-Citadel ('Cradle of Weaver Prime') in Lake Michigan three miles off Navy Pier, creating a colossal vertical freshwater vortex connecting the lake to orbital dreadnoughts.",
+      "environmental_features": "Gale-force rain and wind across the Chicago lakefront; lake water siphoning upward at four million gallons per minute; freezing black-ice encrusting water intake tunnels and harbor walls; emergency sirens active across downtown Chicago."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
+      },
+      {
+        "mystery_id": "m7",
+        "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
+      },
+      {
+        "mystery_id": "m9",
+        "description": "What massive alien construct is surfacing from Lake Michigan off Navy Pier, and was the Dearborn Street harpoon merely a diversion to draw defense forces inland?"
+      },
+      {
+        "mystery_id": "m10",
+        "description": "Can the party sabotage the Siphon-Citadel from the Chicago Harbor water intake cribs before Weaver Prime deploys its full fleet infrastructure onto Earth?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e17",
+        "description": "The party arrived at Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
+      },
+      {
+        "event_id": "e18",
+        "description": "The team allied with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and manually severed Jackson substation's high-voltage busbar, detonating the subway's alien siphon spire as dreadnoughts descended over downtown Chicago."
+      },
+      {
+        "event_id": "e19",
+        "description": "Leo and the party breached street level at Dearborn Street during an active aerial invasion, teamed up with CPD Captain Angela Reyes at Federal Plaza, witnessed a Weaver orbital harpoon impale the street, and retreated into Chicago's abandoned 1906 freight tunnel system."
+      },
+      {
+        "event_id": "e20",
+        "description": "In the 1906 freight tunnels, Leo, Cidra, and Tarek linked acoustic tuning daggers to the city copper grounding grid and shattered the subterranean root of the Weaver harpoon, restoring Loop power as Coast Guard reports revealed an alien mega-construct surfacing in Lake Michigan."
+      },
+      {
+        "event_id": "e21",
+        "description": "Using historic subterranean lake spurs, the team navigated to the Jardine Water Purification Plant, allied with Chief Engineer Frank Kowalski, defeated infiltrating amphibious Weaver Depth-Drifters, and surfaced on the lakefront terrace to witness the massive 800-foot 'Cradle of Weaver Prime' siphoning Lake Michigan into the orbiting dreadnoughts."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "The team is currently on the surface promenade of the Jardine Water Purification Plant overlooking Chicago Harbor and Navy Pier.",
+      "Frank Kowalski is now an active local ally with complete control over Jardine Plant intake valves and emergency harbor locks.",
+      "Captain Angela Reyes retains CPD tactical command authority and active radio connection with local emergency services.",
+      "Tarek's acoustic tuning daggers are established as the primary weapon against Weaver crystalline shells.",
+      "The Lake Michigan construct is an 800-foot Siphon-Citadel siphoning freshwater as coolant and establishing an anchor cradle for Weaver Prime."
+    ],
+    "recent_episode_summaries": [
+      "Episode 17: Breaching street level onto rain-slicked Dearborn Street, Leo and his companions discover downtown Chicago gripped by total panic as colossal Weaver dreadnoughts descend through storm clouds. When alien vanguard infantry assault a pinned Chicago Police unit at Federal Plaza, the team intervenes alongside veteran CTA supervisor Hector Cruz to rescue Captain Angela Reyes. With the city's power grid collapsing under orbital harpoons, Orin's astrolabe reveals their only path: Chicago's century-old subterranean freight tunnels.",
+      "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop—only for Hector's radio to intercept emergency reports of a colossal alien structure rising from Lake Michigan.",
+      "Episode 19: Guided by Hector Cruz's vintage transit maps and Cidra's engineering prowess, the team navigates flooded subterranean spurs to the Jardine Water Purification Plant near Navy Pier. Joining forces with gritty Chief Engineer Frank Kowalski, they eliminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the lakeside promenade into howling storm winds, the team beholds the terrifying scale of the invasion: an 800-foot alien Siphon-Citadel has erupted from Lake Michigan, siphoning millions of gallons of freshwater into the sky to fuel and permanently anchor the orbital invasion fleet.",
+      "Episode 19: Prompted by urgent Coast Guard reports of a massive aquatic emergence off Navy Pier, Leo and his companions navigate flooded Victorian-era subterranean freight tunnels toward the Chicago lakefront. Infiltrating the Jardine Water Purification Plant, they ally with veteran Chief Engineer Frank Kowalski to exterminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
