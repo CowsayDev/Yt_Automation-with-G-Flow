@@ -1,0 +1,399 @@
+{
+  "episode_number": 20,
+  "title": "The Siphon Conduit",
+  "logline": "Pinned by Weaver aerial raiders on the Jardine promenade, Leo and his allies plunge into the subterranean lakebed tunnels beneath Lake Michigan, racing an industrial maintenance railcar toward the heart of the Siphon-Citadel.",
+  "previously_on": "Episode 19: Prompted by urgent Coast Guard reports of a massive aquatic emergence off Navy Pier, Leo and his companions navigate flooded Victorian-era subterranean freight tunnels toward the Chicago lakefront. Infiltrating the Jardine Water Purification Plant, they ally with veteran Chief Engineer Frank Kowalski to exterminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth.",
+  "story_summary": "Under relentless aerial assault from Weaver skiffs on the Jardine Plant promenade, Leo and his allies correlate municipal blueprints with astrolabe telemetry to discover that the colossal Siphon-Citadel is anchored directly into Chicago's offshore William E. Dever intake crib. Guided by Chief Engineer Frank Kowalski, the crew descends into the subterranean high-lift pump chambers, forces open a vintage rail airlock, and powers up an antique electric maintenance car to navigate the historic brick conduit beneath Lake Michigan. As the car accelerates two miles offshore toward the heart of the siphon, alien crystalline taproots violently shatter the ceiling masonry, flooding the conduit and putting the speeding crew on an unavoidable collision course with the alien structure.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Jardine Water Purification Plant, Lakeside Observation Promenade",
+      "characters": [
+        "Leo",
+        "Frank Kowalski",
+        "Captain Angela Reyes",
+        "Mira"
+      ],
+      "action": "Frank points his brass valve wrench through torrential lakefront gale toward the churning freshwater vortex three miles offshore, while Captain Reyes shouts into her tactical radio and Leo shields his face from whipping spray.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "That spire sits dead over the Harrison-Dever intake crib! They’re tapping the deep tunnel line!"
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Coast Guard cutters can't get within two miles of that gravitational sheer!"
+        }
+      ],
+      "camera": "Wide dynamic tracking shot sweeping from the rain-lashed concrete balustrade of Jardine Plant out across the violent black waters of Lake Michigan to the colossal luminous cyan water-funnel connecting to dark orbital warships.",
+      "visual_prompt": "Cinematic 3D animation style. A storm-swept industrial promenade overlooking Lake Michigan. In the foreground, Frank Kowalski, broad-shouldered in lime-yellow high-visibility coveralls and hardhat, points a heavy brass valve wrench out into the storm. Beside him stands Leo, 24, athletic build with messy dark hair soaking wet, dressed in a saturated gray hoodie and jeans, grimacing against gale-force rain. Captain Angela Reyes in her dark navy CPD uniform and tactical ballistic vest holds a crackling radio to her ear. Mira, with sharp amber eyes in a soaked teal trench coat, checks a waterlogged leather notebook. In the background, three miles out into Lake Michigan, a colossal 800-foot crystalline Siphon-Citadel draws a four-million-gallon-per-minute vertical water vortex up into glowing storm clouds. Dramatic rim lighting from the cyan vortex, desaturated rainy teal and charcoal palette, volumetric spray. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Deafening roar of wind and cascading lake water, rhythmic mechanical hum of municipal pumps vibrating the concrete floor, crackle of static and urgent distorted voice on a police radio, low brassy orchestral swells.",
+      "continuity_notes": "Preserves wet costumes, Frank's wrench prop, Reyes's CPD radio, and the active 800-foot Siphon-Citadel established at the end of Episode 19."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 8,
+      "location": "Jardine Water Purification Plant, Lakeside Observation Promenade",
+      "characters": [
+        "Kaelen",
+        "Tarek",
+        "Orin"
+      ],
+      "action": "A sleek, diamond-hulled Weaver Harvester Skiff screams out of the low storm clouds, unleashing twin violet resonance energy bolts that obliterate a steel promenade floodlight tower; Kaelen raises her grapple gauntlet to target its stabilizer while Orin braces his astrolabe.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Aerial skiff closing fast! Clear the terrace!"
+        },
+        {
+          "character": "Orin",
+          "line": "Hold the line! It's tracking the harmonic frequency of the astrolabe!"
+        }
+      ],
+      "camera": "Low-angle rapid tilt up from Kaelen's glowing brass gauntlet into the descending alien craft as explosive violet plasma shatters the reinforced concrete parapet, sending sparks raining down.",
+      "visual_prompt": "Cinematic 3D animation. Low-angle dynamic action frame. Kaelen, lean athletic scavenger with copper skin, cropped black hair, brass flight goggles pushed over her forehead, and a chitin-plated flight duster, fires her magnetic grapple gauntlet toward an alien ship. Orin, silver-haired with a rugged leather cloak, holds a spinning brass astrolabe glowing with gold concentric dimensional rings. Above them, a triangular alien Weaver Harvester Skiff made of dark iridescent chitin and violet crystal glides through the downpour, firing twin crackling violet particle beams. Concrete debris and orange sparks shower the rain-slicked deck. Sharp depth of field, high-contrast action lighting. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Screech of high-frequency alien propulsion, violent explosion of shattered concrete and snapping steel, electric hiss of grapple induction coils, Orin's urgent gravelly command.",
+      "continuity_notes": "Kaelen's grapple gauntlet and Orin's astrolabe functionality maintained; promenade taking structural damage."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 7,
+      "location": "Jardine Water Purification Plant, Lakeside Observation Promenade",
+      "characters": [
+        "Tarek",
+        "Leo"
+      ],
+      "action": "Tarek slides across the wet tiles between Leo and an incoming violet energy blast, crossing his dual acoustic tuning daggers to project a resonant cyan harmonic barrier that deflects the blast into the churning lake.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Subsurface is our only cover! Move into the intake shaft!"
+        }
+      ],
+      "camera": "Over-the-shoulder medium tracking shot behind Leo as Tarek slides into frame, daggers striking in an explosive ring of acoustic ripples that shatters water droplets mid-air.",
+      "visual_prompt": "Cinematic 3D animation. Tarek, lean and agile with iridescent pale skin, bioluminescent cyan geometric lines pulsing along his jawline and neck, wearing a charcoal tuning tunic with an asymmetrical silver pauldron, cross-blocks two pronged acoustic daggers. A bright dome of vibrational cyan shockwaves deflects a searing violet plasma bolt into the frothing lake water below. Leo, in his drenched gray hoodie, ducks behind him, eyes wide with adrenaline. High-speed shutter effect capturing individual suspended vibrating raindrops, saturated cyan and violet reflections on wet granite. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Metallic crystalline strike of tuning daggers followed by a deep acoustic sonic pulse, sizzle of vaporized rain, explosive splash as deflected plasma hits Lake Michigan.",
+      "continuity_notes": "Tarek's defensive acoustic barrier confirms his utility against Weaver weaponry established in Episodes 13-18."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "location": "Jardine Plant, Subterranean High Lift Pump Gallery",
+      "characters": [
+        "Frank Kowalski",
+        "Hector Cruz",
+        "Cidra Vance",
+        "Leo"
+      ],
+      "action": "Frank kicks open a heavy cast-iron blast door, leading Hector and Cidra into a cavernous, green-tiled subterranean pump room where massive 1960s centrifugal pumps shudder under extreme negative hydraulic suction.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "The lakebed siphon reversed our intake pressure! These six-foot mains are gonna implode!"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Not if we equalize the vacuum at the sluice gate!"
+        }
+      ],
+      "camera": "Steadicam tracking shot moving backwards ahead of Frank, Hector, and Cidra as they rush down a steel grating catwalk flanked by towering emerald-painted municipal turbine pumps vibrating violently.",
+      "visual_prompt": "Cinematic 3D animation. Vast industrial underground pump room beneath Chicago with mid-century glazed green wall tiles, towering 20-foot-tall green centrifugal water pumps, and sweating cast-iron pipes wrapped in frost and condensation. Frank Kowalski runs forward, his yellow hardhat halogen beam cutting through drifting steam. Beside him, Hector Cruz in his navy CTA jumpsuit grips his yellow-taped steel crowbar, eyes darting to red-lining brass pressure gauges. Cidra Vance, broad-shouldered in her hi-vis orange jacket and red bandana, clutches her pneumatic torque wrench. Water jets spray from strained pipe seams. Dramatic industrial amber and green lighting, deep atmospheric perspective. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Deafening mechanical groaning of massive turbine pumps struggling against reverse flow, screech of metal bolts under sheer pressure, hiss of escaping high-pressure steam, heavy work boots clattering on steel catwalks.",
+      "continuity_notes": "Seamless transition from surface promenade to the deep mechanical levels of the Jardine Plant."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Jardine Plant, Sluice Gate Control Chamber",
+      "characters": [
+        "Mira",
+        "Orin",
+        "Captain Angela Reyes"
+      ],
+      "action": "Mira unrolls a century-old blueprint of Chicago's offshore water intake tunnels across a cast-iron control console while Orin holds the astrolabe over the diagram, projecting three-dimensional gold contour lines directly matching the alien spire's anchorage.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The Dever crib connects directly to this fourteen-foot brick tunnel beneath the lakebed."
+        },
+        {
+          "character": "Orin",
+          "line": "And the Siphon-Citadel has driven its crystalline tap straight through the crib's granite shaft."
+        }
+      ],
+      "camera": "Close-up slow tilt down from Mira’s determined face and Orin’s weathered profile to the glowing dimensional astrolabe projecting rotating golden holographic topography onto the vintage paper blueprints.",
+      "visual_prompt": "Cinematic 3D animation. Warm, moody interior lighting inside a vintage subterranean control booth. Mira, sharp amber eyes illuminated by golden light, presses a leather notebook against a sprawling historic municipal engineering blueprint. Orin, short silver hair and weathered traveler's features, rotates the intricate rings of his brass astrolabe. A sharp golden holographic lattice rises from the instrument, overlaying the 1930s Chicago water tunnel schematic and revealing a jagged crystalline spire penetrating the offshore intake chamber. Captain Reyes stands behind them in silhouette, checking the magazine of her CPD service sidearm. Rich golden holographic light contrasting with cold teal shadows. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Delicate clicking and whirring of brass gear-teeth, ethereal chime of holographic dimensional tethers, distant seismic shudder of Lake Michigan shaking the concrete foundations.",
+      "continuity_notes": "Directly links Chicago's real historical infrastructure (Dever Crib/lake tunnels) with Weaver crystalline infiltration."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 8,
+      "location": "Jardine Sub-Lakebed Rail Tunnel Air Lock",
+      "characters": [
+        "Cidra Vance",
+        "Hector Cruz",
+        "Frank Kowalski"
+      ],
+      "action": "Cidra clamps her pneumatic torque wrench onto a frozen airlock release wheel while Hector jams his bypass crowbar into the hydraulic latch, forcing open a heavy round vault hatch to reveal an antique electric maintenance railcar resting on rusted narrow-gauge tracks.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Old-school Chicago transit steel never fails! She's clear!"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Maintenance railcar has DC third-rail contact shoes. Frank, does this line still have juice?"
+        }
+      ],
+      "camera": "Medium tracking shot pushing past Cidra's straining arms as the massive steel wheel turns with a shower of rust and sparks, swinging the heavy round hatch open to frame the dark subterranean brick tunnel beyond.",
+      "visual_prompt": "Cinematic 3D animation. Industrial tunnel airlock chamber with massive riveted steel bulkhead doors encrusted with black ice and salt scale. Cidra Vance, grease smudged across her cheek beneath her red bandana, leans full body weight onto her glowing amber-gauge pneumatic wrench. Hector Cruz uses his yellow-taped crowbar as a lever, muscles tensed under his navy jumpsuit. The circular bulkhead swings inward, revealing a vintage 1940s open-sided steel tunnel service railcar sitting on narrow-gauge tracks inside a circular brick-lined tunnel that disappears into shadowy subterranean infinity. Atmospheric mist and sparks, gritty industrial realism. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Loud mechanical clang of unseating iron dogs, pneumatic hiss from Cidra's wrench, squeal of rusted steel hinges swinging open, echoing drip of subterranean water in the deep tunnel.",
+      "continuity_notes": "Introduces the tunnel transit method allowing the grounded party to travel beneath Lake Michigan toward the offshore crib."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 8,
+      "location": "Jardine Sub-Lakebed Rail Tunnel Air Lock",
+      "characters": [
+        "Leo",
+        "Tarek",
+        "Kaelen",
+        "Frank Kowalski"
+      ],
+      "action": "A cluster of translucent, bio-luminescent crystalline Weaver Leach-Drones skitters down the tunnel air vent toward them; Leo catches a thrown acoustic tuning prong from Tarek and slams it into the railcar's electrified bumper, discharging an acoustic shockwave that shatters the creatures into inert shards.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Everyone into the cart! Power's live from the emergency dynamos!"
+        },
+        {
+          "character": "Leo",
+          "line": "Keep them off the rear axle! Go, Frank, punch it!"
+        }
+      ],
+      "camera": "Dynamic low-angle handheld camera tracking Leo as he lunges forward, driving the metal prong into the railcar bumper, creating a blinding cyan arc that incinerates creeping crystal drones in the foreground.",
+      "visual_prompt": "Cinematic 3D animation. Fast-paced action composition. Leo, athletic, gray hoodie frayed at the cuffs, dark hair wildly disheveled, drives a twin-pronged silver tuning dagger into the reinforced steel bumper of a heavy electric tunnel car. A violent wave of electric-blue and cyan acoustic resonance ripples down the narrow brick tunnel, causing three multi-legged crystalline leach-drones to crack, glow blindingly, and shatter into shimmering glass dust. In the background, Kaelen helps Frank and Reyes scramble aboard the heavy open steel cart. Dramatic rim lighting, motion blur on the shattering crystal fragments, gritty dynamic perspective. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Skittering clatter of chitinous insectoid legs on brickwork, high-voltage electric crackle, resonant crystalline glass-shatter boom, Frank's bellow over the whine of an electric traction motor.",
+      "continuity_notes": "Leo demonstrates tactical resourcefulness by weaponizing Tarek's acoustic blades with the railcar's electrical charge."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 8,
+      "location": "Sub-Lakebed Intake Tunnel, Two Miles Offshore",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Kaelen",
+        "Tarek",
+        "Cidra Vance",
+        "Hector Cruz",
+        "Captain Angela Reyes",
+        "Frank Kowalski"
+      ],
+      "action": "The industrial railcar accelerates through the circular Victorian brick tunnel two hundred feet beneath Lake Michigan; suddenly, the ceiling arches shudder, cracking violently as glowing crystalline roots from the Siphon-Citadel pierce through the brick vault ahead, blocking their retreat.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Brace for impact! The lakebed is collapsing into the tunnel!"
+        },
+        {
+          "character": "Leo",
+          "line": "Don't brake! We're right under the Citadel!"
+        }
+      ],
+      "camera": "Wide frontal tracking shot mounted on the speeding railcar's front grille, rushing backwards through the claustrophobic brick tunnel as overhead masonry fractures and luminous cyan crystalline stalactites burst through the ceiling in explosive bursts of water and stone.",
+      "visual_prompt": "Cinematic 3D animation. Dynamic climactic sequence. A sturdy open-air industrial steel maintenance car speeds along narrow tracks through a 14-foot circular brick tunnel deep beneath Lake Michigan. Headlamps cast twin piercing yellow beams down the track. Aboard are Leo, Mira, Orin, Tarek, Kaelen, Cidra, Hector, Reyes, and Frank, braced against the steel sidebars. Just twenty yards ahead, the brick ceiling violently buckles: massive, jagged crystalline conduits pulsing with radiant cyan energy rupture through the masonry, accompanied by torrential torrents of lake water pouring through the fractures. Intense vibration, airborne brick dust, lens flares from the alien crystal roots, cinematic high-velocity action framing. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Screaming electric motor and rumbling steel wheels on iron rails, explosive crack of fracturing masonry and lakebed rock, catastrophic roar of surging pressurized lake water, orchestral tension building to a sudden cut.",
+      "continuity_notes": "Sets up the immediate cliffhanger: the team is trapped under the lake bed as the Weaver Siphon-Citadel breaches the tunnel directly before the offshore intake crib."
+    }
+  ],
+  "ending_hook": "With millions of gallons of freezing lake water rupturing the brick vault and pulsating alien crystalline roots barricading the narrow tracks, Leo must channel an acoustic discharge through the third rail before the speeding car violently crashes or drowns beneath Lake Michigan.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Historic 14-foot brick water intake tunnel beneath Lake Michigan, two miles offshore en route to the William E. Dever Crib",
+      "portal_status": "Siphon-Citadel ('Cradle of Weaver Prime') actively draining Lake Michigan at four million gallons per minute; its crystalline intake roots have punctured the submerged Chicago intake tunnel network, flooding sections of the subterranean line.",
+      "environmental_features": "Sub-lakebed brick tunnel under immense hydrostatic pressure; cascading water leaks and rupturing masonry; alien cyan crystal roots anchoring through the lakebed bedrock; gale and vortex raging on the surface above."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
+      },
+      {
+        "mystery_id": "m7",
+        "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
+      },
+      {
+        "mystery_id": "m10",
+        "description": "Can the party sabotage the Siphon-Citadel from the submerged intake cribs before the tunnel ceiling collapses and drowns the Chicago lakefront conduit?"
+      },
+      {
+        "mystery_id": "m11",
+        "description": "What is the biological or technological purpose of Weaver Prime anchoring directly into Lake Michigan's deep freshwater basin rather than saltwater oceans?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e22",
+        "description": "Under Weaver aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin matched municipal blueprints with astrolabe telemetry, discovering the Siphon-Citadel is anchored directly into the offshore William E. Dever intake crib."
+      },
+      {
+        "event_id": "e23",
+        "description": "The united party descended into the Jardine Plant's subterranean High Lift pump galleries and boarded an antique electric tunnel maintenance car in the sub-lakebed 14-foot intake line."
+      },
+      {
+        "event_id": "e24",
+        "description": "While speeding two miles out under Lake Michigan toward the Dever Crib, Weaver crystalline roots breached the Victorian brick ceiling, flooding the tunnel and putting the railcar on a collision course with the alien root structure."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "The team is currently inside the vintage electric railcar traveling through the 14-foot brick water tunnel two miles offshore under Lake Michigan.",
+      "Frank Kowalski knows the layout of the William E. Dever and Carter H. Harrison intake cribs.",
+      "Tarek's acoustic tuning blades conduct harmonic shockwaves through municipal electrical and metal conduits.",
+      "The tunnel is actively fracturing under hydrostatic pressure as Weaver Citadel roots puncture the ceiling."
+    ],
+    "recent_episode_summaries": [
+      "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop.",
+      "Episode 19: Guided by Hector Cruz's vintage transit maps and Cidra's engineering prowess, the team navigates flooded subterranean spurs to the Jardine Water Purification Plant near Navy Pier. Joining forces with gritty Chief Engineer Frank Kowalski, they eliminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth.",
+      "Episode 20: Pinned on the Jardine Plant promenade by an attacking Weaver aerial skiff, Tarek and Kaelen repel the raiders while Frank Kowalski and Mira identify the alien Siphon-Citadel's physical anchor: the offshore William E. Dever water intake crib. Entering the plant's sub-lakebed pump galleries, Cidra and Hector open a sealed airlock to a 1940s electric inspection railcar. The entire nine-person crew speeds along the 14-foot brick tunnel two miles beneath Lake Michigan, only for the ceiling to shatter as colossal crystalline Citadel roots punch through the bedrock, flooding the tunnel right in their path.",
+      "Episode 20: Under relentless aerial assault from Weaver skiffs on the Jardine Plant promenade, Leo and his allies correlate municipal blueprints with astrolabe telemetry to discover that the colossal Siphon-Citadel is anchored directly into Chicago's offshore William E. Dever intake crib. Guided by Chief Engineer Frank Kowalski, the crew descends into the subterranean high-lift pump chambers, forces open a vintage rail airlock, and powers up an antique electric maintenance car to navigate the historic brick conduit beneath Lake Michigan. As the car accelerates two miles offshore toward the heart of the siphon, alien crystalline taproots violently shatter the ceiling masonry, flooding the conduit and putting the speeding crew on an unavoidable collision course with the alien structure."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}

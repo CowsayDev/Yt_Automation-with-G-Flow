@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 20,
+  "next_episode_number": 21,
   "world_state": {
-    "current_location": "Jardine Water Purification Plant, lakeside observation promenade overlooking Chicago Harbor and Navy Pier",
-    "portal_status": "Dearborn Street grounding harpoon remains neutralized; Weaver forces have activated the Siphon-Citadel ('Cradle of Weaver Prime') in Lake Michigan three miles off Navy Pier, creating a colossal vertical freshwater vortex connecting the lake to orbital dreadnoughts.",
-    "environmental_features": "Gale-force rain and wind across the Chicago lakefront; lake water siphoning upward at four million gallons per minute; freezing black-ice encrusting water intake tunnels and harbor walls; emergency sirens active across downtown Chicago."
+    "current_location": "Historic 14-foot brick water intake tunnel beneath Lake Michigan, two miles offshore en route to the William E. Dever Crib",
+    "portal_status": "Siphon-Citadel ('Cradle of Weaver Prime') actively draining Lake Michigan at four million gallons per minute; its crystalline intake roots have punctured the submerged Chicago intake tunnel network, flooding sections of the subterranean line.",
+    "environmental_features": "Sub-lakebed brick tunnel under immense hydrostatic pressure; cascading water leaks and rupturing masonry; alien cyan crystal roots anchoring through the lakebed bedrock; gale and vortex raging on the surface above."
   },
   "characters": [
     {
@@ -151,52 +151,43 @@
       "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
     },
     {
-      "mystery_id": "m9",
-      "description": "What massive alien construct is surfacing from Lake Michigan off Navy Pier, and was the Dearborn Street harpoon merely a diversion to draw defense forces inland?"
+      "mystery_id": "m10",
+      "description": "Can the party sabotage the Siphon-Citadel from the submerged intake cribs before the tunnel ceiling collapses and drowns the Chicago lakefront conduit?"
     },
     {
-      "mystery_id": "m10",
-      "description": "Can the party sabotage the Siphon-Citadel from the Chicago Harbor water intake cribs before Weaver Prime deploys its full fleet infrastructure onto Earth?"
+      "mystery_id": "m11",
+      "description": "What is the biological or technological purpose of Weaver Prime anchoring directly into Lake Michigan's deep freshwater basin rather than saltwater oceans?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e17",
-      "description": "The party arrived at Jackson Red Line station in Chicago to discover alien Weaver vanguard spires already colonizing the subway."
+      "event_id": "e22",
+      "description": "Under Weaver aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin matched municipal blueprints with astrolabe telemetry, discovering the Siphon-Citadel is anchored directly into the offshore William E. Dever intake crib."
     },
     {
-      "event_id": "e18",
-      "description": "The team allied with CTA supervisor Hector Cruz, fought off Weaver Skitter-Drones, and manually severed Jackson substation's high-voltage busbar, detonating the subway's alien siphon spire as dreadnoughts descended over downtown Chicago."
+      "event_id": "e23",
+      "description": "The united party descended into the Jardine Plant's subterranean High Lift pump galleries and boarded an antique electric tunnel maintenance car in the sub-lakebed 14-foot intake line."
     },
     {
-      "event_id": "e19",
-      "description": "Leo and the party breached street level at Dearborn Street during an active aerial invasion, teamed up with CPD Captain Angela Reyes at Federal Plaza, witnessed a Weaver orbital harpoon impale the street, and retreated into Chicago's abandoned 1906 freight tunnel system."
-    },
-    {
-      "event_id": "e20",
-      "description": "In the 1906 freight tunnels, Leo, Cidra, and Tarek linked acoustic tuning daggers to the city copper grounding grid and shattered the subterranean root of the Weaver harpoon, restoring Loop power as Coast Guard reports revealed an alien mega-construct surfacing in Lake Michigan."
-    },
-    {
-      "event_id": "e21",
-      "description": "Using historic subterranean lake spurs, the team navigated to the Jardine Water Purification Plant, allied with Chief Engineer Frank Kowalski, defeated infiltrating amphibious Weaver Depth-Drifters, and surfaced on the lakefront terrace to witness the massive 800-foot 'Cradle of Weaver Prime' siphoning Lake Michigan into the orbiting dreadnoughts."
+      "event_id": "e24",
+      "description": "While speeding two miles out under Lake Michigan toward the Dever Crib, Weaver crystalline roots breached the Victorian brick ceiling, flooding the tunnel and putting the railcar on a collision course with the alien root structure."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
-    "The team is currently on the surface promenade of the Jardine Water Purification Plant overlooking Chicago Harbor and Navy Pier.",
-    "Frank Kowalski is now an active local ally with complete control over Jardine Plant intake valves and emergency harbor locks.",
-    "Captain Angela Reyes retains CPD tactical command authority and active radio connection with local emergency services.",
-    "Tarek's acoustic tuning daggers are established as the primary weapon against Weaver crystalline shells.",
-    "The Lake Michigan construct is an 800-foot Siphon-Citadel siphoning freshwater as coolant and establishing an anchor cradle for Weaver Prime."
+    "The team is currently inside the vintage electric railcar traveling through the 14-foot brick water tunnel two miles offshore under Lake Michigan.",
+    "Frank Kowalski knows the layout of the William E. Dever and Carter H. Harrison intake cribs.",
+    "Tarek's acoustic tuning blades conduct harmonic shockwaves through municipal electrical and metal conduits.",
+    "The tunnel is actively fracturing under hydrostatic pressure as Weaver Citadel roots puncture the ceiling."
   ],
   "recent_episode_summaries": [
-    "Episode 17: Breaching street level onto rain-slicked Dearborn Street, Leo and his companions discover downtown Chicago gripped by total panic as colossal Weaver dreadnoughts descend through storm clouds. When alien vanguard infantry assault a pinned Chicago Police unit at Federal Plaza, the team intervenes alongside veteran CTA supervisor Hector Cruz to rescue Captain Angela Reyes. With the city's power grid collapsing under orbital harpoons, Orin's astrolabe reveals their only path: Chicago's century-old subterranean freight tunnels.",
-    "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop—only for Hector's radio to intercept emergency reports of a colossal alien structure rising from Lake Michigan.",
-    "Episode 19: Guided by Hector Cruz's vintage transit maps and Cidra's engineering prowess, the team navigates flooded subterranean spurs to the Jardine Water Purification Plant near Navy Pier. Joining forces with gritty Chief Engineer Frank Kowalski, they eliminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the lakeside promenade into howling storm winds, the team beholds the terrifying scale of the invasion: an 800-foot alien Siphon-Citadel has erupted from Lake Michigan, siphoning millions of gallons of freshwater into the sky to fuel and permanently anchor the orbital invasion fleet.",
-    "Episode 19: Prompted by urgent Coast Guard reports of a massive aquatic emergence off Navy Pier, Leo and his companions navigate flooded Victorian-era subterranean freight tunnels toward the Chicago lakefront. Infiltrating the Jardine Water Purification Plant, they ally with veteran Chief Engineer Frank Kowalski to exterminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth."
+    "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop.",
+    "Episode 19: Guided by Hector Cruz's vintage transit maps and Cidra's engineering prowess, the team navigates flooded subterranean spurs to the Jardine Water Purification Plant near Navy Pier. Joining forces with gritty Chief Engineer Frank Kowalski, they eliminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth.",
+    "Episode 20: Pinned on the Jardine Plant promenade by an attacking Weaver aerial skiff, Tarek and Kaelen repel the raiders while Frank Kowalski and Mira identify the alien Siphon-Citadel's physical anchor: the offshore William E. Dever water intake crib. Entering the plant's sub-lakebed pump galleries, Cidra and Hector open a sealed airlock to a 1940s electric inspection railcar. The entire nine-person crew speeds along the 14-foot brick tunnel two miles beneath Lake Michigan, only for the ceiling to shatter as colossal crystalline Citadel roots punch through the bedrock, flooding the tunnel right in their path.",
+    "Episode 20: Under relentless aerial assault from Weaver skiffs on the Jardine Plant promenade, Leo and his allies correlate municipal blueprints with astrolabe telemetry to discover that the colossal Siphon-Citadel is anchored directly into Chicago's offshore William E. Dever intake crib. Guided by Chief Engineer Frank Kowalski, the crew descends into the subterranean high-lift pump chambers, forces open a vintage rail airlock, and powers up an antique electric maintenance car to navigate the historic brick conduit beneath Lake Michigan. As the car accelerates two miles offshore toward the heart of the siphon, alien crystalline taproots violently shatter the ceiling masonry, flooding the conduit and putting the speeding crew on an unavoidable collision course with the alien structure."
   ],
-  "last_episode_title": "The Abyssal Intake",
-  "last_updated_utc": "2026-12-11T23:53:51.328647+00:00",
+  "last_episode_title": "The Siphon Conduit",
+  "last_updated_utc": "2026-12-12T22:39:41.731617+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,
