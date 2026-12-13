@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 21,
+  "next_episode_number": 22,
   "world_state": {
-    "current_location": "Historic 14-foot brick water intake tunnel beneath Lake Michigan, two miles offshore en route to the William E. Dever Crib",
-    "portal_status": "Siphon-Citadel ('Cradle of Weaver Prime') actively draining Lake Michigan at four million gallons per minute; its crystalline intake roots have punctured the submerged Chicago intake tunnel network, flooding sections of the subterranean line.",
-    "environmental_features": "Sub-lakebed brick tunnel under immense hydrostatic pressure; cascading water leaks and rupturing masonry; alien cyan crystal roots anchoring through the lakebed bedrock; gale and vortex raging on the surface above."
+    "current_location": "Superstructure Rotunda of the William E. Dever Crib, two miles offshore Lake Michigan",
+    "portal_status": "Siphon-Citadel's intake turbine destabilized by reverse hydraulic detonation and astrolabe harmonic overload; siphon flow violently reversing back into Lake Michigan.",
+    "environmental_features": "Cavernous circular Victorian brick rotunda battered by Lake Michigan storm; central floor demolished into a roaring four-million-gallon maelstrom; shattered crystal shards raining from ceiling rigging; magnesium flare fire blazing in the intake turbine."
   },
   "characters": [
     {
@@ -127,6 +127,16 @@
       "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
       "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
       "first_seen_episode": 19
+    },
+    {
+      "name": "Overseer Malakor",
+      "age": 140,
+      "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+      "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+      "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+      "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+      "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+      "first_seen_episode": 21
     }
   ],
   "open_mysteries": [
@@ -152,42 +162,42 @@
     },
     {
       "mystery_id": "m10",
-      "description": "Can the party sabotage the Siphon-Citadel from the submerged intake cribs before the tunnel ceiling collapses and drowns the Chicago lakefront conduit?"
+      "description": "Can the party survive the reverse hydraulic cavitation of the Siphon-Citadel and escape the Dever Crib before the offshore structure collapses into Lake Michigan?"
     },
     {
       "mystery_id": "m11",
-      "description": "What is the biological or technological purpose of Weaver Prime anchoring directly into Lake Michigan's deep freshwater basin rather than saltwater oceans?"
+      "description": "Confirmed: Weaver Prime requires pure freshwater as an unmineralized cooling medium to prevent warp drives from catastrophic thermal meltdown. Can this vulnerability be used against the orbital fleet?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e22",
-      "description": "Under Weaver aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin matched municipal blueprints with astrolabe telemetry, discovering the Siphon-Citadel is anchored directly into the offshore William E. Dever intake crib."
+      "event_id": "e25",
+      "description": "Kaelen tethered the runaway maintenance car at the base of the Dever Crib riser shaft, allowing the crew to escape before it was crushed by flooded crystal roots."
     },
     {
-      "event_id": "e23",
-      "description": "The united party descended into the Jardine Plant's subterranean High Lift pump galleries and boarded an antique electric tunnel maintenance car in the sub-lakebed 14-foot intake line."
+      "event_id": "e26",
+      "description": "The team ascended into the William E. Dever Crib rotunda and confirmed that Lake Michigan's freshwater is being refined as warp-drive coolant for the orbital Weaver fleet."
     },
     {
-      "event_id": "e24",
-      "description": "While speeding two miles out under Lake Michigan toward the Dever Crib, Weaver crystalline roots breached the Victorian brick ceiling, flooding the tunnel and putting the railcar on a collision course with the alien root structure."
+      "event_id": "e27",
+      "description": "Weaver Overseer Malakor ambushed the crew in the crib rotunda with Praetorian sentinels, but Tarek locked blades with him, allowing Leo and Frank Kowalski to detonate an astrolabe-flare overload inside the primary siphon turbine."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
-    "The team is currently inside the vintage electric railcar traveling through the 14-foot brick water tunnel two miles offshore under Lake Michigan.",
-    "Frank Kowalski knows the layout of the William E. Dever and Carter H. Harrison intake cribs.",
-    "Tarek's acoustic tuning blades conduct harmonic shockwaves through municipal electrical and metal conduits.",
-    "The tunnel is actively fracturing under hydrostatic pressure as Weaver Citadel roots puncture the ceiling."
+    "The railcar has been destroyed/abandoned in the flooded sub-lakebed intake tunnel.",
+    "The entire team is currently inside the superstructure rotunda of the William E. Dever Crib, two miles offshore in Lake Michigan.",
+    "The siphon vortex is experiencing catastrophic reverse cavitation from Kowalski's flare and Leo's astrolabe discharge.",
+    "Overseer Malakor is engaged in direct combat on the central gantry."
   ],
   "recent_episode_summaries": [
-    "Episode 18: Inside the 1906 Chicago Freight Tunnels, the team locates the subterranean root of the Weaver grounding harpoon. While Captain Reyes, Kaelen, and Hector hold off swarming crystalline hunter-drones, Cidra connects Tarek's acoustic tuning blade to the city's copper grounding infrastructure. Guided by Orin's astrolabe, Leo drives the blade into the harpoon's nodal core, detonating the crystal spear and restoring municipal power to the Loop.",
-    "Episode 19: Guided by Hector Cruz's vintage transit maps and Cidra's engineering prowess, the team navigates flooded subterranean spurs to the Jardine Water Purification Plant near Navy Pier. Joining forces with gritty Chief Engineer Frank Kowalski, they eliminate amphibious Weaver Depth-Drifters sabotaging the municipal intake vaults. Emerging onto the storm-battered lakeside promenade, the team witnesses an eight-hundred-foot alien Siphon-Citadel siphoning millions of gallons of lake water into the clouds to fuel and permanently anchor the orbital invasion fleet over Earth.",
-    "Episode 20: Pinned on the Jardine Plant promenade by an attacking Weaver aerial skiff, Tarek and Kaelen repel the raiders while Frank Kowalski and Mira identify the alien Siphon-Citadel's physical anchor: the offshore William E. Dever water intake crib. Entering the plant's sub-lakebed pump galleries, Cidra and Hector open a sealed airlock to a 1940s electric inspection railcar. The entire nine-person crew speeds along the 14-foot brick tunnel two miles beneath Lake Michigan, only for the ceiling to shatter as colossal crystalline Citadel roots punch through the bedrock, flooding the tunnel right in their path.",
-    "Episode 20: Under relentless aerial assault from Weaver skiffs on the Jardine Plant promenade, Leo and his allies correlate municipal blueprints with astrolabe telemetry to discover that the colossal Siphon-Citadel is anchored directly into Chicago's offshore William E. Dever intake crib. Guided by Chief Engineer Frank Kowalski, the crew descends into the subterranean high-lift pump chambers, forces open a vintage rail airlock, and powers up an antique electric maintenance car to navigate the historic brick conduit beneath Lake Michigan. As the car accelerates two miles offshore toward the heart of the siphon, alien crystalline taproots violently shatter the ceiling masonry, flooding the conduit and putting the speeding crew on an unavoidable collision course with the alien structure."
+    "Episode 19: Joining forces with Chief Engineer Frank Kowalski at the Jardine Water Purification Plant, the team witnessed the 800-foot alien Siphon-Citadel harvesting Lake Michigan into the sky to anchor an orbital invasion fleet.",
+    "Episode 20: After an aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin tracked the Siphon-Citadel's anchor to the offshore William E. Dever Crib. The nine-person team boarded a vintage electric tunnel car through the 14-foot intake tunnel, only for Weaver roots to breach the brick ceiling and flood the conduit.",
+    "Episode 21: Kaelen's grapple gauntlet saves the team as their railcar crashes into flooded crystal roots at the base of the Dever Crib. Ascending the vertical intake shaft, Tarek carves a path through acoustic resonance while Frank leads the crew into the crib's upper rotunda. Discovering that the Weaver dreadnoughts need freshwater to cool their warp cores, the crew battles Weaver Overseer Malakor. While Tarek parries Malakor and the Chicago transit defenders hold off alien sentinels, Leo and Frank Kowalski fire an astrolabe harmonic beam and a marine flare directly into the intake turbine, sparking a massive reverse hydraulic detonation.",
+    "Episode 21: Trailing an alien harvest into Lake Michigan's flooded intake tunnels, Leo and his municipal allies reach the historic Dever Crib where Weaver Overseer Malakor is siphoning unmineralized freshwater as warp fuel. While Captain Reyes, Hector, Cidra, and Tarek repel Praetorian sentinels, Leo channels the astrolabe through his porcelain relic alongside Frank Kowalski's magnesium flare to detonate the central intake turbine, triggering a catastrophic reverse-pressure maelstrom that destabilizes the Citadel."
   ],
-  "last_episode_title": "The Siphon Conduit",
-  "last_updated_utc": "2026-12-12T22:39:41.731617+00:00",
+  "last_episode_title": "The Siphon's Throat",
+  "last_updated_utc": "2026-12-13T22:08:29.047251+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,

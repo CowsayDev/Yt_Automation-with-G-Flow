@@ -1,0 +1,361 @@
+{
+  "series": "THE OTHER SIDE",
+  "episode": 21,
+  "title": "The Siphon's Throat",
+  "character_reference_notes": [
+    {
+      "name": "Leo",
+      "age": 24,
+      "appearance": "Messy dark hair, expressive eyes, athletic build",
+      "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+      "voice": "Casual, grounded, increasingly bewildered",
+      "personality": "Inquisitive, reluctant hero, quick to react",
+      "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Mira",
+      "age": 26,
+      "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+      "clothing": "Teal trench coat over practical urban wear",
+      "voice": "Analytical, sharp, knowledgeable",
+      "personality": "Cautious scholar, resourceful, protective",
+      "distinctive_prop": "Leather-bound archive notebook",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Orin",
+      "age": 40,
+      "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+      "clothing": "Heavy leather traveler's cloak, reinforced boots",
+      "voice": "Gravelly, urgent, authoritative",
+      "personality": "Pragmatic survivalist, secretive, mission-driven",
+      "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Kaelen",
+      "age": 22,
+      "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+      "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+      "voice": "Brisk, irreverent, sharp-tongued",
+      "personality": "Street-smart scavenger, opportunistic, cautious ally",
+      "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+      "first_seen_episode": 3
+    },
+    {
+      "name": "A small",
+      "first_seen_episode": 5,
+      "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+    },
+    {
+      "name": "Varn",
+      "age": 45,
+      "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+      "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+      "voice": "Gruff, commanding, menacing",
+      "personality": "Ruthless enforcer, territorial, greedy",
+      "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+      "first_seen_episode": 6
+    },
+    {
+      "name": "Archivist Selas",
+      "age": 62,
+      "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+      "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+      "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+      "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+      "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+      "first_seen_episode": 7
+    },
+    {
+      "name": "Tarek",
+      "age": 29,
+      "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+      "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+      "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+      "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+      "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+      "first_seen_episode": 13
+    },
+    {
+      "name": "Cidra Vance",
+      "age": 38,
+      "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+      "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+      "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+      "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+      "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+      "first_seen_episode": 14
+    },
+    {
+      "name": "Hector Cruz",
+      "age": 44,
+      "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+      "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+      "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+      "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+      "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+      "first_seen_episode": 16
+    },
+    {
+      "name": "Captain Angela Reyes",
+      "age": 42,
+      "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+      "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+      "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+      "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+      "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+      "first_seen_episode": 17
+    },
+    {
+      "name": "Frank Kowalski",
+      "age": 54,
+      "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+      "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+      "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+      "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+      "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+      "first_seen_episode": 19
+    },
+    {
+      "name": "Overseer Malakor",
+      "age": 140,
+      "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+      "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+      "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+      "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+      "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+      "first_seen_episode": 21
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Historic 14-foot Brick Water Intake Tunnel, Two Miles Beneath Lake Michigan",
+      "characters": [
+        "Leo",
+        "Frank Kowalski",
+        "Cidra Vance",
+        "Hector Cruz"
+      ],
+      "action": "Frank Kowalski throws his full body weight against the vintage railcar's iron handbrake wheel while Cidra Vance shoves the reverse rheostat lever, sending blinding orange electrical arcs across the cab as waist-deep lake water floods through the shattered brick ceiling ahead.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Brace for impact! Reverse gear is burning out!"
+        }
+      ],
+      "camera": "Low-angle tracking shot from the front grille of the speeding maintenance railcar, panning up violently as a massive cyan crystalline root punches through Victorian brickwork amidst tons of falling water.",
+      "visual_prompt": "Cinematic 3D animation style. Inside a circular 14-foot Victorian red-brick water intake tunnel beneath Lake Michigan. An antique open-metal electric maintenance railcar skids along narrow iron tracks through churning, waist-deep frothing water. Frank Kowalski, broad-shouldered 54-year-old with a thick salt-and-pepper mustache and lime-yellow coveralls, strains against an iron wheel brake. Beside him, Cidra Vance, 38-year-old Black woman with braided hair under a red bandana and hi-vis orange jacket, grips a sparking copper rheostat. In the background, Leo, a 24-year-old with messy dark hair in a soaked gray hoodie, braces against the rusted safety railing. A colossal translucent cyan alien crystal root crushes through the arched masonry ceiling, backlit by eerie bioluminescent cyan rays and cascading torrents of dark lake water. Volumetric water spray, harsh electrical sparks, hyper-detailed masonry fractures. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Deafening sound of cascading lake water roaring into the brick tunnel, mechanical screech of iron rail brakes locking on wet steel tracks, loud electrical popping and sizzling from burning rheostat coils.",
+      "continuity_notes": "Continues directly from the Episode 20 cliffhanger where the railcar was heading into flooded tunnel breaches caused by Weaver Citadel roots."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 6,
+      "location": "Junction of Brick Intake Tunnel and Dever Crib Lower Well",
+      "characters": [
+        "Kaelen",
+        "Mira",
+        "Orin"
+      ],
+      "action": "Kaelen leans over the front railing of the skidding car and fires his magnetic grapple gauntlet upward, lodging the titanium claw firmly into the heavy steel intake grate of the vertical crib riser above just before the car slams into the alien root.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Tether's locked! Abandon the cart!"
+        }
+      ],
+      "camera": "Dynamic over-the-shoulder shot behind Kaelen tracking the bright green plasma tracer of the magnetic grapple as it embeds into the rusted iron framework thirty feet overhead.",
+      "visual_prompt": "Cinematic 3D animation style. Kaelen, a 22-year-old lean youth with copper skin and brass flight goggles pushed over cropped black hair, wearing a patched chitin duster, aims his magnetic gauntlet with glowing green induction coils forward. Beside him, Mira, 26 with sharp amber eyes and dark tied-back hair in a soaked teal trench coat, shields her eyes. Behind them, Orin, 40-year-old rugged traveler with short silver hair in a heavy leather cloak, readies his brass astrolabe. The grapple cable snaps taut under violent tension, illuminated by glowing green plasma and bioluminescent cyan crystal light refracting through torrential falling water. Highly detailed metallic rigging, turbulent water vortex. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Pneumatic hiss of the grapple launcher, sharp metallic clang of the titanium claw biting into heavy steel girders, high-tension cable hum under immense strain.",
+      "continuity_notes": "Kaelen uses his signature grapple gauntlet to arrest the momentum before total structural collision."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Dever Crib Lower Submerged Intake Well",
+      "characters": [
+        "Leo",
+        "Captain Angela Reyes",
+        "Hector Cruz",
+        "Frank Kowalski"
+      ],
+      "action": "The railcar crashes to a halt against the tangled cyan root base, and Captain Reyes kicks open the side safety gate, pulling Leo out of the rising current onto an emergency cast-iron ladder bolted to the granite shaft wall.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Up the ladder, now! The sub-lake bulkhead is giving way!"
+        },
+        {
+          "character": "Leo",
+          "line": "Look at the core—it's pulsing in sync with the lake vortex!"
+        }
+      ],
+      "camera": "Medium tracking shot tilting up from the swirling, churning water line as Captain Reyes hoists Leo onto the iron rungs, framing the massive pulsing crystalline taproot spanning the entire vertical shaft.",
+      "visual_prompt": "Cinematic 3D animation style. A cavernous circular granite and brick vertical intake shaft filled with rising, turbulent dark water. Captain Angela Reyes, 42-year-old Latina with a cheekbone scar and tactical CPD ballistic vest (Badge #104), forcefully shoves Leo, 24 with messy soaked hair and soaked gray hoodie, onto a vertical cast-iron rung ladder. Hector Cruz, stocky transit veteran in navy CTA coveralls, assists from the ladder above with his insulated crowbar ready. Next to them, the massive crystalline Citadel root pulses with deep violet-cyan rhythmic shockwaves, illuminating the ancient masonry and rushing waters with an alien heartbeat glow. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Rushing hydro-currents sloshing violently against granite blocks, Captain Reyes shouting over the din, heavy rhythmic sub-bass hum vibrating through the rock every two seconds.",
+      "continuity_notes": "The team evacuates the submerged car and moves into the vertical riser shaft of the William E. Dever Crib."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Vertical Intake Riser Shaft, William E. Dever Crib",
+      "characters": [
+        "Tarek",
+        "Orin",
+        "Mira"
+      ],
+      "action": "Tarek balances on an iron pipe flange above the rising water, drawing his dual acoustic tuning daggers and plunging them into a secondary root nodule, emitting a high-frequency acoustic pulse that causes the crystalline tendrils to fracture and release their grip on the ladder framework.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Its intake rhythm is brittle. Acoustic resonance can shatter the bypass nodes."
+        }
+      ],
+      "camera": "Close-up on Tarek's glowing cyan facial resonance lines, cutting smoothly to an extreme wide shot showing the circular ripple of acoustic shockwaves shattering crystalline tendrils along the iron ladder.",
+      "visual_prompt": "Cinematic 3D animation style. Tarek, 29-year-old agile warrior with pale iridescent skin, short silver-blue hair, and glowing cyan geometric lines on his jawline, balances with catlike precision on a dripping iron pipe flange. He holds two dual-pronged acoustic tuning daggers embedded in a luminous cyan crystalline node. Visible harmonic vibrational waves distort the air and water droplets in concentric rings, causing spiderweb fractures across the alien crystal. Beside him on the ladder, Orin checks his spinning brass astrolabe, and Mira tracks the resonance frequency in her leather notebook. Moody blue, cyan, and deep shadow lighting. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Pure crystalline harmonic ping expanding into a vibrating glass-shattering ringing resonance, followed by the crisp crunch of alien crystal splitting into shards.",
+      "continuity_notes": "Tarek's acoustic blades continue to serve as the team's primary countermeasure against Weaver crystal structures."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 6,
+      "location": "Mid-Shaft Spiral Catwalk, William E. Dever Crib",
+      "characters": [
+        "Frank Kowalski",
+        "Cidra Vance",
+        "Leo"
+      ],
+      "action": "Frank Kowalski leads the rapid climb up the spiral iron catwalk, pointing upward with his heavy brass valve wrench toward a massive set of reinforced 1930s hydraulic sluice gates that have been forcibly retrofitted with glowing alien conduit conduits.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Top of the shaft! The old sluice chamber is right above us, but they've turned the whole pump room into an engine!"
+        }
+      ],
+      "camera": "Low-angle spiral crane shot moving up alongside Frank Kowalski and Cidra Vance as they scramble up the rusty riveted spiral staircase toward the glowing intake chamber ceiling.",
+      "visual_prompt": "Cinematic 3D animation style. Looking up through the massive multi-level vertical cylinder of the offshore intake crib. Frank Kowalski, wearing his halogen-headlamp hardhat and yellow coveralls, ascends a narrow spiral catwalk, gesturing upward with a heavy brass valve wrench. Cidra Vance follows, pneumatic torque wrench slung across her back. Leo climbs directly beneath them. Overhead, massive industrial steel sluice gates from the early 20th century are entangled with thick, pulsating translucent conduits pumping millions of gallons of lake water vertically toward the surface structure. Industrial rust contrasted with neon cyan bioluminescence. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Clattering steel footsteps echoing up the vertical iron well, deep mechanical groaning of massive hydraulic sluice gates under alien strain, rushing water vortex reverberations.",
+      "continuity_notes": "Frank's intimate knowledge of the Dever Crib's mechanical anatomy guides the party upward."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 8,
+      "location": "Superstructure Rotunda, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Captain Angela Reyes",
+        "Mira",
+        "Orin",
+        "Hector Cruz"
+      ],
+      "action": "The party breaches the upper sluice hatch and emerges into the crib's historic circular brick rotunda, discovering the entire open center has been converted into a colossal whirlpool siphon vortex drawing water up into the suspended belly of the Siphon-Citadel above.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "It's not just siphoning—the mineral-free freshwater is being converted directly into dimensional fuel."
+        },
+        {
+          "character": "Orin",
+          "line": "The astrolabe confirms it. Without this freshwater buffer, their warp drive would burn itself out."
+        }
+      ],
+      "camera": "Wide sweeping establishing shot entering behind Leo and Captain Reyes, sweeping across the cavernous Victorian rotunda, revealing the swirling central maelstrom and the titanic glowing siphon column rising through the demolished roof into the storm clouds.",
+      "visual_prompt": "Cinematic 3D animation style. Cavernous interior of the historic William E. Dever offshore intake crib rotunda. Arched red-brick perimeter walls and Victorian brass fixtures contrast with a colossal, roaring central whirlpool where millions of gallons of Lake Michigan water are drawn upward in a cyclonic column of glowing blue and cyan liquid light. Leo stands at the hatch rim in his soaked hoodie, expression filled with awe and dread. Beside him, Mira analyzes the glowing flow with her notebook, while Orin aligns his brass astrolabe. Outside the shattered arched windows, a violent gale and dark Lake Michigan waves crash against the crib exterior. Dramatic scale, cinematic atmospheric fog, iridescent particle effects. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Tremendous low-end cyclonic roar of the upward water vortex, howling lake winds through broken windows, complex mechanical ticking and harmonic ringing of the astrolabe.",
+      "continuity_notes": "Answers mystery m11: the freshwater of Lake Michigan is essential fuel/coolant for the Weaver warp dreadnoughts."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 7,
+      "location": "Central Siphon Platform, William E. Dever Crib",
+      "characters": [
+        "Overseer Malakor",
+        "Leo",
+        "Captain Angela Reyes"
+      ],
+      "action": "From the upper machinery catwalk above the vortex, Weaver Overseer Malakor descends along a crystalline hydraulic armature, leveling a three-pronged bio-resonance glaive at the intruders as Weaver Praetorian sentinels materialize from the shadows of the rafters.",
+      "dialogue": [
+        {
+          "character": "Overseer Malakor",
+          "line": "Terrestrial vermin clinging to rusted pipes. This basin now feeds the Sovereign Fleet."
+        }
+      ],
+      "camera": "Low-angle dramatic slow tilt down from the ceiling shadows as Malakor lowers gracefully, his glowing staff pointing directly toward the camera lens.",
+      "visual_prompt": "Cinematic 3D animation style. Weaver Overseer Malakor, a 7-foot tall gaunt humanoid commander in segmented iridescent chitin plate armor with translucent cooling tubes carrying cyan liquid across his torso, glaring with four narrow amber optical lenses. He holds a three-pronged bio-resonance glaive crackling with violet energy arcs. He lands atop an industrial steel gantry overlooking the central siphon maelstrom. In the dim rafters behind him, two four-legged crystalline Praetorian sentinels crouch ready to pounce. Highly detailed alien biomechanical surfaces, atmospheric mist, high contrast theatrical lighting.",
+      "audio_prompt": "Menacing synthetic vocal modulation with layered metallic harmonics, sharp electrical crackle of the resonance glaive, chitinous clatter of sentinel claws on metal.",
+      "continuity_notes": "Introduces Overseer Malakor, the commander of the Siphon-Citadel's crib anchoring operations."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 6,
+      "location": "Superstructure Rotunda, William E. Dever Crib",
+      "characters": [
+        "Captain Angela Reyes",
+        "Hector Cruz",
+        "Cidra Vance",
+        "Kaelen"
+      ],
+      "action": "Captain Reyes drops into a firing stance behind an iron sluice valve pedestal, firing controlled tactical bursts at the descending Praetorians while Hector and Cidra ready an industrial bypass rig using Hector's insulated crowbar and Cidra's pneumatic torque wrench.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Cidra, tie the bypass directly to the main turbine coupling! Let's give them a surge they can't swallow!"
+        }
+      ],
+      "camera": "Over-the-shoulder tracking shot behind Captain Reyes as she fires her tactical sidearm, panning to Hector and Cidra wrestling with a massive bronze cable harness against the turbine housing.",
+      "visual_prompt": "Cinematic 3D animation style. Captain Angela Reyes in her navy CPD uniform and ballistic vest firing a tactical sidearm with bright muzzle flashes illuminating her determined face. Beside her, Hector Cruz in CTA coveralls and hardhat jams his yellow-taped crowbar into a massive bronze turbine bypass lever. Cidra Vance applies her luminous amber-gauged pneumatic wrench to a thick braided grounding conduit. Sparks spray across the wet concrete floor, illuminated by ambient cyan vortex light and gunfire flashes. Dynamic combat framing, motion blur, hyper-detailed mechanical parts. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Sharp tactical gunshots echoing in the brick rotunda, heavy pneumatic wrench clatter, grinding metallic screech of the bypass lever being forced against immense torque.",
+      "continuity_notes": "Reyes, Hector, and Cidra coordinate Earth municipal tools and tactical combat to prepare an overload."
+    },
+    {
+      "scene_number": 9,
+      "duration_seconds": 7,
+      "location": "Central Siphon Platform, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Tarek",
+        "Overseer Malakor"
+      ],
+      "action": "Overseer Malakor lunges with his glaive, but Tarek parries the strike with crossed acoustic daggers, throwing Malakor off balance and exposing the vibrating crystalline heart-coupling at the base of the siphon siphon column.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Leo! The core coupling! Drive the astrolabe resonance into its harmonic suture!"
+        }
+      ],
+      "camera": "Intense medium combat profile shot as Tarek's glowing cyan daggers lock against Malakor's violet glaive in a shower of brilliant energy sparks, pulling focus to Leo sprinting past them in the background.",
+      "visual_prompt": "Cinematic 3D animation style. Close combat standoff between Tarek, with glowing cyan resonance lines on his face and dual tuning daggers crossed in defense, and Weaver Overseer Malakor, pressing down with his three-pronged violet glaive. Blinding violet and cyan energy sparks erupt at the weapon contact point. In the midground, Leo sprints along the narrow catwalk directly toward a pulsating crystalline core coupling suspended over the roaring lake vortex. High shutter speed, intense lighting contrast, dynamic particle effects. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Violent acoustic screech of vibrating alien alloys colliding, energetic electrical hum of the glaive struggling against acoustic harmonic daggers, Leo's heavy running bootsteps on wet metal.",
+      "continuity_notes": "Tarek buys Leo the crucial window to target the central intake core."
+    },
+    {
+      "scene_number": 10,
+      "duration_seconds": 8,
+      "location": "Upper Core Gantry Overlooking Central Siphon Vortex",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Frank Kowalski"
+      ],
+      "action": "Leo leaps onto the vibrating core housing, pulling the cracked porcelain mug fragment from his hoodie pocket and pressing it against the astrolabe's central focal ring, aiming the channeled dimensional resonance straight into the crystalline heart just as Frank Kowalski fires his marine flare gun directly into the siphon's intake turbine.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Chicago doesn't belong to your fleet!"
+        },
+        {
+          "character": "Frank Kowalski",
+          "line": "Eat Lake Michigan, you bastards!"
+        }
+      ],
+      "camera": "Heroic low-angle slow push-in on Leo gripping the fused astrolabe and ceramic talisman, cutting to a wide shot as Kowalski's blazing magnesium flare detonates inside the crystalline turbine, triggering a blinding chain of reverse-pressure explosions.",
+      "visual_prompt": "Cinematic 3D animation style. Climax shot. Leo, 24 years old with soaked dark hair, determined expressive eyes, kneeling atop the vibrating core housing of the Siphon-Citadel inside the Dever Crib rotunda. In his hands, the brass astrolabe is interlocked with his cracked porcelain coffee mug fragment, emitting a blinding golden-white harmonic beam straight into the pulsating cyan crystal core. Below him, Frank Kowalski aims an orange marine flare gun into the turbine maw; a brilliant red magnesium burst ignites an explosive reverse-surge through the vertical siphon column. Blinding volumetric light, shattering crystalline shards, cinematic lens flare, roaring water vortex reversing direction. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Loud percussive thump of the marine flare gun firing, massive explosive concussive detonation within the crystal turbine, deep rumbling backward suction cavitation noise of four million gallons of water instantly reversing flow.",
+      "continuity_notes": "The episode ends on a high-stakes turning point: the core is breached, and the reverse hydraulic surge threatens to either destroy the Siphon-Citadel or collapse the crib into Lake Michigan."
+    }
+  ]
+}
