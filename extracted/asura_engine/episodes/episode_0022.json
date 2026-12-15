@@ -1,0 +1,486 @@
+{
+  "episode_number": 22,
+  "title": "Backsurge",
+  "logline": "As the Dever Crib collapses beneath them, the crew unleashes a reverse hydraulic shockwave up into the hovering Citadel, forcing a desperate battle against Overseer Malakor on the storm-swept exterior parapet.",
+  "previously_on": "Episode 21: Trailing an alien harvest into Lake Michigan's flooded intake tunnels, Leo and his municipal allies reach the historic Dever Crib where Weaver Overseer Malakor is siphoning unmineralized freshwater as warp fuel. While Captain Reyes, Hector, Cidra, and Tarek repel Praetorian sentinels, Leo channels the astrolabe through his porcelain relic alongside Frank Kowalski's magnesium flare to detonate the central intake turbine, triggering a catastrophic reverse-pressure maelstrom that destabilizes the Citadel.",
+  "story_summary": "After detonating the Dever Crib's intake turbine, the resulting reverse hydraulic surge ruptures the historic structure's brick foundation and forces the nine defenders to fight their way onto the storm-battered exterior parapet. Cornered in a gale by Overseer Malakor, Leo, Kaelen, and Frank coordinate their tools and dimensional relics to cast the alien commander into Lake Michigan while the geyser of pressurized freshwater skyward catastrophically detonates the hovering Weaver Citadel's warp manifold. With the Victorian water crib actively collapsing into the raging lake vortex, Sergeant Daniel Miller arrives aboard CPD Marine Unit 1 to execute an emergency personnel cage extraction amid crashing swells.",
+  "new_characters": [
+    {
+      "name": "Sergeant Daniel Miller",
+      "age": 48,
+      "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+      "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+      "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+      "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+      "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+      "first_seen_episode": 22
+    }
+  ],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 6,
+      "location": "Superstructure Rotunda, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Frank Kowalski",
+        "Overseer Malakor",
+        "Tarek"
+      ],
+      "action": "The central intake turbine erupts into a geyser of pressurized foam and magnesium fire, throwing Overseer Malakor backward as Tarek sweeps forward with his dual acoustic daggers to deflect Malakor's violet glaive.",
+      "dialogue": [
+        {
+          "character": "Overseer Malakor",
+          "line": "Insolent vermin—you shatter the refinement cycle!"
+        },
+        {
+          "character": "Tarek",
+          "line": "The current flows backward now, Overseer."
+        }
+      ],
+      "camera": "Low-angle medium tracking shot following Tarek's rapid lunge, tilting up as violet kinetic sparks clash against Tarek's glowing cyan daggers amidst rising spray.",
+      "visual_prompt": "Cinematic 3D animation, photorealistic stylized rendering. In the Victorian red-brick rotunda of the offshore water crib, a shattered brass turbine spews blinding white-magnesium sparks and churning four-million-gallon lake water. Tarek (lean, pale iridescent skin with glowing cyan jawline markings, silver pauldron, charcoal silk tunic) crosses his dual-pronged acoustic daggers against the glowing violet kinetic blade of Overseer Malakor (seven-foot chitinous Weaver officer, four glowing amber eyes, slate-gray segmented armor). Nearby, Leo (24, messy dark hair, worn gray hoodie, dark jeans) pulls veteran engineer Frank Kowalski (broad-shouldered, lime-yellow water department coveralls, hardhat with halogen lamp) away from crumbling iron grating. Atmospheric lighting with dramatic violet kinetic sparks and searing magnesium flaring against wet brick arches. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Deafening roar of reverse cavitation water pressure, metallic screech of clashing energy blades, sizzling magnesium flare burst, deep bass resonant hum.",
+      "continuity_notes": "Turbine was breached by Kowalski's flare and Leo's astrolabe at the end of Episode 21; Malakor's glaive is sparking violet."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Central Gantry Catwalk, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Frank Kowalski"
+      ],
+      "action": "The iron gantry shudders violently as the brick floor below collapses entirely into the churning lake vortex; Frank points toward the heavy arched exterior steel hatch while Orin grabs Leo's arm.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Outer ring! The intake pressure is blowing the foundation into the lake bed!"
+        },
+        {
+          "character": "Mira",
+          "line": "The reversal is climbing the atmospheric tether into the Citadel!"
+        }
+      ],
+      "camera": "Wide dynamic pull-back tracking shot as a massive section of Victorian brick masonry drops into the churning black maelstrom below, framing the fleeing heroes on the vibrating iron walkway.",
+      "visual_prompt": "Cinematic 3D animation style. Inside the cavernous industrial rotunda, the entire central floor crumbles into a roaring vortex of Lake Michigan water. Frank Kowalski (mustachioed, soot-streaked face, wire-rim safety glasses, hi-vis lime coveralls) gestures urgently toward a massive riveted bronze exit hatch. Mira (amber eyes, teal trench coat, holding her leather-bound archive notebook securely to her chest) watches luminescent cyan cavitation bubbles rush upward through the central crystalline conduit. Orin (rugged traveler, weathered leather cloak, short silver hair, brass astrolabe glowing in hand) anchors Leo (24, worn gray hoodie, athletic build) as iron girders snap beneath them. Chiaroscuro rim lighting from the roaring conduit below. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Catastrophic structural groan of shearing cast iron, thundering waterfall echo in confined brick chamber, frantic boots pounding on steel diamond grating.",
+      "continuity_notes": "Rotunda floor integrity is failing; the water flow is moving upward instead of downward."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 6,
+      "location": "Upper Perimeter Catwalk, William E. Dever Crib",
+      "characters": [
+        "Captain Angela Reyes",
+        "Hector Cruz",
+        "Cidra Vance",
+        "Kaelen"
+      ],
+      "action": "Captain Reyes and Hector fire tactical sidearms and wedge steel crowbars against advancing alien Praetorian sentinels, allowing Cidra and Kaelen to manually unbolt the sealed heavy blast hatch.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Keep that hatch moving! Hector, suppress the left flank!"
+        },
+        {
+          "character": "Hector Cruz",
+          "line": "Chicago transit doesn't yield, Captain! Go!"
+        }
+      ],
+      "camera": "Over-the-shoulder medium shot behind Captain Reyes aiming her tactical pistol down the narrow curved brick catwalk, panning smoothly to Cidra's glowing pneumatic torque wrench.",
+      "visual_prompt": "Cinematic 3D animation. Along a narrow curved brick upper gallery of the crib rotunda, Captain Angela Reyes (athletic Latina woman, scarred cheekbone, high-collar CPD tactical ballistic vest over navy uniform, star badge #104 visible) discharges her tactical firearm at chittering Weaver sentinels. Hector Cruz (stocky, salt-and-pepper beard, navy insulated CTA transit jumpsuit, white hardhat) swings an industrial crowbar wrapped in yellow insulation tape to knock aside a bladed alien limb. Behind them, Cidra Vance (broad-shouldered, red bandana, hi-vis orange CTA jacket) operates her pneumatic torque wrench with its glowing amber gauge alongside Kaelen (brass flight goggles, chitin flight duster, grapple gauntlet) to wrench open a corroded bronze marine bulkhead door. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Sharp echoing pistol cracks, resonant pneumatic ratcheting of the torque wrench, alien chitin skittering, heavy metallic latch snapping free.",
+      "continuity_notes": "Reyes and Hector are holding off the surviving sentinels that accompanied Malakor."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Intake Conduit Anchor Hub, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Overseer Malakor"
+      ],
+      "action": "Overseer Malakor charges across the swaying catwalk to severed control lines, but Orin slams his brass astrolabe into the primary harmonic valve, channeling a surge of dimensional resonance directly through Leo's cracked porcelain relic.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Leo! Ground the harmonic circuit—now!"
+        },
+        {
+          "character": "Leo",
+          "line": "Hold it steady! Don't let go!"
+        }
+      ],
+      "camera": "Extreme close-up on Leo's hands aligning the porcelain relic into the brass astrolabe housing, rapidly snapping out to a dramatic three-shot as brilliant blue-gold energy repels Malakor.",
+      "visual_prompt": "Cinematic 3D animation, high production value. Close-up on Leo (24, focused intensity, messy dark hair, gray hoodie sleeve pulled up) pressing the glowing blue cracked porcelain fragment from his Chicago apartment into the center ring of Orin's brass astrolabe. Orin (weathered face, short silver hair, gripping the valve wheel with leather-clad hands) locks the device into the alien conduit housing. A blinding wave of golden-cyan geometric resonance pulses outward, blasting Overseer Malakor (chitinous slate-gray armor, four glowing amber optics widening in fury) backward onto his knees as cracked conduit lines vent freezing freshwater spray across the frame. Character continuity anchor for Overseer Malakor: Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.; Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt..",
+      "audio_prompt": "High-pitched harmonic crystal ringing, sudden thunderous energy pulse, alien hiss of Malakor, whistling high-pressure water jet.",
+      "continuity_notes": "Leo's porcelain mug fragment acts as an Earth-dimensional anchor bridging Orin's astrolabe."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Exterior Parapet Balcony, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Frank Kowalski",
+        "Captain Angela Reyes",
+        "Hector Cruz",
+        "Cidra Vance",
+        "Kaelen",
+        "Orin",
+        "Tarek"
+      ],
+      "action": "The bronze hatch bursts open and the nine survivors spill onto the exterior balcony of the Dever Crib into the teeth of a violent Lake Michigan gale, surrounded by churning fifteen-foot black swells.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "From an oven straight into a hurricane! Fantastic!"
+        },
+        {
+          "character": "Frank Kowalski",
+          "line": "Look out on the water—Marine Unit 1 is trying to hold the lee side!"
+        }
+      ],
+      "camera": "Sweeping exterior orbital crane shot starting close on the opening hatch, pulling out into the freezing tempest to reveal the circular Victorian stone crib surrounded by white-capped Lake Michigan waves.",
+      "visual_prompt": "Cinematic 3D animation. The heavy bronze bulkhead flies open to the rain-battered exterior octagonal stone parapet of the William E. Dever Crib, two miles offshore from the distant, storm-shrouded Chicago skyline. Gale-force wind whips rain sideways across the nine survivors: Frank Kowalski pointing through wet safety glasses, Mira's teal coat flapping wildly, Kaelen adjusting flight goggles against the spray, Cidra and Hector catching their breath, Captain Reyes scanning the turbulent black waters below. Two hundred yards off in the churning swells, the pulsing blue emergency light of a Chicago Police marine vessel cuts through the driving rain. Cold steel-gray and navy color grading with warm emergency flasher reflections. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Howling gale-force wind, thundering crash of massive lake waves breaking against granite crib walls, distant twin-diesel marine engine rumble, pattering storm rain.",
+      "continuity_notes": "The team has successfully exited the collapsing interior rotunda; all nine main crew members are present."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 7,
+      "location": "Exterior Parapet Balcony, William E. Dever Crib",
+      "characters": [
+        "Overseer Malakor",
+        "Tarek",
+        "Leo"
+      ],
+      "action": "Overseer Malakor smashes through the shattered doorway onto the balcony, his chitin breastplate cracked and leaking cyan coolant, raising his three-pronged glaive to impale Leo.",
+      "dialogue": [
+        {
+          "character": "Overseer Malakor",
+          "line": "Your world will desiccate in Weaver fire!"
+        },
+        {
+          "character": "Tarek",
+          "line": "Your harvest ends here, Malakor!"
+        }
+      ],
+      "camera": "Low-angle medium two-shot tracking backward as Malakor looms over the rain-slick stone balustrade, cutting sharply to Tarek stepping between Malakor and Leo.",
+      "visual_prompt": "Cinematic 3D animation. On the rain-lashed granite parapet of the crib, Overseer Malakor (seven feet tall, fractured iridescent chitin breastplate leaking viscous luminous cyan fluid, four glowing amber eyes burning with rage) raises his three-pronged bio-resonance glaive, crackling with violent violet kinetic energy. Tarek (iridescent skin glistening with rain, silver pauldron reflecting storm lightning) slides into a defensive stance with his acoustic tuning daggers, shielding Leo (24, bracing against the wet balustrade in his soaked gray hoodie). Storm-blown sea foam flies across the frame under dark bruised thunderclouds. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Electric crackle of violet kinetic energy, metallic rasp of drawn daggers, howling wind, heavy wet thud of armored boots on slick granite.",
+      "continuity_notes": "Malakor's armor was damaged by the turbine backfire; he is leaking cyan coolant."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 8,
+      "location": "Exterior Derrick Platform, William E. Dever Crib",
+      "characters": [
+        "Leo",
+        "Kaelen",
+        "Overseer Malakor",
+        "Frank Kowalski"
+      ],
+      "action": "Kaelen fires her grapple gauntlet to pin Malakor's weapon arm to the industrial hoist derrick while Frank swings his heavy brass valve wrench into Malakor's knee joint, allowing Leo to drive an astrolabe-charged strike into the overseer's chest conduit.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Tether locked! Take him down!"
+        },
+        {
+          "character": "Leo",
+          "line": "Off our lake!"
+        }
+      ],
+      "camera": "Dynamic rotating close-up tracking Kaelen's glowing green cable snapping taut, following Frank's brass wrench impact, and finishing on Leo's decisive point-blank strike.",
+      "visual_prompt": "Cinematic 3D animation. On the heavy industrial derrick crane extending over the lake, Kaelen's magnetic grapple gauntlet fires a luminous green induction cable that wraps tightly around Malakor's violet glaive arm. Frank Kowalski (teeth gritted under wet mustache) swings a massive brass valve wrench with two hands, shattering the chitin knee joint of the alien commander. Leo (24, determined, eyes flashing with golden-blue dimensional resonance) lunges forward, driving his astrolabe-infused relic directly into Malakor's glowing cyan chest conduit, sending a spiderweb of blinding white fracture lines across the alien armor. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "High-tension magnetic cable snap, blunt metallic crunch on chitin, crystalline shattering boom, Malakor's guttural mechanical shriek.",
+      "continuity_notes": "Kaelen's gauntlet coils are glowing green; Leo delivers the neutralizing blow to the primary antagonist of the Crib."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 6,
+      "location": "Granite Parapet Edge, William E. Dever Crib",
+      "characters": [
+        "Overseer Malakor"
+      ],
+      "action": "The energy feedback overloads Malakor's armor servos, snapping the stone parapet balustrade and sending the alien Overseer plummeting backward into the violent, churning fifteen-foot waves of Lake Michigan below.",
+      "dialogue": [],
+      "camera": "High-angle plunge shot looking down from the crib ledge as Malakor falls away toward the dark foamy maelstrom, disappearing into the black swells with a trailing spark of cyan coolant.",
+      "visual_prompt": "Cinematic 3D animation. Extreme downward perspective from the edge of the circular Victorian stone crib. Overseer Malakor plummets backward into the dark churning waves of Lake Michigan, fifteen feet below. His cracked chitin armor sparks trailing ribbons of cyan and violet energy through the freezing sea spray before hitting the foaming surface with an explosive splash, swallowed by the massive lake swells. Rain cascades down the dark granite foundation stones. Character continuity anchor for Overseer Malakor: Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.; Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt..",
+      "audio_prompt": "Wind rush, fading alien cry, massive watery plunge and crash, turbulent wave roar.",
+      "continuity_notes": "Overseer Malakor is defeated and cast into Lake Michigan; whether he survives underwater remains unconfirmed."
+    },
+    {
+      "scene_number": 9,
+      "duration_seconds": 7,
+      "location": "Upper Atmosphere above Lake Michigan / Dever Crib",
+      "characters": [
+        "Mira",
+        "Orin",
+        "Leo"
+      ],
+      "action": "Looking straight up from the crib roof, the team watches the colossal column of reverse-pressurized freshwater shoot four thousand feet into the clouds, penetrating the underbelly of the massive hovering Weaver Siphon-Citadel and sparking chain-reaction explosions along its warp manifold.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The reverse pressure is flooding their thermal core! It's catastrophic cavitation!"
+        },
+        {
+          "character": "Orin",
+          "line": "Their dreadnought can't hold orbit without that coolant flow!"
+        }
+      ],
+      "camera": "Spectacular wide vertical tilt shot starting from Leo, Mira, and Orin looking skyward from the rain-soaked parapet, tilting up the soaring geyser of glowing blue-white freshwater into the clouds where the massive alien mothership ruptures with orange and cyan fire.",
+      "visual_prompt": "Cinematic 3D animation, grand epic scale. From the battered stone roof of the Dever Crib, a massive pillar of four-million-gallon lake water, glowing with intense astrolabe cyan resonance, rockets straight up into the dark stormy sky like an inverted waterfall. Four thousand feet above, the 800-foot-wide Weaver Siphon-Citadel—a biomechanical floating fortress of dark chitin and glowing conduits—convulses violently. Bright orange thermal explosions and cyan coolant breaches tear across its underbelly as the unmineralized freshwater ruptures its warp cooling manifold. In the foreground, Leo, Mira, and Orin stand silhouette against the skyward brilliance. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Distant colossal rumbling explosions echoing across the lake, whistling roar of an atmospheric water geyser, deep metallic structural groaning from the clouds.",
+      "continuity_notes": "Validates mystery m11: the freshwater vulnerability causes immediate catastrophic thermal failure in the Weaver warp drives."
+    },
+    {
+      "scene_number": 10,
+      "duration_seconds": 9,
+      "location": "Emergency Hoist Davit & Waterline, William E. Dever Crib",
+      "characters": [
+        "Frank Kowalski",
+        "Captain Angela Reyes",
+        "Hector Cruz",
+        "Cidra Vance",
+        "Leo",
+        "Sergeant Daniel Miller"
+      ],
+      "action": "Frank Kowalski trips the manual release on the heavy steel personnel crane, swinging the emergency descent cage out over the swells where Sergeant Daniel Miller steers Chicago Police Marine Unit 1 alongside the landing zone.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "Cage is swinging! Everybody in—the crib foundation is buckling!"
+        },
+        {
+          "character": "Sergeant Daniel Miller",
+          "line": "Captain Reyes! Jump on my count! We've got massive seismic spikes hitting the Chicago Loop!"
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Move! We're not losing anyone to this lake!"
+        }
+      ],
+      "camera": "Dynamic tracking shot swooping from the swinging iron descent cage on the crib derrick down to the deck of the heavily armored CPD marine cutter pitching in the waves, framing Sergeant Miller at the wheel.",
+      "visual_prompt": "Cinematic 3D animation. The heavy industrial steel personnel basket of the Dever Crib swings outward into the storm rain on squealing steel cables. Frank Kowalski, Cidra Vance, Hector Cruz, and Leo pile inside the reinforced cage as Captain Angela Reyes grips the hoist tether. Below in the surging whitecaps, the 45-foot Chicago Police Marine Unit cutter pitches violently, floodlights blazing. At the open helm deck stands Sergeant Daniel Miller (48, iron-gray hair, wind-burned face, foul-weather float coat over CPD tactical vest) gripping the throttle, yelling into his hailer. Behind them, the Dever Crib's Victorian brick cupola begins to slide into the churning lake, setting up an urgent maritime evacuation. Character continuity anchor for Sergeant Daniel Miller: Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.; High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots..",
+      "audio_prompt": "Screaming metal pulleys of the davit crane, roaring diesel twin-inboard boat engines throttling in reverse, blaring police marine horn, radio static crackling urgently.",
+      "continuity_notes": "First appearance of Sergeant Daniel Miller. The Dever Crib is suffering fatal structural collapse; the team is evacuating via Marine Unit 1."
+    }
+  ],
+  "ending_hook": "As the personnel cage swings out over the violent fifteen-foot swells toward Sergeant Miller's pitching patrol cutter, the crippled Weaver Citadel overhead tilts violently out of atmospheric balance, reorienting its burning thermal thrusters straight toward the heart of the Chicago Loop.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Exterior parapet and emergency hoist davit, William E. Dever Crib, offshore Lake Michigan",
+      "portal_status": "Siphon-Citadel intake turbine destroyed; catastrophic reverse cavitation erupted four thousand feet skyward, rupturing the hovering Weaver Citadel's warp cooling manifold.",
+      "environmental_features": "Gale-force storm on Lake Michigan with 15-foot swells; Dever Crib Victorian brick superstructure structurally collapsing into the intake well; sky illuminated by cascading thermal explosions from the disabled Citadel above."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      },
+      {
+        "name": "Overseer Malakor",
+        "age": 140,
+        "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+        "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+        "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+        "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+        "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+        "first_seen_episode": 21
+      },
+      {
+        "name": "Sergeant Daniel Miller",
+        "age": 48,
+        "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+        "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+        "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+        "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+        "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+        "first_seen_episode": 22
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
+      },
+      {
+        "mystery_id": "m7",
+        "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
+      },
+      {
+        "mystery_id": "m10",
+        "description": "Can the crew successfully transfer from the falling Dever Crib to Sergeant Miller's CPD marine vessel and navigate the storm-tossed lake back to shore?"
+      },
+      {
+        "mystery_id": "m12",
+        "description": "Did the catastrophic reverse cavitation shockwave transmitted into the Siphon-Citadel permanently disable its orbital tether, or will it trigger an emergency crash landing directly into downtown Chicago?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e28",
+        "description": "The reverse cavitation blast blew out the intake turbine and destroyed the crib rotunda floor, sending billions of gallons surging backward up the alien tether."
+      },
+      {
+        "event_id": "e29",
+        "description": "The team fought their way to the Dever Crib exterior parapet, where Kaelen, Frank, and Leo teamed up to disable Overseer Malakor and cast him over the ledge into Lake Michigan."
+      },
+      {
+        "event_id": "e30",
+        "description": "The reverse water pillar struck the Weaver Siphon-Citadel in the upper atmosphere, detonating its warp cooling manifold in a series of massive thermal chain reactions."
+      },
+      {
+        "event_id": "e31",
+        "description": "CPD Marine Unit 1, helmed by Sergeant Daniel Miller, arrived at the crib just as the historic Victorian stone superstructure began collapsing into the intake void."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "The Dever Crib is actively collapsing into Lake Michigan; the intake well is a destructive vortex.",
+      "Overseer Malakor has fallen into the lake; his glaive was shattered/severed.",
+      "The Siphon-Citadel above Lake Michigan is heavily damaged and venting fire, losing orbital stability.",
+      "The team is currently evacuating via an industrial descent cage to CPD Marine Unit 1."
+    ],
+    "recent_episode_summaries": [
+      "Episode 20: After an aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin tracked the Siphon-Citadel's anchor to the offshore William E. Dever Crib. The nine-person team boarded a vintage electric tunnel car through the 14-foot intake tunnel, only for Weaver roots to breach the brick ceiling and flood the conduit.",
+      "Episode 21: Kaelen's grapple gauntlet saves the team as their railcar crashes into flooded crystal roots at the base of the Dever Crib. Ascending the vertical intake shaft, Tarek carves a path through acoustic resonance while Frank leads the crew into the crib's upper rotunda. Discovering that the Weaver dreadnoughts need freshwater to cool their warp cores, the crew battles Weaver Overseer Malakor. While Tarek parries Malakor and the Chicago transit defenders hold off alien sentinels, Leo and Frank Kowalski fire an astrolabe harmonic beam and a marine flare directly into the intake turbine, sparking a massive reverse hydraulic detonation.",
+      "Episode 22: The reverse cavitation ruptures the Dever Crib's interior, sending a supercharged geyser of freshwater up the siphon conduit. Escaping to the exterior balcony in a violent storm, the crew battles Overseer Malakor; Kaelen, Frank, and Leo combine forces to send Malakor tumbling into the raging lake swells. The reverse surge hits the hovering Siphon-Citadel, rupturing its warp drives in midair. With the crib collapsing, Sergeant Daniel Miller arrives in a CPD marine cutter to extract the crew via an industrial hoist cage.",
+      "Episode 22: After detonating the Dever Crib's intake turbine, the resulting reverse hydraulic surge ruptures the historic structure's brick foundation and forces the nine defenders to fight their way onto the storm-battered exterior parapet. Cornered in a gale by Overseer Malakor, Leo, Kaelen, and Frank coordinate their tools and dimensional relics to cast the alien commander into Lake Michigan while the geyser of pressurized freshwater skyward catastrophically detonates the hovering Weaver Citadel's warp manifold. With the Victorian water crib actively collapsing into the raging lake vortex, Sergeant Daniel Miller arrives aboard CPD Marine Unit 1 to execute an emergency personnel cage extraction amid crashing swells."
+    ]
+  },
+  "generation_model": "gemini-3.8-flash"
+}

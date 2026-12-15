@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 22,
+  "next_episode_number": 23,
   "world_state": {
-    "current_location": "Superstructure Rotunda of the William E. Dever Crib, two miles offshore Lake Michigan",
-    "portal_status": "Siphon-Citadel's intake turbine destabilized by reverse hydraulic detonation and astrolabe harmonic overload; siphon flow violently reversing back into Lake Michigan.",
-    "environmental_features": "Cavernous circular Victorian brick rotunda battered by Lake Michigan storm; central floor demolished into a roaring four-million-gallon maelstrom; shattered crystal shards raining from ceiling rigging; magnesium flare fire blazing in the intake turbine."
+    "current_location": "Exterior parapet and emergency hoist davit, William E. Dever Crib, offshore Lake Michigan",
+    "portal_status": "Siphon-Citadel intake turbine destroyed; catastrophic reverse cavitation erupted four thousand feet skyward, rupturing the hovering Weaver Citadel's warp cooling manifold.",
+    "environmental_features": "Gale-force storm on Lake Michigan with 15-foot swells; Dever Crib Victorian brick superstructure structurally collapsing into the intake well; sky illuminated by cascading thermal explosions from the disabled Citadel above."
   },
   "characters": [
     {
@@ -137,6 +137,16 @@
       "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
       "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
       "first_seen_episode": 21
+    },
+    {
+      "name": "Sergeant Daniel Miller",
+      "age": 48,
+      "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+      "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+      "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+      "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+      "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+      "first_seen_episode": 22
     }
   ],
   "open_mysteries": [
@@ -162,44 +172,48 @@
     },
     {
       "mystery_id": "m10",
-      "description": "Can the party survive the reverse hydraulic cavitation of the Siphon-Citadel and escape the Dever Crib before the offshore structure collapses into Lake Michigan?"
+      "description": "Can the crew successfully transfer from the falling Dever Crib to Sergeant Miller's CPD marine vessel and navigate the storm-tossed lake back to shore?"
     },
     {
-      "mystery_id": "m11",
-      "description": "Confirmed: Weaver Prime requires pure freshwater as an unmineralized cooling medium to prevent warp drives from catastrophic thermal meltdown. Can this vulnerability be used against the orbital fleet?"
+      "mystery_id": "m12",
+      "description": "Did the catastrophic reverse cavitation shockwave transmitted into the Siphon-Citadel permanently disable its orbital tether, or will it trigger an emergency crash landing directly into downtown Chicago?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e25",
-      "description": "Kaelen tethered the runaway maintenance car at the base of the Dever Crib riser shaft, allowing the crew to escape before it was crushed by flooded crystal roots."
+      "event_id": "e28",
+      "description": "The reverse cavitation blast blew out the intake turbine and destroyed the crib rotunda floor, sending billions of gallons surging backward up the alien tether."
     },
     {
-      "event_id": "e26",
-      "description": "The team ascended into the William E. Dever Crib rotunda and confirmed that Lake Michigan's freshwater is being refined as warp-drive coolant for the orbital Weaver fleet."
+      "event_id": "e29",
+      "description": "The team fought their way to the Dever Crib exterior parapet, where Kaelen, Frank, and Leo teamed up to disable Overseer Malakor and cast him over the ledge into Lake Michigan."
     },
     {
-      "event_id": "e27",
-      "description": "Weaver Overseer Malakor ambushed the crew in the crib rotunda with Praetorian sentinels, but Tarek locked blades with him, allowing Leo and Frank Kowalski to detonate an astrolabe-flare overload inside the primary siphon turbine."
+      "event_id": "e30",
+      "description": "The reverse water pillar struck the Weaver Siphon-Citadel in the upper atmosphere, detonating its warp cooling manifold in a series of massive thermal chain reactions."
+    },
+    {
+      "event_id": "e31",
+      "description": "CPD Marine Unit 1, helmed by Sergeant Daniel Miller, arrived at the crib just as the historic Victorian stone superstructure began collapsing into the intake void."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
-    "The railcar has been destroyed/abandoned in the flooded sub-lakebed intake tunnel.",
-    "The entire team is currently inside the superstructure rotunda of the William E. Dever Crib, two miles offshore in Lake Michigan.",
-    "The siphon vortex is experiencing catastrophic reverse cavitation from Kowalski's flare and Leo's astrolabe discharge.",
-    "Overseer Malakor is engaged in direct combat on the central gantry."
+    "The Dever Crib is actively collapsing into Lake Michigan; the intake well is a destructive vortex.",
+    "Overseer Malakor has fallen into the lake; his glaive was shattered/severed.",
+    "The Siphon-Citadel above Lake Michigan is heavily damaged and venting fire, losing orbital stability.",
+    "The team is currently evacuating via an industrial descent cage to CPD Marine Unit 1."
   ],
   "recent_episode_summaries": [
-    "Episode 19: Joining forces with Chief Engineer Frank Kowalski at the Jardine Water Purification Plant, the team witnessed the 800-foot alien Siphon-Citadel harvesting Lake Michigan into the sky to anchor an orbital invasion fleet.",
     "Episode 20: After an aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin tracked the Siphon-Citadel's anchor to the offshore William E. Dever Crib. The nine-person team boarded a vintage electric tunnel car through the 14-foot intake tunnel, only for Weaver roots to breach the brick ceiling and flood the conduit.",
     "Episode 21: Kaelen's grapple gauntlet saves the team as their railcar crashes into flooded crystal roots at the base of the Dever Crib. Ascending the vertical intake shaft, Tarek carves a path through acoustic resonance while Frank leads the crew into the crib's upper rotunda. Discovering that the Weaver dreadnoughts need freshwater to cool their warp cores, the crew battles Weaver Overseer Malakor. While Tarek parries Malakor and the Chicago transit defenders hold off alien sentinels, Leo and Frank Kowalski fire an astrolabe harmonic beam and a marine flare directly into the intake turbine, sparking a massive reverse hydraulic detonation.",
-    "Episode 21: Trailing an alien harvest into Lake Michigan's flooded intake tunnels, Leo and his municipal allies reach the historic Dever Crib where Weaver Overseer Malakor is siphoning unmineralized freshwater as warp fuel. While Captain Reyes, Hector, Cidra, and Tarek repel Praetorian sentinels, Leo channels the astrolabe through his porcelain relic alongside Frank Kowalski's magnesium flare to detonate the central intake turbine, triggering a catastrophic reverse-pressure maelstrom that destabilizes the Citadel."
+    "Episode 22: The reverse cavitation ruptures the Dever Crib's interior, sending a supercharged geyser of freshwater up the siphon conduit. Escaping to the exterior balcony in a violent storm, the crew battles Overseer Malakor; Kaelen, Frank, and Leo combine forces to send Malakor tumbling into the raging lake swells. The reverse surge hits the hovering Siphon-Citadel, rupturing its warp drives in midair. With the crib collapsing, Sergeant Daniel Miller arrives in a CPD marine cutter to extract the crew via an industrial hoist cage.",
+    "Episode 22: After detonating the Dever Crib's intake turbine, the resulting reverse hydraulic surge ruptures the historic structure's brick foundation and forces the nine defenders to fight their way onto the storm-battered exterior parapet. Cornered in a gale by Overseer Malakor, Leo, Kaelen, and Frank coordinate their tools and dimensional relics to cast the alien commander into Lake Michigan while the geyser of pressurized freshwater skyward catastrophically detonates the hovering Weaver Citadel's warp manifold. With the Victorian water crib actively collapsing into the raging lake vortex, Sergeant Daniel Miller arrives aboard CPD Marine Unit 1 to execute an emergency personnel cage extraction amid crashing swells."
   ],
-  "last_episode_title": "The Siphon's Throat",
-  "last_updated_utc": "2026-12-13T22:08:29.047251+00:00",
+  "last_episode_title": "Backsurge",
+  "last_updated_utc": "2026-12-15T02:35:01.828807+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 1,
-  "last_episode_generation_model": "gemini-3.7-flash"
+  "last_episode_generation_model": "gemini-3.8-flash"
 }
