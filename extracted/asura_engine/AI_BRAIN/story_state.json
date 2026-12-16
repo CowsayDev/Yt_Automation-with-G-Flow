@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 23,
+  "next_episode_number": 24,
   "world_state": {
-    "current_location": "Exterior parapet and emergency hoist davit, William E. Dever Crib, offshore Lake Michigan",
-    "portal_status": "Siphon-Citadel intake turbine destroyed; catastrophic reverse cavitation erupted four thousand feet skyward, rupturing the hovering Weaver Citadel's warp cooling manifold.",
-    "environmental_features": "Gale-force storm on Lake Michigan with 15-foot swells; Dever Crib Victorian brick superstructure structurally collapsing into the intake well; sky illuminated by cascading thermal explosions from the disabled Citadel above."
+    "current_location": "CPD Marine Unit 1, navigating Lake Michigan toward the Chicago shoreline / Navy Pier harbor",
+    "portal_status": "Siphon-Citadel severed and shot down; half-submerged two miles offshore in Lake Michigan, leaking residual warp energy into the water table.",
+    "environmental_features": "Lake storm beginning to subside; massive boiling steam clouds rising from the half-submerged Weaver Citadel wreck in Lake Michigan; Chicago lakefront sirens active across all municipal wards."
   },
   "characters": [
     {
@@ -171,12 +171,8 @@
       "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
     },
     {
-      "mystery_id": "m10",
-      "description": "Can the crew successfully transfer from the falling Dever Crib to Sergeant Miller's CPD marine vessel and navigate the storm-tossed lake back to shore?"
-    },
-    {
-      "mystery_id": "m12",
-      "description": "Did the catastrophic reverse cavitation shockwave transmitted into the Siphon-Citadel permanently disable its orbital tether, or will it trigger an emergency crash landing directly into downtown Chicago?"
+      "mystery_id": "m13",
+      "description": "What subterranean nexus beneath Dearborn Station is actively communicating with the fallen Siphon-Citadel's submerged power core in Lake Michigan?"
     }
   ],
   "important_events": [
@@ -195,25 +191,37 @@
     {
       "event_id": "e31",
       "description": "CPD Marine Unit 1, helmed by Sergeant Daniel Miller, arrived at the crib just as the historic Victorian stone superstructure began collapsing into the intake void."
+    },
+    {
+      "event_id": "e32",
+      "description": "All nine defenders evacuated via a falling maintenance cage, braked by Kaelen's grapple and Tarek's tuning daggers, landing safely on CPD Marine Unit 1 as the William E. Dever Crib collapsed into the lake vortex."
+    },
+    {
+      "event_id": "e33",
+      "description": "Leo and Orin utilized the astrolabe's dimensional tractor tether to divert the plunging Weaver Siphon-Citadel away from downtown Chicago and into open waters two miles offshore."
+    },
+    {
+      "event_id": "e34",
+      "description": "Sergeant Miller navigated the cutter through the 30-foot displacement tsunami; the astrolabe unlocked a holographic subterranean map highlighting a dormant nexus beneath Dearborn Station."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
-    "The Dever Crib is actively collapsing into Lake Michigan; the intake well is a destructive vortex.",
-    "Overseer Malakor has fallen into the lake; his glaive was shattered/severed.",
-    "The Siphon-Citadel above Lake Michigan is heavily damaged and venting fire, losing orbital stability.",
-    "The team is currently evacuating via an industrial descent cage to CPD Marine Unit 1."
+    "The William E. Dever Crib has completely collapsed into the water intake shaft and no longer exists.",
+    "The Weaver Siphon-Citadel is resting half-submerged in Lake Michigan two miles offshore, smoldering but with an active core.",
+    "All nine heroes (Leo, Mira, Orin, Kaelen, Tarek, Cidra, Hector, Reyes, Frank) and Sergeant Miller are aboard CPD Marine Unit 1 headed for the Chicago shore.",
+    "The astrolabe has unlocked its third harmonic tier displaying the subterranean freight tunnel network below Dearborn Station."
   ],
   "recent_episode_summaries": [
-    "Episode 20: After an aerial skiff attack on the Jardine promenade, Frank Kowalski, Mira, and Orin tracked the Siphon-Citadel's anchor to the offshore William E. Dever Crib. The nine-person team boarded a vintage electric tunnel car through the 14-foot intake tunnel, only for Weaver roots to breach the brick ceiling and flood the conduit.",
-    "Episode 21: Kaelen's grapple gauntlet saves the team as their railcar crashes into flooded crystal roots at the base of the Dever Crib. Ascending the vertical intake shaft, Tarek carves a path through acoustic resonance while Frank leads the crew into the crib's upper rotunda. Discovering that the Weaver dreadnoughts need freshwater to cool their warp cores, the crew battles Weaver Overseer Malakor. While Tarek parries Malakor and the Chicago transit defenders hold off alien sentinels, Leo and Frank Kowalski fire an astrolabe harmonic beam and a marine flare directly into the intake turbine, sparking a massive reverse hydraulic detonation.",
+    "Episode 21: Ascending the Dever Crib intake shaft, Tarek carves a path through acoustic resonance while Frank leads the crew into the crib's upper rotunda. Leo and Frank Kowalski fire an astrolabe harmonic beam and a marine flare directly into the intake turbine, sparking a massive reverse hydraulic detonation.",
     "Episode 22: The reverse cavitation ruptures the Dever Crib's interior, sending a supercharged geyser of freshwater up the siphon conduit. Escaping to the exterior balcony in a violent storm, the crew battles Overseer Malakor; Kaelen, Frank, and Leo combine forces to send Malakor tumbling into the raging lake swells. The reverse surge hits the hovering Siphon-Citadel, rupturing its warp drives in midair. With the crib collapsing, Sergeant Daniel Miller arrives in a CPD marine cutter to extract the crew via an industrial hoist cage.",
-    "Episode 22: After detonating the Dever Crib's intake turbine, the resulting reverse hydraulic surge ruptures the historic structure's brick foundation and forces the nine defenders to fight their way onto the storm-battered exterior parapet. Cornered in a gale by Overseer Malakor, Leo, Kaelen, and Frank coordinate their tools and dimensional relics to cast the alien commander into Lake Michigan while the geyser of pressurized freshwater skyward catastrophically detonates the hovering Weaver Citadel's warp manifold. With the Victorian water crib actively collapsing into the raging lake vortex, Sergeant Daniel Miller arrives aboard CPD Marine Unit 1 to execute an emergency personnel cage extraction amid crashing swells."
+    "Episode 23: The team evacuates the crumbling Dever Crib aboard an industrial descent cage, using Kaelen's grapple gauntlet and Tarek's acoustic daggers to brake before boarding Sergeant Miller's CPD Marine Unit 1 just as the Victorian crib collapses into the vortex. As the burning two-mile-wide Siphon-Citadel falls toward downtown Chicago, Leo and Orin combine forces to project an emerald astrolabe tether, deflecting the alien dreadnought into Lake Michigan. After riding out the resulting 30-foot tsunami, the astrolabe unlocks a new tier of coordinates revealing an active harmonic nexus beneath Dearborn Station.",
+    "Episode 23: Following the catastrophic turbine explosion at the William E. Dever Crib, Leo, his interdimensional allies, and Chicago municipal personnel execute a perilous descent via a collapsing maintenance hoist cage to board CPD Marine Unit 1 just before the Victorian crib implodes into Lake Michigan. As the two-mile-wide Weaver Siphon-Citadel drops out of the clouds on a terminal trajectory toward downtown Chicago, Leo and Orin synchronize the brass astrolabe to wrench the dreadnought into open water, sparking a colossal thirty-foot lake tsunami. After Sergeant Miller surmounts the surge, the smoldering Citadel rests half-submerged in the lake while the astrolabe unlocks a subterranean map linking the alien wreckage directly to a hidden nexus beneath Dearborn Station."
   ],
-  "last_episode_title": "Backsurge",
-  "last_updated_utc": "2026-12-15T02:35:01.828807+00:00",
+  "last_episode_title": "Descent and Impact",
+  "last_updated_utc": "2026-12-16T02:35:00.888391+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
-  "last_reconciled_episode": 1,
-  "last_episode_generation_model": "gemini-3.8-flash"
+  "last_reconciled_episode": 23,
+  "last_episode_generation_model": "gemini-3.7-flash"
 }
