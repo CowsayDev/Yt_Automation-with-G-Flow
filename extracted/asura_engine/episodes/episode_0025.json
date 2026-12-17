@@ -1,0 +1,424 @@
+{
+  "episode_number": 25,
+  "title": "The Low Line",
+  "logline": "Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is",
+  "previously_on": "Episode 24: Fleeing the boiling wake of the downed Weaver Citadel in Lake Michigan, Leo and his allies aboard CPD Marine Unit 1 find the Chicago Harbor Lock frozen shut by invasive bio-warp crystals. By fusing Vaelen sonic tuning with brute municipal engineering, the team shatters the crystalline barrier and safely docks at Navy Pier, where Hector uncovers an auxiliary entrance into Chicago's abandoned 1906 freight tunnel network—only to discover the subterranean stone floor already pulsing with alien energy channeling straight toward Dearborn Station.",
+  "story_summary": "Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Navy Pier Freight Tunnel Shaft Ingress, Sub-Basement Level",
+      "characters": [
+        "Leo",
+        "Captain Angela Reyes",
+        "Hector Cruz",
+        "Orin"
+      ],
+      "action": "Hector uses his taped industrial crowbar to pry open a rusted 1906 steel hatchway, revealing a downward concrete ramp where Orin activates the brass astrolabe, casting a spinning golden-cyan wireframe holographic map of the Chicago freight tunnel network across their faces.",
+      "dialogue": [
+        {
+          "character": "Hector Cruz",
+          "line": "Hatch is clear. Forty feet down into the old Loop freight line."
+        },
+        {
+          "character": "Leo",
+          "line": "The map is locking onto Dearborn. We move fast."
+        }
+      ],
+      "camera": "Low-angle medium shot pushing in past Hector's straining shoulders as the rusted hatch levers open, panning up to capture Leo and Orin illuminated by the golden holographic projection.",
+      "visual_prompt": "Cinematic 3D animation style. Inside a damp, utilitarian concrete subterranean maintenance room beneath Navy Pier. Hector Cruz, stocky Latino CTA veteran in a navy jumpsuit and white hardhat, levers open a heavy rusted iron hatch with a yellow-taped crowbar. Beside him, Leo, 24, athletic, messy dark hair, wearing a worn gray hoodie and dark jeans, leans forward with determined focus. Orin, 40, weathered face and short silver hair in a heavy traveler's cloak, holds his brass astrolabe as it emits rotating cyan and amber holographic line rings projecting a subterranean Chicago street grid. Volumetric damp air, industrial fluorescent emergency light mixing with mystical amber-cyan glow. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Heavy metal groaning and screech of iron prying open, followed by a resonant crystalline hum and intricate brass gear whirring of the astrolabe. Subdued lake storm rumble in the distance above.",
+      "continuity_notes": "Continuous from Episode 24 docking at Navy Pier. Astrolabe remains in its third harmonic tier mode acting as a subterranean mapping device."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 8,
+      "location": "1906 Chicago Freight Tunnel Trunk Line, Beneath Grand Avenue",
+      "characters": [
+        "Mira",
+        "Tarek",
+        "Cidra Vance",
+        "Frank Kowalski"
+      ],
+      "action": "The four descend into the narrow horseshoe-shaped concrete freight tunnel, stepping over rusted narrow-gauge train tracks as pulsating cyan bio-warp crystalline tendrils along the ceiling flare violently in sync with a distant sub-aquatic thud.",
+      "dialogue": [
+        {
+          "character": "Frank Kowalski",
+          "line": "These tunnels haven't seen power since the fifties. That juice isn't ComEd."
+        },
+        {
+          "character": "Tarek",
+          "line": "The fallen Citadel's core is venting straight through Chicago's bedrock."
+        }
+      ],
+      "camera": "Tracking wide-angle dolly shot moving backward ahead of the advancing group along the claustrophobic arched concrete freight tunnel.",
+      "visual_prompt": "Cinematic 3D animation style. A narrow, arched concrete tunnel built in 1906, six feet wide, with dual miniature narrow-gauge iron rails set into the wet floor. Frank Kowalski, broad-chested in lime-yellow Department of Water Management coveralls with halogen headlamp blazing, shines his light on creeping bioluminescent cyan crystals branching across the ceiling. Tarek, agile with iridescent pale skin, short silver-blue hair, and silver pauldron, glides forward touching the stone wall with a gloved hand. Mira, sharp amber eyes in a teal trench coat, consults her open archive notebook alongside Cidra Vance in her patched hi-vis CTA jacket. Cool subterranean blues contrasted with harsh halogen beam. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Wet footsteps splashing in shallow puddles on concrete, hollow dripping water, a deep subterranean tectonic thrum pulsing every two seconds like a mechanical heartbeat.",
+      "continuity_notes": "The 1906 freight tunnel dimensions are accurate to historical Chicago infrastructure (narrow 6-foot clearance). Bio-warp crystals continue expanding from Lake Michigan."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 6,
+      "location": "Freight Tunnel Interlocking Junction, Beneath Michigan Avenue",
+      "characters": [
+        "Kaelen",
+        "Leo",
+        "Captain Angela Reyes"
+      ],
+      "action": "Kaelen jumps onto an abandoned rusty miniature electric freight motor car to scout ahead, holding her magnetic grapple gauntlet high as green induction sparks crackle against the alien crystalline lattice overhead.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Tunnel splits here—Loop South branch is packed with growth. We're being corralled."
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Corralled means an ambush. Eyes up, tactical spacing."
+        }
+      ],
+      "camera": "Over-the-shoulder medium shot behind Captain Reyes raising her tactical flashlight, focusing on Kaelen perched dynamically on the rusted freight trolley car ahead.",
+      "visual_prompt": "Cinematic 3D animation style. A miniature underground rail junction beneath Chicago. Kaelen, lean, copper-skinned in a chitin-plated flight duster and brass flight goggles on her forehead, crouches atop an antique rusted iron boxcar. Her grapple gauntlet glows bright green, lighting up jagged cyan crystalline clusters choking the south tunnel branch. Below her, Captain Angela Reyes in her CPD tactical vest with pinned star badge points an assault flashlight down the track while Leo stands ready, athletic posture tense. Moody atmospheric fog, damp brickwork, sharp green and white lighting contrast. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Electric crackle from Kaelen's gauntlet, tactical boot scuffs on ballast rock, steady high-frequency chime of alien crystals resonating.",
+      "continuity_notes": "Kaelen's grapple gauntlet induction coils react to the bio-warp crystal energy fields."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 8,
+      "location": "Freight Tunnel Curve, Beneath Illinois Street Crossing",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Tarek",
+        "Hector Cruz"
+      ],
+      "action": "Tarek abruptly unsheathes both acoustic tuning daggers and plunges them into the ballast gravel, freezing as intense subterranean tremors shake dust from the ceiling and an immense metallic screeching echoes from behind the curved wall.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Incoming breach. Sub-surface excavation signature—it is not human."
+        },
+        {
+          "character": "Orin",
+          "line": "Weaver Dredger. They deployed sentinels into the river aquifers!"
+        }
+      ],
+      "camera": "Extreme close-up on Tarek's cyan bioluminescent jawline and vibrating daggers, snapping instantly to a rapid whip-pan down the dark curving tunnel as cracks spiderweb across the concrete wall.",
+      "visual_prompt": "Cinematic 3D animation style. Tension-filled subterranean setting. Tarek kneels on one knee on wet tunnel ballast, thrusting twin-pronged silver tuning daggers into the ground; cyan vibrational waves visibly ripple through the moisture. Orin, rugged with short silver hair in his leather cloak, raises his brass astrolabe to project a defensive barrier. Beside them, Leo and Hector Cruz brace against the vibrating wall as chunks of vintage concrete peel off under immense crushing pressure from behind the curved tunnel bend. Dramatic rim lighting, swirling masonry dust. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Piercing acoustic tuning fork resonance abruptly overpowered by the grinding, hydraulic shriek of a mechanical burrower chewing through Chicago limestone and clay.",
+      "continuity_notes": "Tarek's acoustic tuning daggers detect vibrational signatures through solid rock. Weaver dredging units were deployed before the Citadel crashed."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Loop Freight Tunnel Main Crosscut, Beneath Dearborn and Wacker",
+      "characters": [
+        "Leo",
+        "Captain Angela Reyes",
+        "Frank Kowalski",
+        "Cidra Vance"
+      ],
+      "action": "The concrete tunnel wall bursts inward in an explosion of wet clay and shattered masonry as a nine-foot segmented bio-mechanical Weaver Dredger with four whirring rotary drill mandibles and glowing violet optical clusters lunges into the tracks.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Fire! Suppressive spread, bottleneck it in the arch!"
+        },
+        {
+          "character": "Frank Kowalski",
+          "line": "Look out! It's chewing through the high-voltage conduits!"
+        }
+      ],
+      "camera": "Dynamic low Dutch-angle tracking shot as debris flies past the lens, framing the monstrous mechanical Dredger filling the entire tunnel diameter while Reyes and Cidra dive into tactical defensive positions.",
+      "visual_prompt": "Cinematic 3D animation style. High-octane action in a claustrophobic 1906 freight tunnel. A nine-foot-long segmented biomechanical Weaver Dredger beast with dull obsidian-chitin armor plates, four spinning hydraulic claw mandibles, and multiple angry violet eye clusters breaks through the shattered tunnel wall. Thick wet gray clay and electrical cables erupt around it. Captain Angela Reyes fires heavy tactical rounds from her service weapon while Cidra Vance rolls behind an iron pillar brandishing her heavy pneumatic torque wrench. Volumetric dust, muzzle flashes illuminating dark concrete. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Explosive wall collapse, deafening hydraulic screech of rotating rotary mandibles, loud rhythmic gunfire echoes, and popping severed electrical cables.",
+      "continuity_notes": "Weaver Dredgers are subterranean bio-mechanical excavation units sent to link the lake siphon with terrestrial anchor points."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 7,
+      "location": "Loop Freight Tunnel Main Crosscut, Beneath Dearborn and Wacker",
+      "characters": [
+        "Leo",
+        "Kaelen",
+        "Orin",
+        "Cidra Vance"
+      ],
+      "action": "Kaelen fires her magnetic grapple gauntlet, wrapping green-glowing steel cables around the Dredger's rotating drill arm to stall its spin, while Cidra slams her pneumatic wrench into a flooded floor junction box to trigger a massive localized electrical short.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Cable locked! I can't hold this torque alone!"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Grounding out the track—hit the core now, Leo!"
+        }
+      ],
+      "camera": "Fast-paced alternating cuts: close-up on Kaelen bracing against the rail car with sparks flying from her gauntlet winch, shifting to Cidra wrenching open a sparking junction panel, then tracking Leo sprinting forward.",
+      "visual_prompt": "Cinematic 3D animation style. Narrow tunnel combat. Kaelen leans back at an extreme angle, boots wedged against an iron rail track, her magnetic grapple gauntlet cable glowing searing green as it wraps tightly around the thrashing Weaver Dredger's primary drill arm. Cidra Vance, grease-smudged and fierce, drives her customized amber-gauged torque wrench into a cast-iron electrical junction box, sending blinding blue arcing sparks through the ankle-deep water. Leo charges forward in his gray hoodie, eyes ablaze with kinetic purpose. High contrast lighting, flying sparks, motion blur. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Whine of straining steel cable, heavy pneumatic hiss of torque wrench, explosive electrical arc sizzle, roaring mechanical bellow of the pinned Dredger.",
+      "continuity_notes": "Cidra utilizes her municipal transit engineering knowledge of the subterranean electrical grid."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 9,
+      "location": "Loop Freight Tunnel Main Crosscut, Beneath Dearborn and Wacker",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Mira",
+        "Tarek"
+      ],
+      "action": "Leo catches the brass astrolabe hurled by Orin, channels its dimensional tether beam directly into the Dredger's exposed violet power intake, while Tarek hurls his tuning dagger into the beam to trigger a harmonic implosion that freezes the machine in calcified crystal.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Catch! Invert the dial to the third cipher!"
+        },
+        {
+          "character": "Leo",
+          "line": "Shutting you down!"
+        }
+      ],
+      "camera": "Slow-motion hero medium shot tracking the airborne astrolabe into Leo's hands, then zooming tight as Leo thrusts the artifact forward, unleashing a blinding cone of geometric amber-cyan light.",
+      "visual_prompt": "Cinematic 3D animation style. Climax of tunnel skirmish. Leo leaps over a shattered cross-tie, catching the spinning brass astrolabe mid-air and twisting its outer ring. A concentrated beam of interlocking amber and cyan geometric resonance runes blasts from the astrolabe into the Dredger's pulsing violet intake port. Behind Leo, Tarek follows through with a throwing stance as his tuning dagger vibrates inside the energy beam. The massive bio-mechanical Dredger instantly freezes, its metallic chitin turning into translucent, brittle calcified blue crystal. Intense luminous volumetric lighting, cinematic lens flare. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Resonant harmonic bell toll, a vacuum-like sonic whoosh as energy implodes, followed by the crisp, glassy shattering sound of petrifying armor.",
+      "continuity_notes": "Leo successfully controls the astrolabe's frequency manipulation in real time, validating his growing command of the artifact."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 8,
+      "location": "Dearborn Station Sub-Basement Freight Depot Vault",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Captain Angela Reyes",
+        "Hector Cruz"
+      ],
+      "action": "Hector and Frank shove open a massive reinforced steel vault bulkhead marked 'DEARBORN BAGGAGE SUB-TRANSIT 1906', stepping out onto a high iron gantry looking down upon a subterranean rail cavern where a massive pre-rift brass anchor pillar pulses in synchrony with Leo's astrolabe.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "Leo, look. It wasn't built thirty years ago... this anchor has been here since the city was founded."
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "What in God's name is underneath our streets?"
+        }
+      ],
+      "camera": "Slow crane-up wide reveal starting from the battered heroes on the industrial gantry, rising up and panning out to reveal the colossal subterranean chamber filled with antique rail cars and a towering alien-human hybrid brass obelisk anchored into bedrock.",
+      "visual_prompt": "Cinematic 3D animation style. A breathtaking, cavernous forgotten subterranean vault beneath Dearborn Station. High arched brick-and-steel architecture reminiscent of late 19th-century industrial design. Standing on a rusted iron catwalk high above are Leo, Mira with her open notebook, Captain Reyes resting a hand on her CPD service weapon, and Hector Cruz. Below in the expansive rail depot sits a three-story-tall monolithic obelisk blending Victorian brass rivets with alien crystalline resonance coils, glowing with a deep rhythmic cyan pulse that illuminates dozens of submerged rail lines. Epic scale, dramatic shadows, mystical golden-cyan environmental lighting. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Heavy iron door latch echoing into vast emptiness, transitioning into a haunting, deep choral resonance and echoing mechanical chime from the ancient anchor obelisk.",
+      "continuity_notes": "Reveals the historical nexus beneath Dearborn Station referenced since Episode 1 and connects the 30-year rift mystery to Chicago's 19th-century foundations."
+    }
+  ],
+  "ending_hook": "As Leo's astrolabe aligns with the ancient Anchor Obelisk, the monolithic pillar unlocks, revealing a centuries-old operational control console carved with names from Chicago's Great Fire of 1871—just as a surviving Weaver strike cadre drops from the ceiling vents above.",
+  "next_episode_seeds": [
+    "As Leo's astrolabe aligns with the ancient Anchor Obelisk, the monolithic pillar unlocks, revealing a centuries-old operational control console carved with names from Chicago's Great Fire of 1871—just as a surviving Weaver strike cadre drops from the ceiling vents above."
+  ],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
+      "portal_status": "Siphon-Citadel half-submerged in Lake Michigan; warp energy conduits actively feeding through freight tunnel aquifers into the ancient brass-crystalline Anchor Obelisk beneath Dearborn Station.",
+      "environmental_features": "Subterranean Loop freight tunnels partially obstructed by bio-warp crystal growth and petrified Weaver Dredger husks; Chicago street level experiencing escalating electromagnetic interference; deep harmonic vibrations echoing beneath Dearborn corridor."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      },
+      {
+        "name": "Overseer Malakor",
+        "age": 140,
+        "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+        "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+        "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+        "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+        "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+        "first_seen_episode": 21
+      },
+      {
+        "name": "Sergeant Daniel Miller",
+        "age": 48,
+        "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+        "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+        "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+        "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+        "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+        "first_seen_episode": 22
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m3",
+        "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
+      },
+      {
+        "mystery_id": "m5",
+        "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
+      },
+      {
+        "mystery_id": "m7",
+        "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
+      },
+      {
+        "mystery_id": "m13",
+        "description": "What subterranean nexus beneath Dearborn Station is actively communicating with the fallen Siphon-Citadel's submerged power core in Lake Michigan?"
+      },
+      {
+        "mystery_id": "m14",
+        "description": "Who built the three-story brass and crystalline Anchor Obelisk in the forgotten sub-basement of Dearborn Station prior to the 20th century?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e39",
+        "description": "The defenders entered the 1906 Chicago freight tunnel network beneath Navy Pier to bypass street-level quarantine and trace the Citadel's energy conduits."
+      },
+      {
+        "event_id": "e40",
+        "description": "A Weaver bio-mechanical Dredger ambushed the team in the Loop freight tunnel; the crew coordinated municipal electricity, Kaelen's grapple, Tarek's sonic frequency, and Leo's astrolabe to petrify the beast."
+      },
+      {
+        "event_id": "e41",
+        "description": "The team broke into the historic subterranean freight depot beneath Dearborn Station, uncovering an immense pre-twentieth-century brass Anchor Obelisk actively receiving power from the lake."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "The William E. Dever Crib has collapsed and no longer exists.",
+      "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, pumping power into subterranean aquifers.",
+      "The team is now inside the vast sealed subterranean rail vault beneath Dearborn Station.",
+      "The astrolabe resonates synchronously with the newly discovered ancient brass Anchor Obelisk."
+    ],
+    "recent_episode_summaries": [
+      "Episode 23: The team escapes the collapsing Dever Crib on CPD Marine Unit 1. Leo and Orin deflect the crashing two-mile-wide Siphon-Citadel into Lake Michigan using the astrolabe tether, surviving a thirty-foot tsunami as the astrolabe unlocks a coordinate map of Dearborn Station.",
+      "Episode 24: CPD Marine Unit 1 reaches the Chicago Harbor Lock, which is frozen shut by encroaching bio-warp crystals from the lake. Tarek, Kaelen, Cidra, and Frank breach the gates, docking at Navy Pier where Hector locates an auxiliary shaft into the historic 1906 Chicago freight tunnels. Peering underground, Leo and Reyes discover the tunnel bedrock pulsing with alien energy flowing directly from the submerged Citadel toward Dearborn Station.",
+      "Episode 25: Leo and his allies descend into Chicago's abandoned 1906 freight tunnels, battling past crystalline blockades. Ambushed by a burrowing Weaver Dredger, the group combines CTA track current, Kaelen's grapple, Tarek's tuning daggers, and Leo's astrolabe beam to calcify the creature. Breaching the perimeter of Dearborn Station's deep sub-basement, they discover a colossal brass and crystalline Anchor Obelisk predating the modern city, actively channeling the Citadel's surge.",
+      "Episode 25: Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}

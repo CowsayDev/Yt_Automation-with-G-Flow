@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 25,
+  "next_episode_number": 26,
   "world_state": {
-    "current_location": "Navy Pier / Lower Freight Tunnel Access Shaft, Chicago, Illinois",
-    "portal_status": "Siphon-Citadel half-submerged in Lake Michigan; residual warp conduits actively channeling energy along subterranean aquifers directly into the Chicago freight tunnel network beneath Dearborn Station.",
-    "environmental_features": "Lake storm subsiding into misty twilight rain; citywide sirens active; Chicago electrical grid experiencing localized brownouts around the Loop; hairline bio-warp crystalline fissures pulsing beneath Chicago street level."
+    "current_location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
+    "portal_status": "Siphon-Citadel half-submerged in Lake Michigan; warp energy conduits actively feeding through freight tunnel aquifers into the ancient brass-crystalline Anchor Obelisk beneath Dearborn Station.",
+    "environmental_features": "Subterranean Loop freight tunnels partially obstructed by bio-warp crystal growth and petrified Weaver Dredger husks; Chicago street level experiencing escalating electromagnetic interference; deep harmonic vibrations echoing beneath Dearborn corridor."
   },
   "characters": [
     {
@@ -173,41 +173,41 @@
     {
       "mystery_id": "m13",
       "description": "What subterranean nexus beneath Dearborn Station is actively communicating with the fallen Siphon-Citadel's submerged power core in Lake Michigan?"
+    },
+    {
+      "mystery_id": "m14",
+      "description": "Who built the three-story brass and crystalline Anchor Obelisk in the forgotten sub-basement of Dearborn Station prior to the 20th century?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e35",
-      "description": "CPD Marine Unit 1 reached the Chicago Harbor Lock, discovering the gates jammed by rapidly encroaching alien bio-warp crystalline growth leaking from the lake."
+      "event_id": "e39",
+      "description": "The defenders entered the 1906 Chicago freight tunnel network beneath Navy Pier to bypass street-level quarantine and trace the Citadel's energy conduits."
     },
     {
-      "event_id": "e36",
-      "description": "Tarek, Kaelen, Cidra, and Frank combined otherworldly tech and municipal industrial mechanics to shatter the alien crystals and manually crank the harbor lock open."
+      "event_id": "e40",
+      "description": "A Weaver bio-mechanical Dredger ambushed the team in the Loop freight tunnel; the crew coordinated municipal electricity, Kaelen's grapple, Tarek's sonic frequency, and Leo's astrolabe to petrify the beast."
     },
     {
-      "event_id": "e37",
-      "description": "The full team safely landed at Navy Pier, where Hector Cruz located an auxiliary transit shaft opening into the historic 1906 Chicago freight tunnel network."
-    },
-    {
-      "event_id": "e38",
-      "description": "The team discovered rhythmic bioluminescent cyan pulses running through the freight tunnel bedrock, directly synced to the submerged Citadel core and heading toward Dearborn Station."
+      "event_id": "e41",
+      "description": "The team broke into the historic subterranean freight depot beneath Dearborn Station, uncovering an immense pre-twentieth-century brass Anchor Obelisk actively receiving power from the lake."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
-    "The William E. Dever Crib has completely collapsed into the water intake shaft and no longer exists.",
-    "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, venting steam and pumping warp power into the lake bed.",
-    "The party is now on Chicago soil at Navy Pier and entering the subterranean freight tunnels under the Loop toward Dearborn Station.",
-    "The astrolabe's third harmonic tier remains active, functioning as a real-time subterranean radar map of the Chicago tunnel network."
+    "The William E. Dever Crib has collapsed and no longer exists.",
+    "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, pumping power into subterranean aquifers.",
+    "The team is now inside the vast sealed subterranean rail vault beneath Dearborn Station.",
+    "The astrolabe resonates synchronously with the newly discovered ancient brass Anchor Obelisk."
   ],
   "recent_episode_summaries": [
-    "Episode 22: Reverse cavitation destroys the Dever Crib interior and blasts the Siphon-Citadel's warp cooling manifold. Overseer Malakor is knocked into the lake by Kaelen, Frank, and Leo before CPD Marine Unit 1 extracts the defenders.",
     "Episode 23: The team escapes the collapsing Dever Crib on CPD Marine Unit 1. Leo and Orin deflect the crashing two-mile-wide Siphon-Citadel into Lake Michigan using the astrolabe tether, surviving a thirty-foot tsunami as the astrolabe unlocks a coordinate map of Dearborn Station.",
     "Episode 24: CPD Marine Unit 1 reaches the Chicago Harbor Lock, which is frozen shut by encroaching bio-warp crystals from the lake. Tarek, Kaelen, Cidra, and Frank breach the gates, docking at Navy Pier where Hector locates an auxiliary shaft into the historic 1906 Chicago freight tunnels. Peering underground, Leo and Reyes discover the tunnel bedrock pulsing with alien energy flowing directly from the submerged Citadel toward Dearborn Station.",
-    "Episode 24: Fleeing the boiling wake of the downed Weaver Citadel in Lake Michigan, Leo and his allies aboard CPD Marine Unit 1 find the Chicago Harbor Lock frozen shut by invasive bio-warp crystals. By fusing Vaelen sonic tuning with brute municipal engineering, the team shatters the crystalline barrier and safely docks at Navy Pier, where Hector uncovers an auxiliary entrance into Chicago's abandoned 1906 freight tunnel network—only to discover the subterranean stone floor already pulsing with alien energy channeling straight toward Dearborn Station."
+    "Episode 25: Leo and his allies descend into Chicago's abandoned 1906 freight tunnels, battling past crystalline blockades. Ambushed by a burrowing Weaver Dredger, the group combines CTA track current, Kaelen's grapple, Tarek's tuning daggers, and Leo's astrolabe beam to calcify the creature. Breaching the perimeter of Dearborn Station's deep sub-basement, they discover a colossal brass and crystalline Anchor Obelisk predating the modern city, actively channeling the Citadel's surge.",
+    "Episode 25: Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan."
   ],
-  "last_episode_title": "Shoreline Breach",
-  "last_updated_utc": "2026-12-16T17:33:59.341342+00:00",
+  "last_episode_title": "The Low Line",
+  "last_updated_utc": "2026-12-17T13:42:11.498220+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
