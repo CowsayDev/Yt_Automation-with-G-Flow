@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 26,
+  "next_episode_number": 27,
   "world_state": {
     "current_location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
-    "portal_status": "Siphon-Citadel half-submerged in Lake Michigan; warp energy conduits actively feeding through freight tunnel aquifers into the ancient brass-crystalline Anchor Obelisk beneath Dearborn Station.",
-    "environmental_features": "Subterranean Loop freight tunnels partially obstructed by bio-warp crystal growth and petrified Weaver Dredger husks; Chicago street level experiencing escalating electromagnetic interference; deep harmonic vibrations echoing beneath Dearborn corridor."
+    "portal_status": "The Dearborn Station Anchor Obelisk has been engaged by Leo's astrolabe, severing the submerged Siphon-Citadel's immediate power siphon into Chicago's electrical grid but activating an autonomous regional keystone beacon network.",
+    "environmental_features": "Dearborn Station sub-basement ceiling breached into rail yards above; steam venting across freight depot floor; 3D holographic keystone map actively suspended across the vault ceiling; street-level Loop infrastructure temporarily stabilized but facing imminent orbital threat."
   },
   "characters": [
     {
@@ -147,6 +147,16 @@
       "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
       "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
       "first_seen_episode": 22
+    },
+    {
+      "name": "Silas Finch",
+      "age": 56,
+      "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+      "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+      "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+      "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+      "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+      "first_seen_episode": 26
     }
   ],
   "open_mysteries": [
@@ -177,37 +187,41 @@
     {
       "mystery_id": "m14",
       "description": "Who built the three-story brass and crystalline Anchor Obelisk in the forgotten sub-basement of Dearborn Station prior to the 20th century?"
+    },
+    {
+      "mystery_id": "m15",
+      "description": "Where are the other six regional keystone anchors located around the Great Lakes, and how can they be defended against Weaver orbital targeting?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e39",
-      "description": "The defenders entered the 1906 Chicago freight tunnel network beneath Navy Pier to bypass street-level quarantine and trace the Citadel's energy conduits."
+      "event_id": "e42",
+      "description": "Silas Finch, custodian of the 1893 Columbian Anchor Guild, revealed that Dearborn Station was co-engineered with a Vaelen defector during the World's Fair."
     },
     {
-      "event_id": "e40",
-      "description": "A Weaver bio-mechanical Dredger ambushed the team in the Loop freight tunnel; the crew coordinated municipal electricity, Kaelen's grapple, Tarek's sonic frequency, and Leo's astrolabe to petrify the beast."
+      "event_id": "e43",
+      "description": "Weaver Stalker Skimmers breached the vault ceiling from Dearborn rail yards but were neutralized by Tarek's vibrational daggers and an auxiliary high-pressure steam purge executed by Frank, Hector, and Cidra."
     },
     {
-      "event_id": "e41",
-      "description": "The team broke into the historic subterranean freight depot beneath Dearborn Station, uncovering an immense pre-twentieth-century brass Anchor Obelisk actively receiving power from the lake."
+      "event_id": "e44",
+      "description": "Leo successfully docked the astrolabe into the Anchor Obelisk, severing the lake siphon but projecting a regional hologram revealing seven Great Lakes keystone sites targeted for Weaver orbital descent."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
     "The William E. Dever Crib has collapsed and no longer exists.",
-    "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, pumping power into subterranean aquifers.",
-    "The team is now inside the vast sealed subterranean rail vault beneath Dearborn Station.",
-    "The astrolabe resonates synchronously with the newly discovered ancient brass Anchor Obelisk."
+    "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line now severed at Dearborn.",
+    "The Dearborn Station Anchor Obelisk is docked with Leo's astrolabe and actively projects the 3D Great Lakes keystone map.",
+    "Silas Finch is now allied with the crew inside Dearborn Station's sub-basement."
   ],
   "recent_episode_summaries": [
-    "Episode 23: The team escapes the collapsing Dever Crib on CPD Marine Unit 1. Leo and Orin deflect the crashing two-mile-wide Siphon-Citadel into Lake Michigan using the astrolabe tether, surviving a thirty-foot tsunami as the astrolabe unlocks a coordinate map of Dearborn Station.",
     "Episode 24: CPD Marine Unit 1 reaches the Chicago Harbor Lock, which is frozen shut by encroaching bio-warp crystals from the lake. Tarek, Kaelen, Cidra, and Frank breach the gates, docking at Navy Pier where Hector locates an auxiliary shaft into the historic 1906 Chicago freight tunnels. Peering underground, Leo and Reyes discover the tunnel bedrock pulsing with alien energy flowing directly from the submerged Citadel toward Dearborn Station.",
-    "Episode 25: Leo and his allies descend into Chicago's abandoned 1906 freight tunnels, battling past crystalline blockades. Ambushed by a burrowing Weaver Dredger, the group combines CTA track current, Kaelen's grapple, Tarek's tuning daggers, and Leo's astrolabe beam to calcify the creature. Breaching the perimeter of Dearborn Station's deep sub-basement, they discover a colossal brass and crystalline Anchor Obelisk predating the modern city, actively channeling the Citadel's surge.",
-    "Episode 25: Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan."
+    "Episode 25: Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan.",
+    "Episode 26: In the deep freight depot beneath Dearborn Station, Leo and the party encounter Silas Finch, an eccentric surviving custodian of the 1893 Columbian Anchor Guild. When Overseer Malakor's Weaver Stalker Skimmers breach the ceiling, Frank, Hector, and Cidra weaponize high-pressure lake steam while Tarek disables their kinetic shields. Leo docks the astrolabe into the obelisk's apex, successfully severing the lake siphon; however, the obelisk activates an autonomous Great Lakes holographic beacon network, and Malakor announces over captured comms that orbital dreadnoughts have locked onto all seven regional anchors.",
+    "Episode 26: Seeking to halt the Siphon-Citadel's destabilizing power draw into Chicago's bedrock, Leo and his allies breach the forgotten sub-basement of Dearborn Station, where they encounter reclusive Anchor Guild custodian Silas Finch and repel an ambush by Weaver Stalker Skimmers using municipal steam and acoustic resonance. Leo successfully docks his astrolabe into the 1893 brass Anchor Obelisk to sever the siphon, only to trigger an autonomous planetary defense protocol that illuminates seven regional Great Lakes keystones and paints them as prime descent targets for Overseer Malakor's incoming orbital fleet."
   ],
-  "last_episode_title": "The Low Line",
-  "last_updated_utc": "2026-12-17T13:42:11.498220+00:00",
+  "last_episode_title": "The First Keystone",
+  "last_updated_utc": "2026-12-18T13:15:47.698387+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
