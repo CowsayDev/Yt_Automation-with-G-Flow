@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 27,
+  "next_episode_number": 28,
   "world_state": {
-    "current_location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
-    "portal_status": "The Dearborn Station Anchor Obelisk has been engaged by Leo's astrolabe, severing the submerged Siphon-Citadel's immediate power siphon into Chicago's electrical grid but activating an autonomous regional keystone beacon network.",
-    "environmental_features": "Dearborn Station sub-basement ceiling breached into rail yards above; steam venting across freight depot floor; 3D holographic keystone map actively suspended across the vault ceiling; street-level Loop infrastructure temporarily stabilized but facing imminent orbital threat."
+    "current_location": "Dearborn Station Sub-Basement Freight Depot Vault moving toward Calumet Keystones, Chicago, Illinois",
+    "portal_status": "The Dearborn Station Anchor Obelisk has projected an autonomous Great Lakes keystone beacon network, and Weaver orbital dreadnoughts have locked onto all seven regional anchor sites.",
+    "environmental_features": "Dearborn Station freight vault humming with holographic energy; surface Chicago rail yards experiencing violet orbital atmospheric distortion and impending drop-pod descent."
   },
   "characters": [
     {
@@ -190,7 +190,7 @@
     },
     {
       "mystery_id": "m15",
-      "description": "Where are the other six regional keystone anchors located around the Great Lakes, and how can they be defended against Weaver orbital targeting?"
+      "description": "Where are the other six regional keystone anchors located around the Great Lakes, and how can they be defended against orbital Weaver descent?"
     }
   ],
   "important_events": [
@@ -205,6 +205,10 @@
     {
       "event_id": "e44",
       "description": "Leo successfully docked the astrolabe into the Anchor Obelisk, severing the lake siphon but projecting a regional hologram revealing seven Great Lakes keystone sites targeted for Weaver orbital descent."
+    },
+    {
+      "event_id": "e45",
+      "description": "The team loaded regional keystone map coordinates into Orin's astrolabe and prepared to deploy via subterranean freight transit to defend the outer Great Lakes anchors against incoming Weaver orbital fleets."
     }
   ],
   "continuity_rules": [
@@ -212,18 +216,19 @@
     "The William E. Dever Crib has collapsed and no longer exists.",
     "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line now severed at Dearborn.",
     "The Dearborn Station Anchor Obelisk is docked with Leo's astrolabe and actively projects the 3D Great Lakes keystone map.",
-    "Silas Finch is now allied with the crew inside Dearborn Station's sub-basement."
+    "Silas Finch is allied with the crew inside Dearborn Station's sub-basement.",
+    "Surface Chicago is experiencing violet orbital atmospheric distortion and impending drop-pod descent."
   ],
   "recent_episode_summaries": [
-    "Episode 24: CPD Marine Unit 1 reaches the Chicago Harbor Lock, which is frozen shut by encroaching bio-warp crystals from the lake. Tarek, Kaelen, Cidra, and Frank breach the gates, docking at Navy Pier where Hector locates an auxiliary shaft into the historic 1906 Chicago freight tunnels. Peering underground, Leo and Reyes discover the tunnel bedrock pulsing with alien energy flowing directly from the submerged Citadel toward Dearborn Station.",
     "Episode 25: Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan.",
-    "Episode 26: In the deep freight depot beneath Dearborn Station, Leo and the party encounter Silas Finch, an eccentric surviving custodian of the 1893 Columbian Anchor Guild. When Overseer Malakor's Weaver Stalker Skimmers breach the ceiling, Frank, Hector, and Cidra weaponize high-pressure lake steam while Tarek disables their kinetic shields. Leo docks the astrolabe into the obelisk's apex, successfully severing the lake siphon; however, the obelisk activates an autonomous Great Lakes holographic beacon network, and Malakor announces over captured comms that orbital dreadnoughts have locked onto all seven regional anchors.",
-    "Episode 26: Seeking to halt the Siphon-Citadel's destabilizing power draw into Chicago's bedrock, Leo and his allies breach the forgotten sub-basement of Dearborn Station, where they encounter reclusive Anchor Guild custodian Silas Finch and repel an ambush by Weaver Stalker Skimmers using municipal steam and acoustic resonance. Leo successfully docks his astrolabe into the 1893 brass Anchor Obelisk to sever the siphon, only to trigger an autonomous planetary defense protocol that illuminates seven regional Great Lakes keystones and paints them as prime descent targets for Overseer Malakor's incoming orbital fleet."
+    "Episode 26: Seeking to halt the Siphon-Citadel's destabilizing power draw into Chicago's bedrock, Leo and his allies breach the forgotten sub-basement of Dearborn Station, where they encounter reclusive Anchor Guild custodian Silas Finch and repel an ambush by Weaver Stalker Skimmers using municipal steam and acoustic resonance. Leo successfully docks his astrolabe into the 1893 brass Anchor Obelisk to sever the siphon, only to trigger an autonomous planetary defense protocol that illuminates seven regional Great Lakes keystones and paints them as prime descent targets for Overseer Malakor's incoming orbital fleet.",
+    "Episode 27: With the Dearborn Obelisk projecting a 3D holographic map of seven regional Great Lakes keystone anchors targeted by incoming Weaver orbital dreadnoughts, Leo, Mira, Orin, and Tarek coordinate tactical defenses with Silas Finch, Frank, Hector, Cidra, and Captain Reyes. As Sergeant Miller reports violet atmospheric rifts forming over surface rail yards, Leo and the crew load the keystone coordinates into Orin's astrolabe and board the subterranean transit car to defend the outer anchors before orbital drop-pods strike.",
+    "Episode 27: In the wake of activating the Dearborn Station Anchor Obelisk, Leo and his allied crew discover that seven regional Great Lakes keystone sites have been targeted for imminent orbital harvest by Overseer Malakor's incoming fleet. As surface Chicago experiences violent atmospheric rifts and marine units report sweeping radar jamming, the team coordinates emergency infrastructure defenses with municipal specialists and local law enforcement. Packing regional coordinates into Orin's astrolabe, Leo and the elite crew board a reinforced subterranean transit car to race across the dark rail network and defend the outer anchors before orbital drop-pods obliterate the shoreline."
   ],
-  "last_episode_title": "The First Keystone",
-  "last_updated_utc": "2026-12-18T13:15:47.698387+00:00",
+  "last_episode_title": "Orbits of Rust and Brass",
+  "last_updated_utc": "2026-12-19T12:40:35.853195+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
-  "last_episode_generation_model": "gemini-3.7-flash"
+  "last_episode_generation_model": "gemini-3.5-flash-lite"
 }

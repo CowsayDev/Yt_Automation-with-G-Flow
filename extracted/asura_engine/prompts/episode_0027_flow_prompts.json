@@ -1,0 +1,301 @@
+{
+  "series": "THE OTHER SIDE",
+  "episode": 27,
+  "title": "Orbits of Rust and Brass",
+  "character_reference_notes": [
+    {
+      "name": "Leo",
+      "age": 24,
+      "appearance": "Messy dark hair, expressive eyes, athletic build",
+      "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+      "voice": "Casual, grounded, increasingly bewildered",
+      "personality": "Inquisitive, reluctant hero, quick to react",
+      "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Mira",
+      "age": 26,
+      "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+      "clothing": "Teal trench coat over practical urban wear",
+      "voice": "Analytical, sharp, knowledgeable",
+      "personality": "Cautious scholar, resourceful, protective",
+      "distinctive_prop": "Leather-bound archive notebook",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Orin",
+      "age": 40,
+      "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+      "clothing": "Heavy leather traveler's cloak, reinforced boots",
+      "voice": "Gravelly, urgent, authoritative",
+      "personality": "Pragmatic survivalist, secretive, mission-driven",
+      "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Kaelen",
+      "age": 22,
+      "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+      "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+      "voice": "Brisk, irreverent, sharp-tongued",
+      "personality": "Street-smart scavenger, opportunistic, cautious ally",
+      "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+      "first_seen_episode": 3
+    },
+    {
+      "name": "A small",
+      "first_seen_episode": 5,
+      "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+    },
+    {
+      "name": "Varn",
+      "age": 45,
+      "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+      "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+      "voice": "Gruff, commanding, menacing",
+      "personality": "Ruthless enforcer, territorial, greedy",
+      "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+      "first_seen_episode": 6
+    },
+    {
+      "name": "Archivist Selas",
+      "age": 62,
+      "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+      "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+      "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+      "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+      "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+      "first_seen_episode": 7
+    },
+    {
+      "name": "Tarek",
+      "age": 29,
+      "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+      "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+      "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+      "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+      "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+      "first_seen_episode": 13
+    },
+    {
+      "name": "Cidra Vance",
+      "age": 38,
+      "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+      "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+      "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+      "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+      "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+      "first_seen_episode": 14
+    },
+    {
+      "name": "Hector Cruz",
+      "age": 44,
+      "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+      "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+      "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+      "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+      "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+      "first_seen_episode": 16
+    },
+    {
+      "name": "Captain Angela Reyes",
+      "age": 42,
+      "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+      "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+      "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+      "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+      "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+      "first_seen_episode": 17
+    },
+    {
+      "name": "Frank Kowalski",
+      "age": 54,
+      "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+      "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+      "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+      "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+      "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+      "first_seen_episode": 19
+    },
+    {
+      "name": "Overseer Malakor",
+      "age": 140,
+      "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+      "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+      "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+      "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+      "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+      "first_seen_episode": 21
+    },
+    {
+      "name": "Sergeant Daniel Miller",
+      "age": 48,
+      "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+      "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+      "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+      "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+      "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+      "first_seen_episode": 22
+    },
+    {
+      "name": "Silas Finch",
+      "age": 56,
+      "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+      "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+      "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+      "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+      "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+      "first_seen_episode": 26
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 8,
+      "location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Silas Finch",
+        "Captain Angela Reyes"
+      ],
+      "action": "Leo stands stunned beneath the massive 3D holographic Great Lakes keystone map suspended from the vaulted ceiling. Silas Finch taps his surveyor's theodolite against the brass obelisk base, while Captain Reyes points toward the flashing red orbital target icons hovering over Lake Michigan and Gary, Indiana.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "Look closely at the focal nodes, young man! Those aren't just beacons—they're magnetic grounding points holding our crust together!"
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "If those orbital dreadnoughts lock onto all seven sites, Chicago won't just flood—it'll be glassed from above. Leo, how do we shut this map off or defend them?"
+        },
+        {
+          "character": "Leo",
+          "line": "I can't shut it off. The astrolabe is locked into the obelisk feed. We have to defend those keystone sites before Malakor's fleet drops out of orbit."
+        }
+      ],
+      "camera": "Medium-wide tracking shot orbiting Leo and Silas as the cyan holographic light pulses across their faces, shifting to a tight over-the-shoulder angle on Reyes looking up at the glowing map.",
+      "visual_prompt": "Cinematic 3D animation, medium-wide shot in a subterranean Victorian-era freight vault filled with steam and brass machinery. Leo (24, messy dark hair, worn gray hoodie) and Silas Finch (gaunt, wild iron-gray beard, tweed vest with brass pulleys) stand beside a colossal three-story brass Anchor Obelisk projecting a massive glowing 3D holographic map of the Great Lakes across the vaulted ceiling. Captain Angela Reyes (sharp-featured Latina in a tactical CPD vest) points upward at blinking red orbital target lights. Moody atmospheric lighting, turquoise and amber holographic glow, volumetric steam, highly detailed textures, photorealistic render style. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Low-frequency electrical hum from the obelisk mixed with sharp holographic chiming pulses and distant low rumbling thunder from overhead orbital entry.",
+      "continuity_notes": "Leo's astrolabe is firmly docked inside the obelisk apex. The 3D Great Lakes holographic map is fully active above the vault."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
+      "characters": [
+        "Orin",
+        "Tarek",
+        "Kaelen",
+        "Cidra Vance"
+      ],
+      "action": "Orin uncoils a heavy leather strap, securing his brass astrolabe backup housing while Tarek recalibrates his acoustic tuning daggers. Kaelen tests his magnetic grapple gauntlet against a steel freight pillar, and Cidra tightens her wrench on a sputtering steam valve.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "The Weaver armada uses atmospheric displacement wakes. We have minutes, not hours, before the first drop-pod hits the shoreline."
+        },
+        {
+          "character": "Kaelen",
+          "line": "Good thing my grapple is fully charged. If we're hitting those outer keystone sites, I call shotgun on the transit rail."
+        },
+        {
+          "character": "Orin",
+          "line": "Quiet, Kaelen. Cidra, can we reroute the freight line's high-voltage rail to carry our team past the surface blockades?"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Rail's clear up to the Calumet Sag channel, but the tracks are crawling with bio-warp residue. You'll need insulated pads on every boot."
+        }
+      ],
+      "camera": "Low-angle tracking shot moving briskly past Orin's weathered leather cloak to Tarek's glowing biometric lines, emphasizing tactical preparation.",
+      "visual_prompt": "Cinematic 3D animation, low-angle medium shot in the subterranean brick vault of Dearborn Station. Orin (rugged traveler, heavy leather cloak, brass astrolabe parts) works alongside Tarek (iridescent pale skin, bioluminescent cyan resonance lines, tuning daggers), Kaelen (copper skin, brass flight goggles, magnetic grapple gauntlet), and Cidra Vance (grease-smudged cheeks, orange CTA jacket, pneumatic torque wrench). Industrial work lighting, sparks flying from Cidra's wrench, gritty tactile surface details, sharp focus. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Metallic clinking of gear, sharp hiss of pneumatic wrenches, and Tarek's resonant low hum.",
+      "continuity_notes": "All primary team members are gathered around the freight depot prepping for regional transit deployment."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 6,
+      "location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
+      "characters": [
+        "Mira",
+        "Frank Kowalski",
+        "Hector Cruz"
+      ],
+      "action": "Mira flips open her leather-bound archive notebook, cross-referencing Silas's 1893 parchment blueprint. Frank Kowalski slams his heavy brass valve wrench onto a wooden crate, while Hector Cruz jams his steel crowbar into an emergency bulkhead release.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "Silas's notes prove the 1893 Chicago World's Fair wasn't just an exhibition. It was built atop a planetary transit gate disguised as machinery."
+        },
+        {
+          "character": "Frank Kowalski",
+          "line": "Exhibition or not, the municipal water pumps are tied into these seals. If we open the floodgates, we can drown out any Weaver scout squads trying to follow us."
+        },
+        {
+          "character": "Hector Cruz",
+          "line": "Do it carefully, Frank. We flood the tunnels too fast and the Loop surface streets will cave right into the freight terminal."
+        }
+      ],
+      "camera": "Handheld over-the-shoulder shot panning from Mira's ancient leather notebook to Frank's weathered valve wrench and Hector's steel crowbar.",
+      "visual_prompt": "Cinematic 3D animation, close-up framing in the stone-walled vault of Dearborn Station. Mira (sharp amber eyes, teal trench coat, leather archive notebook) holds open an antique yellowed blueprint alongside Frank Kowalski (barrel-chested engineer, Department of Water Management coveralls, brass valve wrench) and Hector Cruz (weathered Latino man, CTA insulated jumpsuit, steel crowbar). Dramatic side lighting from a halogen headlamp, dust motes dancing in the air, high realism. Character continuity anchor for Hector Cruz: Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.; Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat..",
+      "audio_prompt": "Heavy metallic scraping, rustling parchment pages, and echoing subterranean drips.",
+      "continuity_notes": "Mira is actively coordinating archival research with municipal infrastructure specialists Frank and Hector."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Surface Rail Yard above Dearborn Station, Chicago, Illinois",
+      "characters": [
+        "Sergeant Daniel Miller",
+        "Captain Angela Reyes"
+      ],
+      "action": "Sergeant Miller swings a high-intensity remote searchlight across the smoke-choked Chicago rail yard, sweeping beams toward the fractured concrete skyline where violet atmospheric rifts begin to crack open.",
+      "dialogue": [
+        {
+          "character": "Sergeant Daniel Miller",
+          "line": "Captain Reyes, Marine Unit is holding the river locks, but the sky above Lake Michigan is turning purple. Radar's jammed across the entire Loop!"
+        },
+        {
+          "character": "Captain Angela Reyes",
+          "line": "That's not radar interference, Miller. That's an orbital descent signature. Fall back to the freight depot access tunnels immediately!"
+        }
+      ],
+      "camera": "Wide exterior crane shot looking down over the fractured Chicago rail yards, tracking the piercing beam of Miller's searchlight against swirling violet storm clouds.",
+      "visual_prompt": "Cinematic 3D animation, wide exterior shot of the ruined Chicago rail yard at dusk. Sergeant Daniel Miller (square-jawed, high-visibility marine float coat, searchlight controller) and Captain Angela Reyes (tactical CPD vest) stand amidst cracked concrete and twisted steel tracks. Overhead, the evening sky is bruised with swirling purple and cyan auroral rifts indicating alien orbital entry. Moody atmospheric lighting, rain-slicked rails, sweeping searchlight beams, photorealistic rendering. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Howling wind, roaring atmospheric entry shockwaves, and piercing tactical radio static.",
+      "continuity_notes": "Surface Chicago is actively experiencing orbital Weaver atmospheric disruption."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 6,
+      "location": "Dearborn Station Sub-Basement Freight Depot Vault, Chicago, Illinois",
+      "characters": [
+        "Leo",
+        "Silas Finch",
+        "Orin",
+        "Tarek"
+      ],
+      "action": "Leo detaches a glowing brass calibration spool from the obelisk apex, handing it to Orin. Silas Finch points a shaking finger toward the southern portal tunnel as the vault doors groan under the weight of an incoming subterranean tremor.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "We've got the regional map coordinates loaded into the astrolabe. First stop: the Calumet Keystones."
+        },
+        {
+          "character": "Orin",
+          "line": "Mount up. If Malakor's dreadnoughts fire on those anchors first, our world's dimensional tether snaps permanently."
+        },
+        {
+          "character": "Silas Finch",
+          "line": "May the Guild's brass hold true against the dark!"
+        }
+      ],
+      "camera": "Dynamic medium push-in tracking Leo handing the glowing spool to Orin, ending on a dramatic low angle of the entire group surging toward the open rail cart.",
+      "visual_prompt": "Cinematic 3D animation, medium action shot inside the Dearborn Station freight vault. Leo (24, messy dark hair, gray hoodie) hands a glowing brass calibration spool to Orin (rugged traveler, leather cloak). Silas Finch (tweed vest, surveyor spectacles) raises his brass theodolite in salute. Tarek and Kaelen board the rusted open-air transit car in the background. Vibrant cyan holographic ambient light, dramatic shadows, highly detailed textures, energetic composition. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Resonant mechanical hum, heavy stone grinding, and the clatter of boarding transit gear.",
+      "continuity_notes": "The team has secured the regional keystone coordinates and is boarding the transit car to depart Dearborn Station."
+    }
+  ]
+}
