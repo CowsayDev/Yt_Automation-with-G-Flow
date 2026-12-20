@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 28,
+  "next_episode_number": 29,
   "world_state": {
-    "current_location": "Dearborn Station Sub-Basement Freight Depot Vault moving toward Calumet Keystones, Chicago, Illinois",
-    "portal_status": "The Dearborn Station Anchor Obelisk has projected an autonomous Great Lakes keystone beacon network, and Weaver orbital dreadnoughts have locked onto all seven regional anchor sites.",
-    "environmental_features": "Dearborn Station freight vault humming with holographic energy; surface Chicago rail yards experiencing violet orbital atmospheric distortion and impending drop-pod descent."
+    "current_location": "Great Bessemer Keystone Vault, Calumet Foundry beneath South Chicago River Yards, Illinois",
+    "portal_status": "Dearborn Station Anchor Obelisk and Calumet Keystone are both fully synchronized into an emerald harmonic defense grid; two of seven Great Lakes keystone sites are active and shielded.",
+    "environmental_features": "Calumet basin protected by an acoustic harmonic dome that repels Weaver drop pods; orbital dreadnought flagship has moved into position over the Straits of Mackinac."
   },
   "characters": [
     {
@@ -157,6 +157,16 @@
       "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
       "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
       "first_seen_episode": 26
+    },
+    {
+      "name": "Elena Ward",
+      "age": 34,
+      "appearance": "Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.",
+      "clothing": "High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors.",
+      "voice": "Direct, authoritative Great Lakes maritime cadence, clipped and calm under emergency conditions.",
+      "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
+      "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
+      "first_seen_episode": 28
     }
   ],
   "open_mysteries": [
@@ -181,54 +191,54 @@
       "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
     },
     {
-      "mystery_id": "m13",
-      "description": "What subterranean nexus beneath Dearborn Station is actively communicating with the fallen Siphon-Citadel's submerged power core in Lake Michigan?"
-    },
-    {
       "mystery_id": "m14",
       "description": "Who built the three-story brass and crystalline Anchor Obelisk in the forgotten sub-basement of Dearborn Station prior to the 20th century?"
     },
     {
       "mystery_id": "m15",
-      "description": "Where are the other six regional keystone anchors located around the Great Lakes, and how can they be defended against orbital Weaver descent?"
+      "description": "Where are the other five regional keystone anchors located around the Great Lakes, and how can they be defended against orbital Weaver descent?"
+    },
+    {
+      "mystery_id": "m16",
+      "description": "What ancient mechanism lies dormant beneath the Straits of Mackinac that Weaver Prime considers the master lock for the entire North American anchor lattice?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e42",
-      "description": "Silas Finch, custodian of the 1893 Columbian Anchor Guild, revealed that Dearborn Station was co-engineered with a Vaelen defector during the World's Fair."
+      "event_id": "e46",
+      "description": "Leo, Mira, Orin, Silas, Tarek, Cidra, and Hector raced via an antique pneumatic freight transit car to the Calumet Foundry Keystone beneath South Chicago."
     },
     {
-      "event_id": "e43",
-      "description": "Weaver Stalker Skimmers breached the vault ceiling from Dearborn rail yards but were neutralized by Tarek's vibrational daggers and an auxiliary high-pressure steam purge executed by Frank, Hector, and Cidra."
+      "event_id": "e47",
+      "description": "Captain Reyes, Sergeant Miller, and Calumet port engineer Elena Ward held off surface Weaver drop pods while Frank Kowalski and Silas Finch stabilized the 1893 Bessemer Crucible Keystone."
     },
     {
-      "event_id": "e44",
-      "description": "Leo successfully docked the astrolabe into the Anchor Obelisk, severing the lake siphon but projecting a regional hologram revealing seven Great Lakes keystone sites targeted for Weaver orbital descent."
+      "event_id": "e48",
+      "description": "Tarek and Kaelen shattered Overseer Malakor's kinetic bio-resonance defenses, forcing Malakor to teleport away."
     },
     {
-      "event_id": "e45",
-      "description": "The team loaded regional keystone map coordinates into Orin's astrolabe and prepared to deploy via subterranean freight transit to defend the outer Great Lakes anchors against incoming Weaver orbital fleets."
+      "event_id": "e49",
+      "description": "Leo locked the astrolabe into the Bessemer Crucible, activating an acoustic harmonic dome that shielded the Calumet River and southern Chicago, before discovering the Weaver flagship has targeted the master keystone at the Straits of Mackinac."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
     "The William E. Dever Crib has collapsed and no longer exists.",
-    "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line now severed at Dearborn.",
-    "The Dearborn Station Anchor Obelisk is docked with Leo's astrolabe and actively projects the 3D Great Lakes keystone map.",
-    "Silas Finch is allied with the crew inside Dearborn Station's sub-basement.",
-    "Surface Chicago is experiencing violet orbital atmospheric distortion and impending drop-pod descent."
+    "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
+    "Dearborn Station Anchor Obelisk and Calumet Keystone are both fully synchronized into an emerald harmonic defense grid (2 of 7 active).",
+    "Silas Finch and Elena Ward are allied with the crew.",
+    "The team is preparing to deploy via water transit toward the Straits of Mackinac to intercept Malakor's orbital flagship."
   ],
   "recent_episode_summaries": [
-    "Episode 25: Seeking to intercept the escalating dimensional energy surge from the submerged Siphon-Citadel before it ruptures Chicago's foundations, Leo and his unified team descend through Navy Pier into the abandoned 1906 freight tunnel network. Navigating crystalline blockades beneath the Loop, the group is ambushed by a subterranean Weaver Dredger; by combining municipal electrical grounding, Kaelen's grapple cables, Tarek's vibrational daggers, and Leo's astrolabe, they petrify the mechanical monstrosity. Breaching a reinforced 1906 vault beneath Dearborn Station, they discover a colossal pre-twentieth-century brass Anchor Obelisk actively resonating with the alien core in Lake Michigan.",
     "Episode 26: Seeking to halt the Siphon-Citadel's destabilizing power draw into Chicago's bedrock, Leo and his allies breach the forgotten sub-basement of Dearborn Station, where they encounter reclusive Anchor Guild custodian Silas Finch and repel an ambush by Weaver Stalker Skimmers using municipal steam and acoustic resonance. Leo successfully docks his astrolabe into the 1893 brass Anchor Obelisk to sever the siphon, only to trigger an autonomous planetary defense protocol that illuminates seven regional Great Lakes keystones and paints them as prime descent targets for Overseer Malakor's incoming orbital fleet.",
     "Episode 27: With the Dearborn Obelisk projecting a 3D holographic map of seven regional Great Lakes keystone anchors targeted by incoming Weaver orbital dreadnoughts, Leo, Mira, Orin, and Tarek coordinate tactical defenses with Silas Finch, Frank, Hector, Cidra, and Captain Reyes. As Sergeant Miller reports violet atmospheric rifts forming over surface rail yards, Leo and the crew load the keystone coordinates into Orin's astrolabe and board the subterranean transit car to defend the outer anchors before orbital drop-pods strike.",
-    "Episode 27: In the wake of activating the Dearborn Station Anchor Obelisk, Leo and his allied crew discover that seven regional Great Lakes keystone sites have been targeted for imminent orbital harvest by Overseer Malakor's incoming fleet. As surface Chicago experiences violent atmospheric rifts and marine units report sweeping radar jamming, the team coordinates emergency infrastructure defenses with municipal specialists and local law enforcement. Packing regional coordinates into Orin's astrolabe, Leo and the elite crew board a reinforced subterranean transit car to race across the dark rail network and defend the outer anchors before orbital drop-pods obliterate the shoreline."
+    "Episode 28: Leo and his crew pilot a pneumatic freight transit car through subterranean Chicago into the 1893 Bessemer Keystone Vault beneath the Calumet industrial docks. While Captain Reyes, Sergeant Miller, and newly allied port engineer Elena Ward battle Weaver drop pods on the surface, Tarek and Kaelen break Overseer Malakor's bio-resonance shield in the vault. Leo locks the astrolabe into the crucible to erect a protective harmonic dome over southern Chicago, but learns that the Weaver orbital flagship is descending upon the master keystone at the Straits of Mackinac.",
+    "Episode 28: To prevent Weaver drop pods from shattering southern Chicago, Leo and his allies pilot a pneumatic transit car to the subterranean Calumet rail foundry to secure its 1893 Bessemer Crucible keystone. While Captain Reyes and port engineer Elena Ward hold off aerial breaches on the surface, Tarek and Kaelen repel Overseer Malakor, allowing Leo to dock the astrolabe and erect an emerald harmonic shield over the river basin—only to discover that Weaver Prime's flagship has targeted the master keystone at the Straits of Mackinac."
   ],
-  "last_episode_title": "Orbits of Rust and Brass",
-  "last_updated_utc": "2026-12-19T12:40:35.853195+00:00",
+  "last_episode_title": "The Calumet Convergent",
+  "last_updated_utc": "2026-12-20T12:49:00.460372+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
-  "last_episode_generation_model": "gemini-3.5-flash-lite"
+  "last_episode_generation_model": "gemini-3.7-flash"
 }
