@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 29,
+  "next_episode_number": 30,
   "world_state": {
-    "current_location": "Great Bessemer Keystone Vault, Calumet Foundry beneath South Chicago River Yards, Illinois",
-    "portal_status": "Dearborn Station Anchor Obelisk and Calumet Keystone are both fully synchronized into an emerald harmonic defense grid; two of seven Great Lakes keystone sites are active and shielded.",
-    "environmental_features": "Calumet basin protected by an acoustic harmonic dome that repels Weaver drop pods; orbital dreadnought flagship has moved into position over the Straits of Mackinac."
+    "current_location": "Open Waters of Lake Michigan, approaching the Straits of Mackinac, Illinois/Michigan border",
+    "portal_status": "Dearborn Station Anchor Obelisk, Calumet Keystone, and now the marine vessel's transit grid are synchronizing; three keystone nodes remain vulnerable.",
+    "environmental_features": "Lake Michigan is gripped by violent violet atmospheric anomalies and heavy squalls as Overseer Malakor's orbital dreadnought positions itself directly over the Straits of Mackinac."
   },
   "characters": [
     {
@@ -167,6 +167,14 @@
       "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
       "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
       "first_seen_episode": 28
+    },
+    {
+      "name": "Captain Reyes",
+      "first_seen_episode": 29
+    },
+    {
+      "name": "Sergeant Miller",
+      "first_seen_episode": 29
     }
   ],
   "open_mysteries": [
@@ -219,6 +227,10 @@
     {
       "event_id": "e49",
       "description": "Leo locked the astrolabe into the Bessemer Crucible, activating an acoustic harmonic dome that shielded the Calumet River and southern Chicago, before discovering the Weaver flagship has targeted the master keystone at the Straits of Mackinac."
+    },
+    {
+      "event_id": "e50",
+      "description": "Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch boarded a Chicago Police Marine Unit patrol boat piloted by Elena Ward to race north across Lake Michigan toward the Straits of Mackinac."
     }
   ],
   "continuity_rules": [
@@ -227,18 +239,18 @@
     "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
     "Dearborn Station Anchor Obelisk and Calumet Keystone are both fully synchronized into an emerald harmonic defense grid (2 of 7 active).",
     "Silas Finch and Elena Ward are allied with the crew.",
-    "The team is preparing to deploy via water transit toward the Straits of Mackinac to intercept Malakor's orbital flagship."
+    "The team is navigating Lake Michigan aboard a police marine patrol boat to reach the Straits of Mackinac before Malakor's flagship."
   ],
   "recent_episode_summaries": [
-    "Episode 26: Seeking to halt the Siphon-Citadel's destabilizing power draw into Chicago's bedrock, Leo and his allies breach the forgotten sub-basement of Dearborn Station, where they encounter reclusive Anchor Guild custodian Silas Finch and repel an ambush by Weaver Stalker Skimmers using municipal steam and acoustic resonance. Leo successfully docks his astrolabe into the 1893 brass Anchor Obelisk to sever the siphon, only to trigger an autonomous planetary defense protocol that illuminates seven regional Great Lakes keystones and paints them as prime descent targets for Overseer Malakor's incoming orbital fleet.",
-    "Episode 27: With the Dearborn Obelisk projecting a 3D holographic map of seven regional Great Lakes keystone anchors targeted by incoming Weaver orbital dreadnoughts, Leo, Mira, Orin, and Tarek coordinate tactical defenses with Silas Finch, Frank, Hector, Cidra, and Captain Reyes. As Sergeant Miller reports violet atmospheric rifts forming over surface rail yards, Leo and the crew load the keystone coordinates into Orin's astrolabe and board the subterranean transit car to defend the outer anchors before orbital drop-pods strike.",
-    "Episode 28: Leo and his crew pilot a pneumatic freight transit car through subterranean Chicago into the 1893 Bessemer Keystone Vault beneath the Calumet industrial docks. While Captain Reyes, Sergeant Miller, and newly allied port engineer Elena Ward battle Weaver drop pods on the surface, Tarek and Kaelen break Overseer Malakor's bio-resonance shield in the vault. Leo locks the astrolabe into the crucible to erect a protective harmonic dome over southern Chicago, but learns that the Weaver orbital flagship is descending upon the master keystone at the Straits of Mackinac.",
-    "Episode 28: To prevent Weaver drop pods from shattering southern Chicago, Leo and his allies pilot a pneumatic transit car to the subterranean Calumet rail foundry to secure its 1893 Bessemer Crucible keystone. While Captain Reyes and port engineer Elena Ward hold off aerial breaches on the surface, Tarek and Kaelen repel Overseer Malakor, allowing Leo to dock the astrolabe and erect an emerald harmonic shield over the river basin—only to discover that Weaver Prime's flagship has targeted the master keystone at the Straits of Mackinac."
+    "Episode 27: With the Dearborn Obelisk projecting a 3D holographic map of seven regional Great Lakes keystone anchors targeted by incoming Weaver orbital dreadnoughts, Leo, Mira, Orin, and Tarek coordinate tactical defenses with Silas Finch, Frank, Hector, Cidra, and Captain Reyes.",
+    "Episode 28: Leo and his crew pilot a pneumatic freight transit car through subterranean Chicago into the 1893 Bessemer Keystone Vault beneath the Calumet industrial docks, erecting an emerald harmonic shield over southern Chicago while learning that the Weaver orbital flagship is descending upon the master keystone at the Straits of Mackinac.",
+    "Episode 29: Leaving Captain Reyes and Sergeant Miller holding the southern docks, Leo, Mira, Orin, Kaelen, Tarek, Silas Finch, and Elena Ward board a Chicago Police Marine Unit patrol boat and race north across Lake Michigan under violet storm skies to intercept Overseer Malakor at the master Mackinac keystone.",
+    "Episode 29: Pursuing a lead on the master keystone, Leo and his crew depart Chicago aboard a maritime patrol boat to reach the Straits of Mackinac. They face severe weather anomalies and encroaching Weaver forces, culminating in a tense standoff at the water's edge as a colossal orbital dreadnought targets their position."
   ],
-  "last_episode_title": "The Calumet Convergent",
-  "last_updated_utc": "2026-12-20T12:49:00.460372+00:00",
+  "last_episode_title": "Currents of Mackinac",
+  "last_updated_utc": "2026-12-22T14:35:59.707248+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
-  "last_episode_generation_model": "gemini-3.7-flash"
+  "last_episode_generation_model": "gemini-3.5-flash-lite"
 }
