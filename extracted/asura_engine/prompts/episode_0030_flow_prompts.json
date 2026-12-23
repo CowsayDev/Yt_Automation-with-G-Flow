@@ -1,0 +1,279 @@
+{
+  "series": "THE OTHER SIDE",
+  "episode": 30,
+  "title": "The Straits of Storms",
+  "character_reference_notes": [
+    {
+      "name": "Leo",
+      "age": 24,
+      "appearance": "Messy dark hair, expressive eyes, athletic build",
+      "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+      "voice": "Casual, grounded, increasingly bewildered",
+      "personality": "Inquisitive, reluctant hero, quick to react",
+      "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Mira",
+      "age": 26,
+      "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+      "clothing": "Teal trench coat over practical urban wear",
+      "voice": "Analytical, sharp, knowledgeable",
+      "personality": "Cautious scholar, resourceful, protective",
+      "distinctive_prop": "Leather-bound archive notebook",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Orin",
+      "age": 40,
+      "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+      "clothing": "Heavy leather traveler's cloak, reinforced boots",
+      "voice": "Gravelly, urgent, authoritative",
+      "personality": "Pragmatic survivalist, secretive, mission-driven",
+      "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Kaelen",
+      "age": 22,
+      "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+      "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+      "voice": "Brisk, irreverent, sharp-tongued",
+      "personality": "Street-smart scavenger, opportunistic, cautious ally",
+      "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+      "first_seen_episode": 3
+    },
+    {
+      "name": "A small",
+      "first_seen_episode": 5,
+      "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+    },
+    {
+      "name": "Varn",
+      "age": 45,
+      "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+      "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+      "voice": "Gruff, commanding, menacing",
+      "personality": "Ruthless enforcer, territorial, greedy",
+      "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+      "first_seen_episode": 6
+    },
+    {
+      "name": "Archivist Selas",
+      "age": 62,
+      "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+      "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+      "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+      "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+      "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+      "first_seen_episode": 7
+    },
+    {
+      "name": "Tarek",
+      "age": 29,
+      "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+      "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+      "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+      "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+      "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+      "first_seen_episode": 13
+    },
+    {
+      "name": "Cidra Vance",
+      "age": 38,
+      "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+      "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+      "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+      "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+      "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+      "first_seen_episode": 14
+    },
+    {
+      "name": "Hector Cruz",
+      "age": 44,
+      "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+      "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+      "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+      "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+      "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+      "first_seen_episode": 16
+    },
+    {
+      "name": "Captain Angela Reyes",
+      "age": 42,
+      "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+      "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+      "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+      "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+      "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+      "first_seen_episode": 17
+    },
+    {
+      "name": "Frank Kowalski",
+      "age": 54,
+      "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+      "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+      "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+      "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+      "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+      "first_seen_episode": 19
+    },
+    {
+      "name": "Overseer Malakor",
+      "age": 140,
+      "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+      "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+      "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+      "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+      "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+      "first_seen_episode": 21
+    },
+    {
+      "name": "Sergeant Daniel Miller",
+      "age": 48,
+      "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+      "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+      "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+      "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+      "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+      "first_seen_episode": 22
+    },
+    {
+      "name": "Silas Finch",
+      "age": 56,
+      "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+      "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+      "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+      "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+      "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+      "first_seen_episode": 26
+    },
+    {
+      "name": "Elena Ward",
+      "age": 34,
+      "appearance": "Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.",
+      "clothing": "High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors.",
+      "voice": "Direct, authoritative Great Lakes maritime cadence, clipped and calm under emergency conditions.",
+      "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
+      "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
+      "first_seen_episode": 28
+    },
+    {
+      "name": "Captain Reyes",
+      "first_seen_episode": 29
+    },
+    {
+      "name": "Sergeant Miller",
+      "first_seen_episode": 29
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 8,
+      "location": "Open Waters of Lake Michigan, approaching the Straits of Mackinac",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Elena Ward"
+      ],
+      "action": "Elena Ward grips the stainless steel helm of the Chicago Police Marine patrol boat as violent violet waves slam against the hull, while Leo and Mira brace themselves against the cabin bulkhead, watching the towering silhouette of Overseer Malakor's orbital dreadnought loom through the storm clouds above the distant Mackinac Bridge.",
+      "dialogue": [
+        {
+          "character": "Elena Ward",
+          "line": "Hold onto your gear! The lake's surface currents are completely warped by that thing's electromagnetic field!"
+        },
+        {
+          "character": "Leo",
+          "line": "How much farther to the master keystone anchorage, Elena?"
+        },
+        {
+          "character": "Mira",
+          "line": "Look at the astrolabe—the resonance rings are spinning out of control. We're right on top of it."
+        }
+      ],
+      "camera": "Medium tracking shot from inside the pitching wheelhouse, focusing on the characters' strained expressions against the chaotic, storm-lashed lake backdrop.",
+      "visual_prompt": "Cinematic 3D animation. Subject: Leo (24, messy dark hair, worn gray hoodie), Mira (26, sharp amber eyes, teal trench coat), and Elena Ward (34, maritime rain slicker, hardhat) inside the wheelhouse of a plunging patrol boat. Action: Bracing against violent motion as violet lightning flashes across churning dark lake waters. Environment: Lake Michigan storm, distant Mackinac Bridge silhouettes under a massive alien dreadnought. Lighting: Harsh blue-violet atmospheric lightning casting dramatic highlights on wet skin and metallic instruments. Composition: Rule of thirds, dynamic Dutch angle emphasizing motion and scale. Character continuity anchor for Elena Ward: Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.; High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors..",
+      "audio_prompt": "Deafening roar of gale-force winds, violent crashing waves against fiberglass hull, crackling electric thunder, and straining engine diesels.",
+      "continuity_notes": "Leo and Mira are aboard Elena Ward's marine patrol boat heading north toward the Straits of Mackinac. Weather is intensely stormy with violet anomalies."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "Aft Deck of the Chicago Police Marine Patrol Boat, Lake Michigan",
+      "characters": [
+        "Orin",
+        "Kaelen",
+        "Tarek",
+        "Silas Finch"
+      ],
+      "action": "Orin stabilizes his brass astrolabe on the wet deck while Tarek channels acoustic vibrational pulses through his tuning daggers to deflect a swarm of descending organic Weaver drop-drones, as Kaelen fires his magnetic grapple gauntlet to yank an incoming drone off the railing.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Bogies dropping from the belly of the dreadnought! They're trying to board us!"
+        },
+        {
+          "character": "Tarek",
+          "line": "Keep your focus on the astrolabe's alignment! If their bio-resonance locks onto our frequency, the master lock shatters!"
+        },
+        {
+          "character": "Orin",
+          "line": "I'm turning the calibration loop now! Stand clear of the magnetic coil!"
+        }
+      ],
+      "camera": "Low-angle action shot looking up from the slippery deck, capturing the glowing green induction coils of Kaelen's gauntlet and the shimmering blue acoustic waves from Tarek's daggers.",
+      "visual_prompt": "Cinematic 3D animation. Subject: Orin (40, rugged traveler's cloak, brass astrolabe), Kaelen (22, leather duster, magnetic grapple gauntlet), Tarek (29, iridescent pale skin, acoustic tuning daggers), and Silas Finch (56, tweed vest, brass surveyor spectacles). Action: Battling alien bio-drones on the wet deck of a fast-moving boat amidst crashing spray. Environment: Open choppy lake under dark stormy skies and an alien mothership. Lighting: Glowing green light from Kaelen's gauntlet, cyan glow from Tarek's daggers, and stark violet overhead storm light. Composition: Dynamic action framing with sharp depth of field. Character continuity anchor for Silas Finch: Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.; Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel..",
+      "audio_prompt": "High-pitched whir of magnetic gauntlets, harmonic hum of tuning daggers, screech of alien drones, and pounding rain.",
+      "continuity_notes": "Orin, Kaelen, Tarek, and Silas Finch are on the aft deck fighting off Weaver reconnaissance drop-drones."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Submerged Hydro-Vault Chamber beneath the Straits of Mackinac",
+      "characters": [
+        "Overseer Malakor"
+      ],
+      "action": "Overseer Malakor stands before an immense, pulsating crystalline monolith buried deep within the bedrock beneath the lake bed, plunging his three-pronged bio-resonance glaive into a glowing master slot to force open the planetary dimensional valve.",
+      "dialogue": [
+        {
+          "character": "Overseer Malakor",
+          "line": "Primitive anchors... your fragile harmonic shields are merely dust before the primary harvest."
+        }
+      ],
+      "camera": "Wide establishing shot of the vast subterranean hydro-vault, tilting upward to emphasize Malakor's seven-foot frame against the towering, multi-tiered alien monolith.",
+      "visual_prompt": "Cinematic 3D animation. Subject: Overseer Malakor (140, seven-foot-tall gaunt alien, pale slate-gray chitin, four glowing amber optical lenses, chitin breastplate). Action: Thrusting a three-pronged bio-resonance glaive into an ancient crystalline monolith that pulses with violet energy. Environment: Ancient sub-lacustrine stone chamber infused with glowing alien conduits and rushing subterranean water. Lighting: Eerie violet and amber bioluminescent glow reflecting off wet stone walls and metallic armor. Composition: Symmetrical, monumental framing highlighting villainous authority and scale. Character continuity anchor for Overseer Malakor: Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.; Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt..",
+      "audio_prompt": "Deep tectonic rumbling, resonant mechanical hum of the alien monolith, and rushing subterranean water currents.",
+      "continuity_notes": "Overseer Malakor is actively attempting to unlock the master keystone beneath the Straits of Mackinac."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Foredeck of the Marine Patrol Boat, Straits of Mackinac Approach",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Silas Finch"
+      ],
+      "action": "Leo slams the cracked porcelain coffee mug fragments and the brass astrolabe together against the boat's wet bow rail as Silas Finch holds open the 1893 linen blueprint, triggering a blinding surge of emerald resonance that shoots straight down into the lake's dark depths.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "The nineteenth-century survey markers match the bedrock fault lines! Strike the tether now, Leo!"
+        },
+        {
+          "character": "Leo",
+          "line": "If this frequency holds, we can lock Malakor out of the master vault before he breaches the core!"
+        },
+        {
+          "character": "Mira",
+          "line": "Hold steady! The entire lake bed is shifting beneath us!"
+        }
+      ],
+      "camera": "Close-up tracking shot on Leo's hands holding the glowing astrolabe and ceramic shards, panning up to capture the emerald energy beam erupting toward the water.",
+      "visual_prompt": "Cinematic 3D animation. Subject: Leo (24, worn gray hoodie, holding glowing astrolabe and cracked mug), Mira (26, amber eyes, analyzing data), and Silas Finch (56, holding 1893 blueprint). Action: Activating a powerful emerald energy beam directed from the boat into the dark waters of the Straits. Environment: Pitching boat deck surrounded by storm-tossed lake waters and towering bridge pylons. Lighting: Brilliant emerald-green energy illumination contrasting with dark violet storm clouds overhead. Composition: Tight heroic close-up transitioning to medium action shot. Character continuity anchor for Silas Finch: Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.; Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel..",
+      "audio_prompt": "Sonic boom of energy discharge, roaring wind, surging hydro-phonic hum, and shattering atmospheric pressure waves.",
+      "continuity_notes": "Leo uses the astrolabe and ceramic fragments guided by Silas's blueprints to fire an emerald defense beam into the Mackinac master keystone vault."
+    }
+  ]
+}
