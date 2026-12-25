@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 31,
+  "next_episode_number": 32,
   "world_state": {
-    "current_location": "Straits of Mackinac, Michigan/Lake Huron border waters",
-    "portal_status": "Dearborn Station Anchor Obelisk, Calumet Keystone, and now the marine vessel's transit grid are synchronizing with the Mackinac Master Keystone; one critical node remains contested.",
-    "environmental_features": "Lake Michigan is gripped by violent violet atmospheric anomalies, heavy squalls, and electromagnetic interference as Overseer Malakor attempts to force open the sub-lacustrine master keystone."
+    "current_location": "Straits of Mackinac, Michigan / Sub-Lacustrine Lock Vault",
+    "portal_status": "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are fully locked and synchronized (4 of 7 active network nodes locked).",
+    "environmental_features": "An emerald harmonic energy dome now protects the Straits of Mackinac and Lake Michigan waterway; however, Weaver Prime's orbital flagship dreadnought has descended into the upper atmosphere directly above the Great Lakes basin."
   },
   "characters": [
     {
@@ -187,74 +187,50 @@
       "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
     },
     {
-      "mystery_id": "m3",
-      "description": "How did the original rift thirty years ago pull whole Chicago transit tunnels into the borderland without destroying the city's surface infrastructure?"
-    },
-    {
-      "mystery_id": "m5",
-      "description": "What new coordinates and capabilities remain locked within Orin's recalibrated astrolabe now that it is back on Earth?"
-    },
-    {
-      "mystery_id": "m7",
-      "description": "How will Earth civil authorities and emergency responders react to the emergence of both Weaver dreadnoughts and Leo's interdimensional crew?"
-    },
-    {
-      "mystery_id": "m14",
-      "description": "Who built the three-story brass and crystalline Anchor Obelisk in the forgotten sub-basement of Dearborn Station prior to the 20th century?"
-    },
-    {
       "mystery_id": "m15",
-      "description": "Where are the other five regional keystone anchors located around the Great Lakes, and how can they be defended against orbital Weaver descent?"
+      "description": "Where are the other three regional keystone anchors located around the Great Lakes, and how can they be defended against orbital Weaver descent?"
     },
     {
-      "mystery_id": "m16",
-      "description": "What ancient mechanism lies dormant beneath the Straits of Mackinac that Weaver Prime considers the master lock for the entire North American anchor lattice?"
+      "mystery_id": "m17",
+      "description": "What payload is the Weaver Prime flagship dreadnought carrying, and can the four synchronized keystones generate a planetary counter-pulse to repel it?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e46",
-      "description": "Leo, Mira, Orin, Silas, Tarek, Cidra, and Hector raced via an antique pneumatic freight transit car to the Calumet Foundry Keystone beneath South Chicago."
+      "event_id": "e52",
+      "description": "Elena Ward piloted the patrol boat through the subterranean whirlpool vortex into the 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac."
     },
     {
-      "event_id": "e47",
-      "description": "Captain Reyes, Sergeant Miller, and Calumet port engineer Elena Ward held off surface Weaver drop pods while Frank Kowalski and Silas Finch stabilized the 1893 Bessemer Crucible Keystone."
+      "event_id": "e53",
+      "description": "Tarek, Kaelen, and Orin fought Overseer Malakor on the central lock dais while Elena Ward blinded Malakor with a marine flare."
     },
     {
-      "event_id": "e48",
-      "description": "Tarek and Kaelen shattered Overseer Malakor's kinetic bio-resonance defenses, forcing Malakor to teleport away."
+      "event_id": "e54",
+      "description": "Leo locked the brass astrolabe into the master Mackinac spindle, synchronizing the fourth keystone node and blasting Overseer Malakor into a displacement rift."
     },
     {
-      "event_id": "e49",
-      "description": "Leo locked the astrolabe into the Bessemer Crucible, activating an acoustic harmonic dome that shielded the Calumet River and southern Chicago, before discovering the Weaver flagship has targeted the master keystone at the Straits of Mackinac."
-    },
-    {
-      "event_id": "e50",
-      "description": "Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch boarded a Chicago Police Marine Unit patrol boat piloted by Elena Ward to race north across Lake Michigan toward the Straits of Mackinac."
-    },
-    {
-      "event_id": "e51",
-      "description": "Leo and his crew reached the Straits of Mackinac amidst severe storm anomalies, successfully firing an emerald resonance beam from their patrol boat into the master keystone vault to counter Overseer Malakor's breach attempt."
+      "event_id": "e55",
+      "description": "An emerald harmonic dome formed over the Mackinac Straits, but the Weaver Prime flagship dreadnought emerged in the upper atmosphere, targeting the remaining three Great Lakes keystones."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
     "The William E. Dever Crib has collapsed and no longer exists.",
     "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
-    "Dearborn Station Anchor Obelisk, Calumet Keystone, and now the Mackinac Master synchronization grid are active (3 of 7 active).",
-    "Silas Finch and Elena Ward are allied with the crew.",
-    "The team is fighting off Weaver forces aboard a police marine patrol boat at the Straits of Mackinac."
+    "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are locked and synchronized (4 of 7 active).",
+    "Silas Finch and Elena Ward are allied with the crew aboard the Chicago Police patrol boat.",
+    "Overseer Malakor has been displaced into transit slipstream; Weaver Prime's flagship dreadnought is now visible in the upper atmosphere."
   ],
   "recent_episode_summaries": [
-    "Episode 28: Leo and his crew pilot a pneumatic freight transit car through subterranean Chicago into the 1893 Bessemer Keystone Vault beneath the Calumet industrial docks, erecting an emerald harmonic shield over southern Chicago while learning that the Weaver orbital flagship is descending upon the master keystone at the Straits of Mackinac.",
     "Episode 29: Leaving Captain Reyes and Sergeant Miller holding the southern docks, Leo, Mira, Orin, Kaelen, Tarek, Silas Finch, and Elena Ward board a Chicago Police Marine Unit patrol boat and race north across Lake Michigan under violet storm skies to intercept Overseer Malakor at the master Mackinac keystone.",
-    "Episode 30: Navigating violent storm anomalies across Lake Michigan, Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch engage Weaver drop-drones aboard Elena Ward's marine patrol boat before firing a powerful emerald resonance beam into the submerged Straits of Mackinac master keystone vault to halt Overseer Malakor's breach.",
-    "Episode 30: Battling turbulent storm anomalies and swarms of Weaver organic drop-drones across Lake Michigan aboard Elena Ward's marine patrol boat, Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch reach the Straits of Mackinac; there, Leo fires an emerald resonance beam from the astrolabe into the subterranean vault to halt Overseer Malakor's destructive breach of the North American master keystone."
+    "Episode 30: Battling turbulent storm anomalies and swarms of Weaver organic drop-drones across Lake Michigan aboard Elena Ward's marine patrol boat, Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch reach the Straits of Mackinac; there, Leo fires an emerald resonance beam from the astrolabe into the subterranean vault to halt Overseer Malakor's destructive breach of the North American master keystone.",
+    "Episode 31: The crew descends into the 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, confronting Overseer Malakor on the central mechanical dais; Elena blinds Malakor with a flare, allowing Leo to lock the astrolabe into the master spindle and activate the continental bedrock shield just as the massive Weaver Prime dreadnought descends over the Great Lakes.",
+    "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones."
   ],
-  "last_episode_title": "The Straits of Storms",
-  "last_updated_utc": "2026-12-23T14:13:46.146625+00:00",
+  "last_episode_title": "The Sunken Lock",
+  "last_updated_utc": "2026-12-25T14:23:25.156826+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
-  "last_episode_generation_model": "gemini-3.5-flash-lite"
+  "last_episode_generation_model": "gemini-3.7-flash"
 }
