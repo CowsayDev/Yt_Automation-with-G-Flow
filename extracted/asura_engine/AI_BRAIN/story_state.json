@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 32,
+  "next_episode_number": 33,
   "world_state": {
-    "current_location": "Straits of Mackinac, Michigan / Sub-Lacustrine Lock Vault",
-    "portal_status": "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are fully locked and synchronized (4 of 7 active network nodes locked).",
-    "environmental_features": "An emerald harmonic energy dome now protects the Straits of Mackinac and Lake Michigan waterway; however, Weaver Prime's orbital flagship dreadnought has descended into the upper atmosphere directly above the Great Lakes basin."
+    "current_location": "Straits of Mackinac, heading North toward Sault Ste. Marie / Whitefish Bay",
+    "portal_status": "Four of seven regional keystone nodes locked and synchronized (Dearborn Obelisk, Calumet Keystone, Mackinac Master Keystone, Chicago River siphon severed). Fifth keystone identified at Keweenaw Peninsula, Lake Superior.",
+    "environmental_features": "An emerald harmonic energy dome shields the Straits of Mackinac; outside the dome, Weaver Prime's miles-wide orbital dreadnought has descended into the upper atmosphere, firing kinetic drill harpoons into the northern Great Lakes basin; Weaver bio-skiffs patrol the St. Marys River entrance."
   },
   "characters": [
     {
@@ -175,6 +175,16 @@
     {
       "name": "Sergeant Miller",
       "first_seen_episode": 29
+    },
+    {
+      "name": "Douglas Chen",
+      "age": 50,
+      "appearance": "Broad-shouldered, weathered Chinese-American maritime keeper with close-shorn salt-and-pepper hair, keen calculating dark eyes, and a neat silver goatee.",
+      "clothing": "Heavy navy-blue Great Lakes maritime insulated flotation parka with reflective silver safety chevrons, thermal work gloves, and waterproof deck boots.",
+      "voice": "Deep, calm, raspy Great Lakes maritime cadence seasoned by decades of radio operations and icebreaking.",
+      "personality": "Stoic, duty-bound keeper of northern waterways, unshakeable in crises, deeply familiar with Lake Superior's sub-surface acoustic anomalies.",
+      "distinctive_prop": "Handheld vintage brass-cased marine aneroid barometer and military-grade long-range VHF emergency transceiver.",
+      "first_seen_episode": 32
     }
   ],
   "open_mysteries": [
@@ -188,29 +198,33 @@
     },
     {
       "mystery_id": "m15",
-      "description": "Where are the other three regional keystone anchors located around the Great Lakes, and how can they be defended against orbital Weaver descent?"
+      "description": "Where are the other two remaining regional keystone anchors located around the Great Lakes beyond the Keweenaw Peninsula node?"
     },
     {
       "mystery_id": "m17",
       "description": "What payload is the Weaver Prime flagship dreadnought carrying, and can the four synchronized keystones generate a planetary counter-pulse to repel it?"
+    },
+    {
+      "mystery_id": "m18",
+      "description": "Can the ancient native copper fissures of the Keweenaw Peninsula withstand the dreadnought's kinetic drilling lance before the team arrives?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e52",
-      "description": "Elena Ward piloted the patrol boat through the subterranean whirlpool vortex into the 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac."
+      "event_id": "e56",
+      "description": "Leo retrieved the synchronized astrolabe from the Mackinac spindle, and Silas Finch identified the Fifth Keystone at the Keweenaw Peninsula copper fissures on Lake Superior."
     },
     {
-      "event_id": "e53",
-      "description": "Tarek, Kaelen, and Orin fought Overseer Malakor on the central lock dais while Elena Ward blinded Malakor with a marine flare."
+      "event_id": "e57",
+      "description": "Tarek detected Weaver Prime deploying an orbital kinetic drill into the Lake Superior bedrock, while maritime keeper Douglas Chen transmitted an emergency warning from the north."
     },
     {
-      "event_id": "e54",
-      "description": "Leo locked the brass astrolabe into the master Mackinac spindle, synchronizing the fourth keystone node and blasting Overseer Malakor into a displacement rift."
+      "event_id": "e58",
+      "description": "The patrol boat surfaced beneath the Mackinac Bridge; Kaelen anchored the craft through a massive dreadnought drop-shockwave using his magnetic grapple gauntlet."
     },
     {
-      "event_id": "e55",
-      "description": "An emerald harmonic dome formed over the Mackinac Straits, but the Weaver Prime flagship dreadnought emerged in the upper atmosphere, targeting the remaining three Great Lakes keystones."
+      "event_id": "e59",
+      "description": "Orin infused the patrol boat's outboard engines with emerald harmonic resonance from the astrolabe, propelling the crew northward into a swarm of descending Weaver skiffs."
     }
   ],
   "continuity_rules": [
@@ -219,16 +233,17 @@
     "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
     "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are locked and synchronized (4 of 7 active).",
     "Silas Finch and Elena Ward are allied with the crew aboard the Chicago Police patrol boat.",
-    "Overseer Malakor has been displaced into transit slipstream; Weaver Prime's flagship dreadnought is now visible in the upper atmosphere."
+    "The patrol boat engine is now supercharged with emerald harmonic keystone resonance.",
+    "The fifth keystone is located in the Keweenaw Peninsula, Lake Superior; Weaver Prime dreadnought is actively drilling toward it from orbit."
   ],
   "recent_episode_summaries": [
-    "Episode 29: Leaving Captain Reyes and Sergeant Miller holding the southern docks, Leo, Mira, Orin, Kaelen, Tarek, Silas Finch, and Elena Ward board a Chicago Police Marine Unit patrol boat and race north across Lake Michigan under violet storm skies to intercept Overseer Malakor at the master Mackinac keystone.",
     "Episode 30: Battling turbulent storm anomalies and swarms of Weaver organic drop-drones across Lake Michigan aboard Elena Ward's marine patrol boat, Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch reach the Straits of Mackinac; there, Leo fires an emerald resonance beam from the astrolabe into the subterranean vault to halt Overseer Malakor's destructive breach of the North American master keystone.",
-    "Episode 31: The crew descends into the 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, confronting Overseer Malakor on the central mechanical dais; Elena blinds Malakor with a flare, allowing Leo to lock the astrolabe into the master spindle and activate the continental bedrock shield just as the massive Weaver Prime dreadnought descends over the Great Lakes.",
-    "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones."
+    "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones.",
+    "Episode 32: After locking the Mackinac spindle, Leo, Silas Finch, and Mira identify the fifth keystone within the native copper fissures of Lake Superior's Keweenaw Peninsula. Receiving a warning broadcast from northern lockmaster Douglas Chen, the crew discovers Weaver Prime has unleashed an orbital kinetic drill against Superior's bedrock. Breaching the surface beneath the Mackinac Bridge, Kaelen anchors the boat through an impact shockwave before Orin channels the astrolabe's emerald power into the boat's engines, rocketing the crew north into an incoming blockade of Weaver bio-skiffs.",
+    "Episode 32: Following the synchronization of the Mackinac Keystone, tremors alert Leo and his allies to Weaver Prime's colossal dreadnought descending into the upper atmosphere to target Lake Superior. Using Silas Finch's 1893 linen charts and the astrolabe's projection, the team identifies the Fifth Keystone within the Keweenaw Peninsula's ancient native copper fissures just as northern maritime keeper Douglas Chen broadcasts an emergency distress signal. Surfacing into open waters beneath the Mackinac Bridge, Kaelen anchors the patrol boat against a violent dreadnought drop-surge, and Orin infuses the engines with emerald harmonic resonance, launching the crew at breakneck speed into a gauntlet of descending Weaver interceptor skiffs."
   ],
-  "last_episode_title": "The Sunken Lock",
-  "last_updated_utc": "2026-12-25T14:23:25.156826+00:00",
+  "last_episode_title": "The Northern Needle",
+  "last_updated_utc": "2026-12-26T13:45:29.972366+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,

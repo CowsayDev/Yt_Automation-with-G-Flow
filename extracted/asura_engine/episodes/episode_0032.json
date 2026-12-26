@@ -1,0 +1,453 @@
+{
+  "episode_number": 32,
+  "title": "The Northern Needle",
+  "logline": "Following the synchronization of the Mackinac Keystone, tremors alert Leo and his allies to Weaver Prime's colossal dreadnought descending into the upper atmosphere to target Lake Superior. Using Silas Finch's 1893 linen charts and the astrolabe's projection, the team identifies the Fifth Keystone w",
+  "previously_on": "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones.",
+  "story_summary": "Following the synchronization of the Mackinac Keystone, tremors alert Leo and his allies to Weaver Prime's colossal dreadnought descending into the upper atmosphere to target Lake Superior. Using Silas Finch's 1893 linen charts and the astrolabe's projection, the team identifies the Fifth Keystone within the Keweenaw Peninsula's ancient native copper fissures just as northern maritime keeper Douglas Chen broadcasts an emergency distress signal. Surfacing into open waters beneath the Mackinac Bridge, Kaelen anchors the patrol boat against a violent dreadnought drop-surge, and Orin infuses the engines with emerald harmonic resonance, launching the crew at breakneck speed into a gauntlet of descending Weaver interceptor skiffs.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "1893 Sub-Lacustrine Lock Vault, Mackinac Straits",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin"
+      ],
+      "action": "Tremors shake dust and rivets from the vaulted stone ceiling as Leo carefully extracts the humming brass astrolabe from the central floor spindle, securing its spinning dials against his chest.",
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "The lock is holding, but something colossal just slammed into the upper atmosphere."
+        },
+        {
+          "character": "Orin",
+          "line": "Weaver Prime's harvester dreadnought. It knows four keystones are active."
+        }
+      ],
+      "camera": "Low-angle medium tracking shot moving backward as Leo rises from the dais, framing fractured masonry raining down into the foaming turquoise drainage grates.",
+      "visual_prompt": "Cinematic 3D animation, medium low-angle tracking shot. Leo, 24 years old with messy dark hair, athletic build, wearing a scuffed gray hoodie and dark jeans, kneels and lifts a glowing brass astrolabe from an ancient bronze lock spindle on a wet stone platform. Beside him stand Mira with dark tied-back hair and a teal trench coat, and Orin, 40, weathered with short silver hair and a heavy leather traveler's cloak. Ancient subterranean 1893 masonry vault filled with rushing subterranean water, pulsing with emerald harmonic light from below. Dust and small stone fragments rain down from ribbed iron arches. Dramatic directional lighting from glowing green conduits beneath wet flagstones, atmospheric haze, hyper-detailed textures. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Low-frequency atmospheric boom vibrating through bedrock, rushing water torrents, whirring brass clockwork gears from the astrolabe, Leo's grounded hurried voice and Orin's gravelly urgency.",
+      "continuity_notes": "The astrolabe has just synchronized the Mackinac Keystone; Leo holds it safely. The vault ceiling is vibrating from the dreadnought's arrival above."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 7,
+      "location": "1893 Sub-Lacustrine Lock Vault Dais, Mackinac Straits",
+      "characters": [
+        "Silas Finch",
+        "Leo",
+        "Mira"
+      ],
+      "action": "Silas Finch spreads his creased 1893 linen map across a damp brass control pedestal, tracing a trembling finger along Lake Superior until the astrolabe in Leo's hand casts a focused emerald reticle onto the Keweenaw Peninsula.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "Look here! The Fifth Keystone isn't at the Sault—it's buried deep in the ancient native copper fissures of Keweenaw!"
+        },
+        {
+          "character": "Mira",
+          "line": "The highest mineral conductivity on the continent. If they harvest that node, our shield collapses."
+        }
+      ],
+      "camera": "Over-the-shoulder close-up looking past Silas's patched tweed shoulder onto the aged blueprint as an emerald coordinate reticle burns luminous green over the hand-drawn copper mines.",
+      "visual_prompt": "Cinematic 3D animation, close-up over-the-shoulder shot. Silas Finch, 56, gaunt with wild iron-gray beard and thick round brass surveyor spectacles, wearing a patched tweed vest with brass counterweight pulleys, flattens a brittle yellowed 1893 linen blueprint onto a wet brass pedestal. Leo's hand holds the brass astrolabe above it, projecting a sharp emerald optical beam that projects a glowing cartographic ring over Lake Superior's Keweenaw Peninsula. Mira leans in from the side, sharp amber eyes illuminated by green volumetric light. Rich parchment texture, brass dials, intricate ink lines, damp atmospheric stone setting. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Crinkling heavy linen parchment, sharp harmonic hum of the astrolabe's projection lens, Silas's cracked raspy scholar voice, Mira's sharp analytical cadence.",
+      "continuity_notes": "Silas uses his 1893 linen blueprint; Node 5 is identified as the Keweenaw Peninsula copper keystone."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 8,
+      "location": "Patrol Boat Helm, Lock Vault Waterway",
+      "characters": [
+        "Elena Ward",
+        "Kaelen",
+        "Tarek"
+      ],
+      "action": "Elena Ward adjusts the dials of her green-glowing sonar display while her emergency maritime VHF radio crackles to life with heavy static, broadcasting an urgent distress broadcast from Lake Superior.",
+      "dialogue": [
+        {
+          "character": "Elena Ward",
+          "line": "I'm picking up a broadcast on the Great Lakes emergency channel. Sault Lock Control is down, but someone's transmitting."
+        },
+        {
+          "character": "Kaelen",
+          "line": "Tell me it's not another Weaver welcoming committee."
+        }
+      ],
+      "camera": "Medium profile shot inside the illuminated cockpit of the Chicago Police Marine Unit patrol boat, panning from Elena's focused expression at the sonar monitor to Kaelen leaning against the doorway with his magnetic gauntlet glowing faint green.",
+      "visual_prompt": "Cinematic 3D animation, medium profile pan shot inside the enclosed cabin of a black-and-white Chicago Police Marine Unit patrol boat. Elena Ward, 34, olive skin, hair in a tight work bun beneath an industrial hardhat, wearing a bright maritime yellow rain slicker, operates an illuminated green cathode-ray sonar unit and marine radio console. Kaelen, 22, lean with copper skin, cropped black hair, brass flight goggles pushed to his brow, and patched chitin-plated flight duster, grips the cabin doorframe; his magnetic grapple gauntlet glints with induction light. In the background, Tarek watches quietly with glowing cyan jaw markings. Moody industrial cabin lighting mixed with emerald cave back-glow. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Hissing radio squelch and static, steady marine diesel engine idle, faint synthetic clicks from sonar cathode-ray tube, Elena's direct Great Lakes cadence, Kaelen's cynical tone.",
+      "continuity_notes": "Elena is at the helm of the CPD Marine Unit patrol boat; Kaelen still wears his chitin duster and grapple gauntlet."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Patrol Boat Forward Deck, Lock Vault Basin",
+      "characters": [
+        "Tarek",
+        "Orin",
+        "Leo"
+      ],
+      "action": "Tarek draws his twin acoustic tuning daggers and strikes them against the steel gunwale, listening intently as the vibrating blades harmonize with a high-pitched sonic pulse drilling down through the overhead bedrock.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "Weaver Prime is deploying an orbital kinetic drill directly into the upper lake basin. They intend to fracture the continental bedrock before we arrive."
+        },
+        {
+          "character": "Orin",
+          "line": "Then we don't take the canals. We run straight across Whitefish Bay."
+        }
+      ],
+      "camera": "Close-up tracking shot rotating around Tarek's glowing silver-blue hair and cyan jawline resonance markings as the vibrating prongs of his daggers shed visible ultrasonic ripples into the damp air.",
+      "visual_prompt": "Cinematic 3D animation, close-up rotating shot. Tarek, 29, lean and agile with pale iridescent skin, bioluminescent cyan geometric resonance lines along his jaw and throat, short silver-blue parted hair, holding two acoustic tuning daggers that vibrate with shimmering translucent sound waves. In the soft-focus background, Orin with heavy leather traveler's cloak and Leo in his gray hoodie watch with stern urgency on the wet bow of the patrol boat. The cavernous subterranean stone vault stretches behind them, framed by emerald light reflecting off foaming dark water. Cool cinematic palette with cyan and emerald accents. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Pure crystalline two-tone chime echoing with sustained vibration, underlying sub-bass rumble of the dreadnought drill penetrating rock, Tarek's soft resonant mechanical-acoustic voice.",
+      "continuity_notes": "Tarek's acoustic tuning daggers are used to detect Weaver seismic frequencies; Dreadnought kinetic drill is active."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Straits of Mackinac Surface, Beneath Mackinac Bridge",
+      "characters": [
+        "Elena Ward",
+        "Leo",
+        "Mira",
+        "Silas Finch"
+      ],
+      "action": "The patrol boat charges out of the frothing subterranean whirlpool onto the turbulent open waters of the Straits, emerging directly beneath the green suspension cables of the Mackinac Bridge where a translucent emerald energy dome holds back a violet-stormed orbital sky.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "The Mackinac dome is holding... but look above the cloud line."
+        },
+        {
+          "character": "Leo",
+          "line": "It's enormous. That thing covers the entire northern horizon."
+        }
+      ],
+      "camera": "Grand wide tracking shot starting behind the speeding patrol boat cresting heavy whitecap waves, tilting up dramatically past the massive bridge towers to reveal the Weaver Prime dreadnought looming in the upper stratosphere.",
+      "visual_prompt": "Cinematic 3D animation, grand wide tracking shot tilting upward. A Chicago Police Marine Unit patrol boat cuts through turbulent dark blue lake water, throwing white spray beneath the colossal green steel towers of the Mackinac Bridge. Above the bridge arches a shimmering hemispherical emerald energy dome. Directly outside and above the dome, the sky is bruised violet and black, dominated by the colossal segmented chitinous hull of the miles-wide Weaver Prime dreadnought ship descending through torn storm clouds with glowing violet exhaust rings. Elena steers at the wheel while Leo and Mira stand on deck looking upward. Epic scale, cinematic atmospheric depth, dramatic contrast between emerald shield and violet celestial ship. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Roaring marine diesel engines, violent water crashing over the bow, wind howling through bridge suspension cables, colossal low-frequency planetary drone of the orbital dreadnought.",
+      "continuity_notes": "The patrol boat surfaces from the lock vault; the emerald harmonic dome created in Episode 31 shields Mackinac, but the Weaver Prime flagship is directly overhead."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 8,
+      "location": "Straits of Mackinac Open Water, North Channel Exit",
+      "characters": [
+        "Kaelen",
+        "Elena Ward",
+        "Orin"
+      ],
+      "action": "A massive violet bio-resonance harpoon projectile descends from the sky and impacts the lake outside the emerald barrier, sending a thirty-foot wall of displaced water surging toward the boat; Kaelen instantly fires his magnetic grapple gauntlet into the reinforced base of a bridge anchor pylon to steady their craft.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "Brace for impact! Tether's locked to the bridge footing!"
+        },
+        {
+          "character": "Elena Ward",
+          "line": "Hold on to the bulkheads! Full throttle into the swell!"
+        }
+      ],
+      "camera": "Dynamic over-the-shoulder tracking shot behind Kaelen on the pitching deck as his gauntlet launches a screaming green magnetic cable into the towering concrete bridge footing while a massive tidal wave bears down.",
+      "visual_prompt": "Cinematic 3D animation, dynamic action shot on a violently rocking boat deck. Kaelen, 22, bracing with boots locked to wet deck grating, extends his brass magnetic grapple gauntlet, firing a luminous neon-green cable that embeds firmly into the massive concrete foundation of the Mackinac Bridge. A towering thirty-foot dark water wave topped with frothing foam and purple electrical sparks crashes toward the patrol boat's starboard bow. Elena Ward can be seen inside the spray-streaked cabin gripping the wheel. Orin crouches by the gunwale, bracing Silas Finch. Intense kinetic lighting, water droplets hitting the camera lens, high-contrast action framing. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Explosive water detonation, high-velocity pneumatic hiss and metallic clank of the magnetic grapple cable, roaring wave crest, Kaelen's strained shout, Elena's commanding yell over engine roar.",
+      "continuity_notes": "Kaelen uses his magnetic grapple gauntlet to prevent the patrol boat from capsizing against the dreadnought's perimeter shockwave."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 8,
+      "location": "Patrol Boat Engine Bay & Aft Deck",
+      "characters": [
+        "Orin",
+        "Leo",
+        "Elena Ward"
+      ],
+      "action": "Orin touches the spinning brass astrolabe to the boat's exposed auxiliary alternator conduits, channeling a searing pulse of emerald keystone energy directly into the dual outboard engines, which ignite with green ionic exhaust.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Leo, hold the spindle steady! The Mackinac resonance will override the combustion limits!"
+        },
+        {
+          "character": "Leo",
+          "line": "It's synchronizing! Elena, punch it!"
+        }
+      ],
+      "camera": "Close Dutch-angle shot focused on the boat's outboard engine housing as green harmonic lightning arcs from the astrolabe into the mechanical fuel injection, pulling back rapidly as twin green-glowing hydro-jets blast into the lake.",
+      "visual_prompt": "Cinematic 3D animation, Dutch-angle close-up transitioning to medium shot. Orin, 40, his heavy leather traveler's cloak whipping in gale-force spray, presses the intricate spinning brass astrolabe held by Leo against an exposed industrial engine junction box on the aft deck. Arcs of brilliant emerald lightning leap from the astrolabe's brass rings into the engine block. The dual outboard propellers explode into brilliant green bioluminescent cavitation wakes, blasting white-and-green foam across the churning black lake water. Leo's gray hoodie is soaked; his face is illuminated by brilliant green energy. High-speed visual effects, hyper-detailed mechanical and magical integration. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Crackling electrical discharge, engine supercharger screaming as its pitch shifts from diesel rumble to high-frequency turbine roar, rushing turbulent water, Orin and Leo shouting over the noise.",
+      "continuity_notes": "Orin uses the astrolabe to supercharge the patrol boat's propulsion with the Mackinac Keystone's emerald harmonic power."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 8,
+      "location": "Open Water North of Mackinac, Heading toward St. Marys River",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Tarek",
+        "Silas Finch"
+      ],
+      "action": "The supercharged patrol boat rockets north across the dark waters leaving a blazing emerald wake, while far ahead across the northern horizon, a swarm of jagged, winged Weaver sub-orbital skiffs drops through the violet clouds to intercept them at the mouth of the river.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "We've cleared the Mackinac shield. We are completely exposed."
+        },
+        {
+          "character": "Leo",
+          "line": "Let them come. We take Lake Superior, or we don't come back at all."
+        }
+      ],
+      "camera": "Low heroic tracking shot gliding alongside the boat's bow as it skips across waves at blinding speed, slowly tracking forward and tilting up toward the northern horizon where dozens of descending violet Weaver interceptors streak across the dark clouds.",
+      "visual_prompt": "Cinematic 3D animation, heroic low-angle tracking shot alongside the speeding boat. The Chicago Police patrol boat cuts across choppy Great Lakes waters at incredible speed, propelled by a brilliant emerald-glowing hydro-wake. Leo stands at the bow, jaw set, wet messy dark hair blown back, holding the pulsing brass astrolabe. Mira and Tarek flank him on the foredeck, eyes fixed forward. On the distant northern horizon, storm clouds glow hostile violet, and thirty sharp-winged Weaver bio-skiffs streak downward like falling embers toward the mouth of the St. Marys River. Moody, epic, high-stakes cinematic composition, twilight sky with emerald and violet contrasts. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Surging high-speed hydrofoil rush, thundering wind, ominous alien engine screams descending from the high clouds, Mira's taut warning, Leo's resolute defiant declaration.",
+      "continuity_notes": "The team leaves the Mackinac protective dome heading north to Sault Ste. Marie / Keweenaw; Weaver skiffs descend to block the passage."
+    }
+  ],
+  "ending_hook": "As thirty Weaver interceptor skiffs form an attack wedge across the mouth of the St. Marys River, Douglas Chen's distress transmission abruptly dissolves into shrill bio-acoustic feedback, followed by a seismic detonation that violently reverses the current, threatening to capsize the charging patrol boat before it can breach Lake Superior.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Straits of Mackinac, heading North toward Sault Ste. Marie / Whitefish Bay",
+      "portal_status": "Four of seven regional keystone nodes locked and synchronized (Dearborn Obelisk, Calumet Keystone, Mackinac Master Keystone, Chicago River siphon severed). Fifth keystone identified at Keweenaw Peninsula, Lake Superior.",
+      "environmental_features": "An emerald harmonic energy dome shields the Straits of Mackinac; outside the dome, Weaver Prime's miles-wide orbital dreadnought has descended into the upper atmosphere, firing kinetic drill harpoons into the northern Great Lakes basin; Weaver bio-skiffs patrol the St. Marys River entrance."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      },
+      {
+        "name": "Overseer Malakor",
+        "age": 140,
+        "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+        "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+        "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+        "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+        "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+        "first_seen_episode": 21
+      },
+      {
+        "name": "Sergeant Daniel Miller",
+        "age": 48,
+        "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+        "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+        "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+        "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+        "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+        "first_seen_episode": 22
+      },
+      {
+        "name": "Silas Finch",
+        "age": 56,
+        "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+        "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+        "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+        "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+        "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+        "first_seen_episode": 26
+      },
+      {
+        "name": "Elena Ward",
+        "age": 34,
+        "appearance": "Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.",
+        "clothing": "High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors.",
+        "voice": "Direct, authoritative Great Lakes maritime cadence, clipped and calm under emergency conditions.",
+        "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
+        "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
+        "first_seen_episode": 28
+      },
+      {
+        "name": "Captain Reyes",
+        "first_seen_episode": 29
+      },
+      {
+        "name": "Sergeant Miller",
+        "first_seen_episode": 29
+      },
+      {
+        "name": "Douglas Chen",
+        "age": 50,
+        "appearance": "Broad-shouldered, weathered Chinese-American maritime keeper with close-shorn salt-and-pepper hair, keen calculating dark eyes, and a neat silver goatee.",
+        "clothing": "Heavy navy-blue Great Lakes maritime insulated flotation parka with reflective silver safety chevrons, thermal work gloves, and waterproof deck boots.",
+        "voice": "Deep, calm, raspy Great Lakes maritime cadence seasoned by decades of radio operations and icebreaking.",
+        "personality": "Stoic, duty-bound keeper of northern waterways, unshakeable in crises, deeply familiar with Lake Superior's sub-surface acoustic anomalies.",
+        "distinctive_prop": "Handheld vintage brass-cased marine aneroid barometer and military-grade long-range VHF emergency transceiver.",
+        "first_seen_episode": 32
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m15",
+        "description": "Where are the other two remaining regional keystone anchors located around the Great Lakes beyond the Keweenaw Peninsula node?"
+      },
+      {
+        "mystery_id": "m17",
+        "description": "What payload is the Weaver Prime flagship dreadnought carrying, and can the four synchronized keystones generate a planetary counter-pulse to repel it?"
+      },
+      {
+        "mystery_id": "m18",
+        "description": "Can the ancient native copper fissures of the Keweenaw Peninsula withstand the dreadnought's kinetic drilling lance before the team arrives?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e56",
+        "description": "Leo retrieved the synchronized astrolabe from the Mackinac spindle, and Silas Finch identified the Fifth Keystone at the Keweenaw Peninsula copper fissures on Lake Superior."
+      },
+      {
+        "event_id": "e57",
+        "description": "Tarek detected Weaver Prime deploying an orbital kinetic drill into the Lake Superior bedrock, while maritime keeper Douglas Chen transmitted an emergency warning from the north."
+      },
+      {
+        "event_id": "e58",
+        "description": "The patrol boat surfaced beneath the Mackinac Bridge; Kaelen anchored the craft through a massive dreadnought drop-shockwave using his magnetic grapple gauntlet."
+      },
+      {
+        "event_id": "e59",
+        "description": "Orin infused the patrol boat's outboard engines with emerald harmonic resonance from the astrolabe, propelling the crew northward into a swarm of descending Weaver skiffs."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "The William E. Dever Crib has collapsed and no longer exists.",
+      "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
+      "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are locked and synchronized (4 of 7 active).",
+      "Silas Finch and Elena Ward are allied with the crew aboard the Chicago Police patrol boat.",
+      "The patrol boat engine is now supercharged with emerald harmonic keystone resonance.",
+      "The fifth keystone is located in the Keweenaw Peninsula, Lake Superior; Weaver Prime dreadnought is actively drilling toward it from orbit."
+    ],
+    "recent_episode_summaries": [
+      "Episode 30: Battling turbulent storm anomalies and swarms of Weaver organic drop-drones across Lake Michigan aboard Elena Ward's marine patrol boat, Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch reach the Straits of Mackinac; there, Leo fires an emerald resonance beam from the astrolabe into the subterranean vault to halt Overseer Malakor's destructive breach of the North American master keystone.",
+      "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones.",
+      "Episode 32: After locking the Mackinac spindle, Leo, Silas Finch, and Mira identify the fifth keystone within the native copper fissures of Lake Superior's Keweenaw Peninsula. Receiving a warning broadcast from northern lockmaster Douglas Chen, the crew discovers Weaver Prime has unleashed an orbital kinetic drill against Superior's bedrock. Breaching the surface beneath the Mackinac Bridge, Kaelen anchors the boat through an impact shockwave before Orin channels the astrolabe's emerald power into the boat's engines, rocketing the crew north into an incoming blockade of Weaver bio-skiffs.",
+      "Episode 32: Following the synchronization of the Mackinac Keystone, tremors alert Leo and his allies to Weaver Prime's colossal dreadnought descending into the upper atmosphere to target Lake Superior. Using Silas Finch's 1893 linen charts and the astrolabe's projection, the team identifies the Fifth Keystone within the Keweenaw Peninsula's ancient native copper fissures just as northern maritime keeper Douglas Chen broadcasts an emergency distress signal. Surfacing into open waters beneath the Mackinac Bridge, Kaelen anchors the patrol boat against a violent dreadnought drop-surge, and Orin infuses the engines with emerald harmonic resonance, launching the crew at breakneck speed into a gauntlet of descending Weaver interceptor skiffs."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
