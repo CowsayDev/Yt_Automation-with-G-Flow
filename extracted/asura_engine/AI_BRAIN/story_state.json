@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 33,
+  "next_episode_number": 34,
   "world_state": {
-    "current_location": "Straits of Mackinac, heading North toward Sault Ste. Marie / Whitefish Bay",
-    "portal_status": "Four of seven regional keystone nodes locked and synchronized (Dearborn Obelisk, Calumet Keystone, Mackinac Master Keystone, Chicago River siphon severed). Fifth keystone identified at Keweenaw Peninsula, Lake Superior.",
-    "environmental_features": "An emerald harmonic energy dome shields the Straits of Mackinac; outside the dome, Weaver Prime's miles-wide orbital dreadnought has descended into the upper atmosphere, firing kinetic drill harpoons into the northern Great Lakes basin; Weaver bio-skiffs patrol the St. Marys River entrance."
+    "current_location": "Whitefish Bay, Lake Superior, heading northwest toward Keweenaw Peninsula",
+    "portal_status": "Four of seven regional keystone nodes locked and synchronized. Fifth keystone located at the ancient native copper fissures of the Keweenaw Peninsula, currently sustaining orbital kinetic bombardment from Weaver Prime.",
+    "environmental_features": "Weaver Prime's orbital dreadnought is actively firing a miles-long kinetic drill harpoon beam into the Keweenaw Peninsula; Lake Superior is surging with anomalous seismic waves; the Soo Locks have been cleared and restored to manual lockmaster flow."
   },
   "characters": [
     {
@@ -211,20 +211,16 @@
   ],
   "important_events": [
     {
-      "event_id": "e56",
-      "description": "Leo retrieved the synchronized astrolabe from the Mackinac spindle, and Silas Finch identified the Fifth Keystone at the Keweenaw Peninsula copper fissures on Lake Superior."
+      "event_id": "e60",
+      "description": "The crew navigated the St. Marys River rapids under Weaver bio-skiff attack; Kaelen and Tarek neutralized the pursuing interceptor skiff."
     },
     {
-      "event_id": "e57",
-      "description": "Tarek detected Weaver Prime deploying an orbital kinetic drill into the Lake Superior bedrock, while maritime keeper Douglas Chen transmitted an emergency warning from the north."
+      "event_id": "e61",
+      "description": "At the Sault Ste. Marie Soo Locks, Silas Finch and Douglas Chen manually activated the 1893 gravity bypass culverts while Leo detonated the Weaver bio-resin barrier using an emerald harmonic pulse."
     },
     {
-      "event_id": "e58",
-      "description": "The patrol boat surfaced beneath the Mackinac Bridge; Kaelen anchored the craft through a massive dreadnought drop-shockwave using his magnetic grapple gauntlet."
-    },
-    {
-      "event_id": "e59",
-      "description": "Orin infused the patrol boat's outboard engines with emerald harmonic resonance from the astrolabe, propelling the crew northward into a swarm of descending Weaver skiffs."
+      "event_id": "e62",
+      "description": "Douglas Chen successfully joined the crew aboard Elena Ward's patrol boat as they surged into Lake Superior's Whitefish Bay, witnessing Weaver Prime's orbital drill beam striking the Keweenaw Peninsula."
     }
   ],
   "continuity_rules": [
@@ -232,18 +228,18 @@
     "The William E. Dever Crib has collapsed and no longer exists.",
     "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
     "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are locked and synchronized (4 of 7 active).",
-    "Silas Finch and Elena Ward are allied with the crew aboard the Chicago Police patrol boat.",
-    "The patrol boat engine is now supercharged with emerald harmonic keystone resonance.",
-    "The fifth keystone is located in the Keweenaw Peninsula, Lake Superior; Weaver Prime dreadnought is actively drilling toward it from orbit."
+    "Silas Finch, Elena Ward, and Douglas Chen are now united aboard the Chicago Police patrol boat.",
+    "The patrol boat engine remains supercharged with emerald harmonic keystone resonance.",
+    "Weaver Prime's orbital dreadnought is actively firing a kinetic drill beam directly into the Keweenaw Peninsula bedrock."
   ],
   "recent_episode_summaries": [
-    "Episode 30: Battling turbulent storm anomalies and swarms of Weaver organic drop-drones across Lake Michigan aboard Elena Ward's marine patrol boat, Leo, Mira, Orin, Kaelen, Tarek, and Silas Finch reach the Straits of Mackinac; there, Leo fires an emerald resonance beam from the astrolabe into the subterranean vault to halt Overseer Malakor's destructive breach of the North American master keystone.",
     "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones.",
     "Episode 32: After locking the Mackinac spindle, Leo, Silas Finch, and Mira identify the fifth keystone within the native copper fissures of Lake Superior's Keweenaw Peninsula. Receiving a warning broadcast from northern lockmaster Douglas Chen, the crew discovers Weaver Prime has unleashed an orbital kinetic drill against Superior's bedrock. Breaching the surface beneath the Mackinac Bridge, Kaelen anchors the boat through an impact shockwave before Orin channels the astrolabe's emerald power into the boat's engines, rocketing the crew north into an incoming blockade of Weaver bio-skiffs.",
-    "Episode 32: Following the synchronization of the Mackinac Keystone, tremors alert Leo and his allies to Weaver Prime's colossal dreadnought descending into the upper atmosphere to target Lake Superior. Using Silas Finch's 1893 linen charts and the astrolabe's projection, the team identifies the Fifth Keystone within the Keweenaw Peninsula's ancient native copper fissures just as northern maritime keeper Douglas Chen broadcasts an emergency distress signal. Surfacing into open waters beneath the Mackinac Bridge, Kaelen anchors the patrol boat against a violent dreadnought drop-surge, and Orin infuses the engines with emerald harmonic resonance, launching the crew at breakneck speed into a gauntlet of descending Weaver interceptor skiffs."
+    "Episode 33: Racing up the St. Marys River, Elena Ward navigates treacherous shoals while Kaelen and Tarek destroy pursuing Weaver bio-skiffs. Arriving at the Sault Ste. Marie Soo Locks, the team discovers the gates sealed by alien bio-resin. Under drone attack, Douglas Chen coordinates with Silas Finch to trigger antique 1893 gravity culverts while Leo unleashes an emerald pulse to shatter the resin barrier. Rescuing Chen onto the deck, the patrol boat breaks into Lake Superior just as Weaver Prime's dreadnought unleashes an apocalyptic orbital drill beam upon the Keweenaw Peninsula.",
+    "Episode 33: Pursued by Weaver bio-skiffs through the treacherous St. Marys River shoals, Elena Ward and the crew race to reach Lake Superior but find the Soo Locks sealed in alien bio-resin. Under siege from climbing drones, Douglas Chen coordinates with Silas Finch to manually engage antique 1893 gravity culverts while Leo channels an emerald keystone blast to shatter the barrier. Rescuing Chen onto the deck, the patrol boat breaks into Whitefish Bay only to witness Weaver Prime's orbital dreadnought fire a kinetic drill lance directly into the Keweenaw Peninsula."
   ],
-  "last_episode_title": "The Northern Needle",
-  "last_updated_utc": "2026-12-26T13:45:29.972366+00:00",
+  "last_episode_title": "Breaching the Locks",
+  "last_updated_utc": "2026-12-27T13:56:50.703103+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
