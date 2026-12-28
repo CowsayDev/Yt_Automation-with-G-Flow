@@ -1,0 +1,282 @@
+{
+  "series": "THE OTHER SIDE",
+  "episode": 34,
+  "title": "Drill Point Superior",
+  "character_reference_notes": [
+    {
+      "name": "Leo",
+      "age": 24,
+      "appearance": "Messy dark hair, expressive eyes, athletic build",
+      "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+      "voice": "Casual, grounded, increasingly bewildered",
+      "personality": "Inquisitive, reluctant hero, quick to react",
+      "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Mira",
+      "age": 26,
+      "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+      "clothing": "Teal trench coat over practical urban wear",
+      "voice": "Analytical, sharp, knowledgeable",
+      "personality": "Cautious scholar, resourceful, protective",
+      "distinctive_prop": "Leather-bound archive notebook",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Orin",
+      "age": 40,
+      "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+      "clothing": "Heavy leather traveler's cloak, reinforced boots",
+      "voice": "Gravelly, urgent, authoritative",
+      "personality": "Pragmatic survivalist, secretive, mission-driven",
+      "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+      "first_seen_episode": 2
+    },
+    {
+      "name": "Kaelen",
+      "age": 22,
+      "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+      "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+      "voice": "Brisk, irreverent, sharp-tongued",
+      "personality": "Street-smart scavenger, opportunistic, cautious ally",
+      "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+      "first_seen_episode": 3
+    },
+    {
+      "name": "A small",
+      "first_seen_episode": 5,
+      "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+    },
+    {
+      "name": "Varn",
+      "age": 45,
+      "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+      "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+      "voice": "Gruff, commanding, menacing",
+      "personality": "Ruthless enforcer, territorial, greedy",
+      "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+      "first_seen_episode": 6
+    },
+    {
+      "name": "Archivist Selas",
+      "age": 62,
+      "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+      "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+      "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+      "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+      "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+      "first_seen_episode": 7
+    },
+    {
+      "name": "Tarek",
+      "age": 29,
+      "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+      "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+      "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+      "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+      "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+      "first_seen_episode": 13
+    },
+    {
+      "name": "Cidra Vance",
+      "age": 38,
+      "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+      "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+      "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+      "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+      "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+      "first_seen_episode": 14
+    },
+    {
+      "name": "Hector Cruz",
+      "age": 44,
+      "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+      "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+      "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+      "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+      "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+      "first_seen_episode": 16
+    },
+    {
+      "name": "Captain Angela Reyes",
+      "age": 42,
+      "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+      "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+      "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+      "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+      "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+      "first_seen_episode": 17
+    },
+    {
+      "name": "Frank Kowalski",
+      "age": 54,
+      "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+      "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+      "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+      "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+      "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+      "first_seen_episode": 19
+    },
+    {
+      "name": "Overseer Malakor",
+      "age": 140,
+      "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+      "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+      "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+      "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+      "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+      "first_seen_episode": 21
+    },
+    {
+      "name": "Sergeant Daniel Miller",
+      "age": 48,
+      "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+      "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+      "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+      "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+      "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+      "first_seen_episode": 22
+    },
+    {
+      "name": "Silas Finch",
+      "age": 56,
+      "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+      "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+      "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+      "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+      "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+      "first_seen_episode": 26
+    },
+    {
+      "name": "Elena Ward",
+      "age": 34,
+      "appearance": "Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.",
+      "clothing": "High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors.",
+      "voice": "Direct, authoritative Great Lakes maritime cadence, clipped and calm under emergency conditions.",
+      "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
+      "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
+      "first_seen_episode": 28
+    },
+    {
+      "name": "Captain Reyes",
+      "first_seen_episode": 29
+    },
+    {
+      "name": "Sergeant Miller",
+      "first_seen_episode": 29
+    },
+    {
+      "name": "Douglas Chen",
+      "age": 50,
+      "appearance": "Broad-shouldered, weathered Chinese-American maritime keeper with close-shorn salt-and-pepper hair, keen calculating dark eyes, and a neat silver goatee.",
+      "clothing": "Heavy navy-blue Great Lakes maritime insulated flotation parka with reflective silver safety chevrons, thermal work gloves, and waterproof deck boots.",
+      "voice": "Deep, calm, raspy Great Lakes maritime cadence seasoned by decades of radio operations and icebreaking.",
+      "personality": "Stoic, duty-bound keeper of northern waterways, unshakeable in crises, deeply familiar with Lake Superior's sub-surface acoustic anomalies.",
+      "distinctive_prop": "Handheld vintage brass-cased marine aneroid barometer and military-grade long-range VHF emergency transceiver.",
+      "first_seen_episode": 32
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Aboard the emerald-supercharged maritime patrol boat, Whitefish Bay, Lake Superior",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Elena Ward",
+        "Douglas Chen"
+      ],
+      "action": "The patrol boat cuts through turbulent dark water churned by the distant orbital beam. Elena fights the helm as towering waves rock the vessel, while Douglas points ahead toward the flashing red horizon of the Keweenaw Peninsula.",
+      "dialogue": [
+        {
+          "character": "Elena Ward",
+          "line": "Hold onto the gunwales! That orbital lance is superheating the entire water column!"
+        },
+        {
+          "character": "Douglas Chen",
+          "line": "Look at the shoreline! The bedrock's fracturing right down to the ancient copper lodes!"
+        }
+      ],
+      "camera": "Dynamic medium tracking shot mounted on the bow, rolling violently with the swells, capturing the characters' tense expressions against the glowing green wake.",
+      "visual_prompt": "Cinematic 3D animation. Elena Ward wearing a high-visibility maritime yellow rain slicker over dark industrial denim coveralls with a tight work bun and Douglas Chen in a heavy navy-blue Great Lakes maritime insulated flotation parka stand at the plunging helm of a patrol boat on stormy Lake Superior. In the background, a massive violet-white orbital kinetic drill beam strikes a distant forested peninsula. Dramatic moonlight and energy glow lighting, sharp textures, high-contrast maritime atmosphere. Character continuity anchor for Douglas Chen: Broad-shouldered, weathered Chinese-American maritime keeper with close-shorn salt-and-pepper hair, keen calculating dark eyes, and a neat silver goatee.; Heavy navy-blue Great Lakes maritime insulated flotation parka with reflective silver safety chevrons, thermal work gloves, and waterproof deck boots..",
+      "audio_prompt": "Roaring lake waves, straining diesel engine whine, crackling electrical resonance from the boat's emerald wake, and a distant atmospheric thunderclap from the orbital beam.",
+      "continuity_notes": "Elena Ward and Douglas Chen are at the helm; the boat is surging northwest toward the Keweenaw Peninsula; lighting reflects the emerald keystone glow mixed with orbital violet light."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 6,
+      "location": "Forward deck of the maritime patrol boat, Whitefish Bay, Lake Superior",
+      "characters": [
+        "Kaelen",
+        "Tarek",
+        "Orin"
+      ],
+      "action": "Kaelen secures his magnetic grapple gauntlet to a railing stanchion as a violent shockwave hits the boat. Tarek steadies Orin, whose brass astrolabe spins wildly, glowing with pulsing emerald rings.",
+      "dialogue": [
+        {
+          "character": "Kaelen",
+          "line": "If we don't ground this astrolabe into the copper fissures before that drill hits core depth, we're vapor!"
+        },
+        {
+          "character": "Orin",
+          "line": "The resonance is destabilizing! The fifth node is fighting the orbital payload!"
+        }
+      ],
+      "camera": "Low-angle action shot looking up from the vibrating deck, emphasizing the turbulent motion and the frantic physical efforts of the crew.",
+      "visual_prompt": "Cinematic 3D animation. Kaelen in his patched chitin-plated flight duster with copper skin and brass flight goggles and Tarek in his charcoal silk tuning tunic with asymmetrical silver pauldron secure themselves on the deck of a pitching patrol boat. Orin holds a glowing brass astrolabe emitting emerald rings of light. Moody overcast sky lit by violet orbital beam flashes, high-end 3D character animation style. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Metallic screeching of boat stress, howling gale-force winds, mechanical hum of the astrolabe, and shouting voices.",
+      "continuity_notes": "Kaelen wears his grapple gauntlet; Orin holds the brass astrolabe; Tarek maintains his dual-sheath harness."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 6,
+      "location": "Sub-surface hydro-sonar station on the patrol boat",
+      "characters": [
+        "Silas Finch",
+        "Mira"
+      ],
+      "action": "Silas Finch leans over the glowing green cathode-ray sonar display, frantically adjusting brass dials while Mira maps the incoming seismic fractures on her leather-bound notebook.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "Fascinating! The 1893 surveyor charts match the bedrock faults. The fifth anchor point is right inside the old Cliff Mine adit!"
+        },
+        {
+          "character": "Mira",
+          "line": "And Weaver Prime's drill is heading straight for it. We have minutes before the chamber caves in permanently."
+        }
+      ],
+      "camera": "Over-the-shoulder close-up focusing on the glowing green sonar screen, panning up to Silas's brass monocular lenses and Mira's focused face.",
+      "visual_prompt": "Cinematic 3D animation. Silas Finch with thick round brass surveyor spectacles and drafting satchel and Mira with sharp amber eyes and tied-back dark hair holding her leather-bound archive notebook examine a glowing monochrome green sonar screen inside a cramped patrol boat cabin. Warm interior instrument lighting contrasting with cold external violet light through the windows, highly detailed equipment textures. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Rapid pinging of underwater sonar, clicking of mechanical dials, urgent electronic hums, and muffled wind noise from outside.",
+      "continuity_notes": "Silas Finch wears his brass spectacles and carries his drafting satchel; Mira holds her archive notebook."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Approaching the rocky shore of the Keweenaw Peninsula, Lake Superior",
+      "characters": [
+        "Leo",
+        "Captain Angela Reyes",
+        "Sergeant Daniel Miller"
+      ],
+      "action": "The patrol boat surges past churning shoals directly toward a jagged granite cove where an ancient stone adit marked with 1893 Anchor Guild symbols stands. Leo stands at the bow, raising his cracked porcelain mug fragments as a resonating key.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "There's the landing zone! Miller, prep the shore lines! Leo, get ready to run that keystone home!"
+        },
+        {
+          "character": "Leo",
+          "line": "I see it! The resonance in the mug is pulling right toward the adit door!"
+        }
+      ],
+      "camera": "Wide tracking shot moving alongside the speeding boat as it cuts through whitecaps toward the looming cliffside, framed by the descending violet pillar of light in the distance.",
+      "visual_prompt": "Cinematic 3D animation. Leo in his worn gray hoodie and dark jeans standing at the bow of a speeding patrol boat pointing toward an ancient stone mine entrance on a rugged cliff shoreline under a stormy sky. Captain Angela Reyes and Sergeant Daniel Miller stand behind him in dark Chicago Police maritime tactical gear. In the background, a massive energy beam splits the clouds. Epic scale, dramatic cinematic lighting, realistic water spray and foam. Character continuity anchor for Sergeant Daniel Miller: Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.; High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots..",
+      "audio_prompt": "Thundering surf against granite rocks, roaring boat engines, sharp maritime whistle, and a rising harmonic chord from Leo's keystone fragment.",
+      "continuity_notes": "Leo holds his cracked porcelain mug fragments; Captain Reyes and Sergeant Miller wear maritime tactical gear; the patrol boat is about to beach near the Keweenaw copper fissures."
+    }
+  ]
+}

@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 34,
+  "next_episode_number": 35,
   "world_state": {
-    "current_location": "Whitefish Bay, Lake Superior, heading northwest toward Keweenaw Peninsula",
-    "portal_status": "Four of seven regional keystone nodes locked and synchronized. Fifth keystone located at the ancient native copper fissures of the Keweenaw Peninsula, currently sustaining orbital kinetic bombardment from Weaver Prime.",
-    "environmental_features": "Weaver Prime's orbital dreadnought is actively firing a miles-long kinetic drill harpoon beam into the Keweenaw Peninsula; Lake Superior is surging with anomalous seismic waves; the Soo Locks have been cleared and restored to manual lockmaster flow."
+    "current_location": "Keweenaw Peninsula shoreline, Lake Superior",
+    "portal_status": "Four keystone nodes locked. Fifth keystone at the ancient native copper fissures under active orbital kinetic bombardment from Weaver Prime.",
+    "environmental_features": "Lake Superior is surging with violent seismic waves; Weaver Prime's orbital drill beam has fractured the upper crust near the Cliff Mine adit."
   },
   "characters": [
     {
@@ -221,6 +221,10 @@
     {
       "event_id": "e62",
       "description": "Douglas Chen successfully joined the crew aboard Elena Ward's patrol boat as they surged into Lake Superior's Whitefish Bay, witnessing Weaver Prime's orbital drill beam striking the Keweenaw Peninsula."
+    },
+    {
+      "event_id": "e63",
+      "description": "The crew arrived at the rugged shore of the Keweenaw Peninsula near the Cliff Mine adit, preparing to breach the fifth keystone vault amidst orbital kinetic bombardment."
     }
   ],
   "continuity_rules": [
@@ -228,20 +232,20 @@
     "The William E. Dever Crib has collapsed and no longer exists.",
     "The Weaver Siphon-Citadel remains half-submerged offshore in Lake Michigan, its primary siphon line severed at Dearborn.",
     "Dearborn Station Anchor Obelisk, Calumet Keystone, and Mackinac Master Keystone are locked and synchronized (4 of 7 active).",
-    "Silas Finch, Elena Ward, and Douglas Chen are now united aboard the Chicago Police patrol boat.",
+    "Silas Finch, Elena Ward, Douglas Chen, Captain Reyes, and Sergeant Miller are now united aboard the patrol boat team.",
     "The patrol boat engine remains supercharged with emerald harmonic keystone resonance.",
     "Weaver Prime's orbital dreadnought is actively firing a kinetic drill beam directly into the Keweenaw Peninsula bedrock."
   ],
   "recent_episode_summaries": [
-    "Episode 31: Driven by Overseer Malakor's attempt to siphon the Great Lakes watershed from within the subterranean 1893 Sub-Lacustrine Lock Vault beneath the Straits of Mackinac, Leo and his allies plunge into the flooded abyss aboard Elena Ward's patrol boat. Fighting through kinetic shockwaves and dislodging Weaver corruption conduits, the team coordinates their defense so Leo can seat the brass astrolabe into the master spindle. Securing the fourth keystone expels Malakor into a slipstream rift and erects an emerald regional shield, but the victory is immediately eclipsed as the miles-wide Weaver Prime flagship drops through the storm clouds to target the remaining unsealed keystones.",
     "Episode 32: After locking the Mackinac spindle, Leo, Silas Finch, and Mira identify the fifth keystone within the native copper fissures of Lake Superior's Keweenaw Peninsula. Receiving a warning broadcast from northern lockmaster Douglas Chen, the crew discovers Weaver Prime has unleashed an orbital kinetic drill against Superior's bedrock. Breaching the surface beneath the Mackinac Bridge, Kaelen anchors the boat through an impact shockwave before Orin channels the astrolabe's emerald power into the boat's engines, rocketing the crew north into an incoming blockade of Weaver bio-skiffs.",
-    "Episode 33: Racing up the St. Marys River, Elena Ward navigates treacherous shoals while Kaelen and Tarek destroy pursuing Weaver bio-skiffs. Arriving at the Sault Ste. Marie Soo Locks, the team discovers the gates sealed by alien bio-resin. Under drone attack, Douglas Chen coordinates with Silas Finch to trigger antique 1893 gravity culverts while Leo unleashes an emerald pulse to shatter the resin barrier. Rescuing Chen onto the deck, the patrol boat breaks into Lake Superior just as Weaver Prime's dreadnought unleashes an apocalyptic orbital drill beam upon the Keweenaw Peninsula.",
-    "Episode 33: Pursued by Weaver bio-skiffs through the treacherous St. Marys River shoals, Elena Ward and the crew race to reach Lake Superior but find the Soo Locks sealed in alien bio-resin. Under siege from climbing drones, Douglas Chen coordinates with Silas Finch to manually engage antique 1893 gravity culverts while Leo channels an emerald keystone blast to shatter the barrier. Rescuing Chen onto the deck, the patrol boat breaks into Whitefish Bay only to witness Weaver Prime's orbital dreadnought fire a kinetic drill lance directly into the Keweenaw Peninsula."
+    "Episode 33: Pursued by Weaver bio-skiffs through the treacherous St. Marys River shoals, Elena Ward and the crew race to reach Lake Superior but find the Soo Locks sealed in alien bio-resin. Under siege from climbing drones, Douglas Chen coordinates with Silas Finch to manually engage antique 1893 gravity culverts while Leo channels an emerald keystone blast to shatter the barrier. Rescuing Chen onto the deck, the patrol boat breaks into Whitefish Bay only to witness Weaver Prime's orbital dreadnought fire a kinetic drill lance directly into the Keweenaw Peninsula.",
+    "Episode 34: Surging across Whitefish Bay amid seismic waves and orbital violet light, Elena Ward guides the supercharged patrol boat to the shores of the Keweenaw Peninsula. Silas Finch and Mira pinpoint the fifth anchor within the Cliff Mine adit, while Leo, Captain Reyes, and Sergeant Miller prepare to beach the vessel and deploy the keystone before the orbital drill breaches the bedrock.",
+    "Episode 34: As Weaver Prime's orbital kinetic drill batters the ancient copper bedrock of Lake Superior's Keweenaw Peninsula, Elena Ward navigates the supercharged patrol boat Whitefish Bay through violent seismic swells. Silas Finch and Mira pinpoint the fifth keystone vault inside the historic Cliff Mine adit, while Leo, Captain Reyes, and Sergeant Miller prepare to beach the vessel and drive the anchor home before the collapsing chamber permanently seals."
   ],
-  "last_episode_title": "Breaching the Locks",
-  "last_updated_utc": "2026-12-27T13:56:50.703103+00:00",
+  "last_episode_title": "Drill Point Superior",
+  "last_updated_utc": "2026-12-28T17:11:43.785824+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,
-  "last_episode_generation_model": "gemini-3.7-flash"
+  "last_episode_generation_model": "gemini-3.5-flash-lite"
 }
