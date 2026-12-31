@@ -1,0 +1,459 @@
+{
+  "episode_number": 35,
+  "title": "The Native Vein",
+  "logline": "Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper C",
+  "previously_on": "Episode 34: As Weaver Prime's orbital kinetic drill batters the ancient copper bedrock of Lake Superior's Keweenaw Peninsula, Elena Ward navigates the supercharged patrol boat Whitefish Bay through violent seismic swells. Silas Finch and Mira pinpoint the fifth keystone vault inside the historic Cliff Mine adit, while Leo, Captain Reyes, and Sergeant Miller prepare to beach the vessel and drive the anchor home before the collapsing chamber permanently seals.",
+  "story_summary": "Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper Cavern to seat the fifth keystone into an 1893 Anchor Guild cradle. When the dreadnought's kinetic lance pierces the cavern ceiling, the native copper vein grounds the catastrophic energy and unleashes a massive planetary counter-pulse into low orbit, shattering the dreadnought's lance and projecting holographic coordinates to the final two keystones at Isle Royale and Bruce Peninsula.",
+  "new_characters": [],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 7,
+      "location": "Keweenaw Peninsula Basalt Shoreline",
+      "characters": [
+        "Elena Ward",
+        "Douglas Chen",
+        "Leo",
+        "Orin"
+      ],
+      "action": "Elena Ward wrenches the patrol boat's throttle as the keel grinds onto basalt shingle, while a blinding violet orbital lance strikes the ridge above them, throwing up a curtain of vaporized rock and spray.",
+      "dialogue": [
+        {
+          "character": "Elena Ward",
+          "line": "Hull's beached on the shelf! Move before the next kinetic burst levels the cliff!"
+        },
+        {
+          "character": "Leo",
+          "line": "Orin, grab the keystone casing!"
+        }
+      ],
+      "camera": "Low-angle dynamic tracking shot skimming Lake Superior's foaming surf as the boat strikes the dark volcanic stone, tilting rapidly upward to reveal the violet orbital beam carving the forested ridge.",
+      "visual_prompt": "Cinematic 3D animation style. A reinforced Great Lakes patrol boat with glowing emerald hull conduits violently beaching on dark, wet basalt rocks along the Keweenaw Peninsula. Elena Ward, a 34-year-old woman in a high-visibility yellow slicker and hardhat, clutches the wheel. Leo, 24, athletic build with messy dark hair in a worn gray hoodie, and Orin, 40, rugged traveler with silver hair in a heavy leather cloak holding a glowing brass astrolabe, ready themselves to disembark. In the background, a massive violet orbital kinetic laser beams down from storm clouds into an ancient pine ridge. High dynamic range lighting, cold misty atmosphere, cinematic volumetric spray. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Heavy metal grinding on volcanic stone, violent waves crashing against rocks, deafening low-frequency hum of an orbital kinetic beam, sharp shouting over marine spray.",
+      "continuity_notes": "Patrol boat is now beached on Keweenaw shore; boat engines still glow faintly with emerald keystone energy from Episode 34."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 6,
+      "location": "Cliff Mine Adit Portal",
+      "characters": [
+        "Silas Finch",
+        "Mira",
+        "Kaelen",
+        "Leo"
+      ],
+      "action": "Silas Finch sweeps his lantern across the mossy timber adit of the historic Cliff Mine while Mira compares the rock strata to her notebook as tremors send pine needles and shale showering down around them.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "The 1893 fissure shaft branches south! The bedrock here is ninety-percent pure native copper!"
+        },
+        {
+          "character": "Mira",
+          "line": "The copper's absorbing the kinetic beam's harmonic resonance—hurry inside!"
+        }
+      ],
+      "camera": "Medium forward tracking shot moving alongside Silas Finch and Mira as they lead Leo and Kaelen into the gaping black portal of the mine adit, framing the collapsing timber braces overhead.",
+      "visual_prompt": "Cinematic 3D animation style. Silas Finch, gaunt 56-year-old surveyor in a tweed vest and thick brass spectacles holding an antique brass lantern and linen blueprint, running through a rusted iron mine portal. Beside him, Mira, 26, amber eyes and teal trench coat clutching her open archive notebook. Kaelen, 22, lean athletic scavenger with flight goggles and chitin flight duster, covers the rear with her induction gauntlet. Rock dust and pine needles rain from the splintering timber frame. Stark lantern light casting long shadows into the dripping rock tunnel. Character continuity anchor for Kaelen: Lean athletic build, copper skin, cropped black hair, brass flight goggles; Patched chitin-plated flight duster, dark utility trousers.",
+      "audio_prompt": "Rattling lantern brass, crunching gravel boots, sharp fracturing wood timbers, echoing deep subterranean groaning.",
+      "continuity_notes": "Silas Finch carries his authentic 1893 linen blueprint; Mira holds her leather archive notebook."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 7,
+      "location": "Cliff Mine Upper Drift",
+      "characters": [
+        "Captain Angela Reyes",
+        "Frank Kowalski",
+        "Hector Cruz",
+        "Cidra Vance"
+      ],
+      "action": "Three chitinous Weaver burrower drones burst downward through a fractured rock ceiling, but Captain Reyes and Frank Kowalski instantly form a defensive line, firing an emergency flare directly into the lead drone's optical cluster.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Burrowers dropping through the breach! Frank, illuminate the ceiling!"
+        },
+        {
+          "character": "Frank Kowalski",
+          "line": "Eat phosphorous, you ugly bugs!"
+        }
+      ],
+      "camera": "Wide side-tracking combat shot tracking the blinding red arc of Frank's flare gun illuminating the damp cavern as Captain Reyes braces her stance with drawn service weapon.",
+      "visual_prompt": "Cinematic 3D animation style. Inside a damp, craggy mine drift. Captain Angela Reyes, 42-year-old Latina with a cheekbone scar and CPD tactical vest badge #104, aiming a sidearm. Beside her, Frank Kowalski, 54, barrel-chested in high-vis lime-yellow coveralls, firing an industrial orange flare gun. The searing crimson flare bursts against a seven-foot-long segmented slate-gray Weaver burrower drone clinging to the fractured ceiling with glowing amber optics. Behind them, Cidra Vance raises a glowing pneumatic wrench and Hector Cruz grips an insulated steel bypass crowbar. Deep shadows, fiery red magnesium rim lighting. Character continuity anchor for Cidra Vance: Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.; Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots..",
+      "audio_prompt": "Sudden screech of chitin scraping on stone, explosive whoosh and sizzle of a marine emergency flare, sharp echo of gunshots, hiss of alien bio-coolant.",
+      "continuity_notes": "Captain Reyes, Frank, Cidra, and Hector guard the entrance corridor while the core team pushes deeper into the vault."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 8,
+      "location": "The Great Native Copper Cavern",
+      "characters": [
+        "Tarek",
+        "Kaelen",
+        "Silas Finch",
+        "Mira"
+      ],
+      "action": "Tarek leaps onto an immense dendritic outcrop of pure native copper, striking his dual acoustic daggers together to emit a harmonic wave that deflects falling stalactites away from Silas Finch and Mira.",
+      "dialogue": [
+        {
+          "character": "Tarek",
+          "line": "The fissure is singing! The copper acts as a living acoustic waveguide!"
+        },
+        {
+          "character": "Kaelen",
+          "line": "Tell it to sing quieter, the ceiling's coming down on our heads!"
+        }
+      ],
+      "camera": "Full wide tilt-up shot starting on the floor of the subterranean cavern, revealing massive walls of branching red-gold native copper sheets pulsing with green bio-resonance, tracking up to Tarek balanced high on an outcrop.",
+      "visual_prompt": "Cinematic 3D animation style. An immense subterranean chamber lined with towering crystalline walls and sprawling branching veins of raw red-gold native copper. Tarek, 29, pale with glowing cyan facial resonance lines in his charcoal silk tuning tunic, perches atop a copper ledge, clashing two acoustic tuning daggers that produce visible concentric cyan vibration rings in the air. Falling stone fragments shatter harmlessly against the sonic barrier. Silas Finch and Mira look upward from the cavern floor, illuminated by copper and cyan reflections. Atmospheric dust, breathtaking scale, bioluminescent subterranean grandeur. Character continuity anchor for Mira: Sharp amber eyes, tied-back dark hair, focused expression; Teal trench coat over practical urban wear.",
+      "audio_prompt": "Resonant metallic ringing of acoustic tuning daggers, vibrating hum of solid copper, crashing rock shattering against harmonic waves.",
+      "continuity_notes": "Tarek's bioluminescent lines glow in resonance with the massive subterranean native copper vein."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "The Fifth Keystone Cradle",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Silas Finch"
+      ],
+      "action": "Leo pulls the glowing fifth keystone cylinder from Orin's harness and drives it downward into an ornate 1893 brass Anchor Guild cradle embedded in a twenty-ton boulder of pure float copper.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "Lock the spindle! The orbital beam is drilling into the crown directly above!"
+        },
+        {
+          "character": "Leo",
+          "line": "Locked! Five out of seven online—synchronize!"
+        }
+      ],
+      "camera": "Close-up dramatic focus on Leo's hands forcing the glowing brass keystone into the ancient socket, rotating the lock ring as emerald energy arcs out through the copper rock.",
+      "visual_prompt": "Cinematic 3D animation style. Close-up on Leo, 24, sweat and rock dust on his determined face, worn gray hoodie sleeves pushed up, gripping a heavy cylindrical brass keystone pulsing with brilliant emerald light. Beside him, Orin adjusts his brass astrolabe, its interlocking rings spinning frantically. Leo forces the cylinder into an antique 1893 Anchor Guild brass cradle fused directly into a massive vein of raw copper. Emerald arcs of lightning shoot out from the contact point, tracing every dendritic branch in the surrounding copper rock. High contrast, intense green and golden specular highlights. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Heavy mechanical latch clunk, pneumatic pressure hiss, surging electrical hum rising in frequency, arcing lightning crackle.",
+      "continuity_notes": "Fifth of seven Great Lakes keystones is officially seated and locked into the regional network."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 7,
+      "location": "The Great Native Copper Cavern",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin",
+        "Tarek"
+      ],
+      "action": "The dreadnought's violet orbital kinetic lance bores completely through the mountain ceiling into the cavern, striking the float copper boulder, which channels the blast into the locked keystone instead of collapsing.",
+      "dialogue": [
+        {
+          "character": "Mira",
+          "line": "It's not detonating... the five keystones are grounding the entire orbital charge!"
+        },
+        {
+          "character": "Orin",
+          "line": "Brace yourselves! The planetary circuit is reversing polarity!"
+        }
+      ],
+      "camera": "Extreme wide shot looking down from the ceiling breach as the searing violet beam strikes the copper altar, surrounded by the crew shielding their eyes from the blinding energy fusion.",
+      "visual_prompt": "Cinematic 3D animation style. A cataclysmic moment in the subterranean copper cathedral. A searing, thick beam of violet orbital plasma punches through the shattered cavern ceiling, striking directly onto the massive native copper mass where the keystone sits. Rather than disintegrating, the copper glowing blindingly white-gold, channeling the violet fire into emerald circuit lines that race across the chamber floor. Leo, Mira, Orin, and Tarek brace against the shockwave, cloaks and hair whipping in the electromagnetic tempest. God rays, blinding lens flares, epic scale. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Deafening cosmic laser roar, massive seismic thud, high-voltage feedback whine climbing to an ear-splitting crescendo.",
+      "continuity_notes": "The native copper network absorbs and converts the kinetic drill energy into planetary harmonic resonance."
+    },
+    {
+      "scene_number": 7,
+      "duration_seconds": 7,
+      "location": "Above Keweenaw Ridge / Lower Orbit",
+      "characters": [
+        "Douglas Chen",
+        "Elena Ward",
+        "Captain Angela Reyes"
+      ],
+      "action": "Elena and Douglas Chen watch from the beach as an enormous emerald-violet counter-pulse shoots upward back out of the mine bore-hole, rocketing straight into low orbit and shattering the dreadnought's kinetic lance emitter.",
+      "dialogue": [
+        {
+          "character": "Douglas Chen",
+          "line": "Mother of God... the lake just fired back!"
+        },
+        {
+          "character": "Elena Ward",
+          "line": "Direct hit on the dreadnought's spinal mount! Their lance is dead!"
+        }
+      ],
+      "camera": "Wide panoramic low-angle shot starting on the beached patrol boat and battered shoreline, tracking the blinding column of emerald fire as it spears into the night sky through the storm clouds to detonate against the orbiting flagship.",
+      "visual_prompt": "Cinematic 3D animation style. Exterior view of Lake Superior's Keweenaw Peninsula at dusk. From the smoking fissure atop the forested ridge, a colossal beam of pure emerald harmonic lightning rockets upward into the heavy storm clouds. High in the upper atmosphere, the beam strikes the underbelly of a massive slate-and-cyan Weaver Prime dreadnought, triggering a cascading ring of blue-green secondary explosions that violently shears off its ventral kinetic drill lance. On the shoreline below, Elena Ward and Douglas Chen stand by the grounded patrol boat in silhouette, illuminated by the sky-filling blast. Character continuity anchor for Elena Ward: Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.; High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors..",
+      "audio_prompt": "Massive sonic boom reverberating across open water, distant thunderous atmospheric explosion, crackle of dissipating high-altitude static.",
+      "continuity_notes": "Weaver Prime's orbital kinetic drill lance has been destroyed by the synchronized five-keystone counter-pulse."
+    },
+    {
+      "scene_number": 8,
+      "duration_seconds": 7,
+      "location": "The Fifth Keystone Cradle",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Silas Finch",
+        "Orin"
+      ],
+      "action": "As the cavern stabilizes, the glowing copper walls project a three-dimensional harmonic map into the air above the cradle, pinpointing the final two anchor coordinates across the Great Lakes.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "Look at the refraction! The full grid is revealing the last two coordinates!"
+        },
+        {
+          "character": "Mira",
+          "line": "Anchor Six is in the deep trench off Isle Royale... and the final master key is across Lake Huron at Bruce Peninsula."
+        },
+        {
+          "character": "Leo",
+          "line": "Then we don't stop. Weaver Prime is wounded, but they're bringing the fleet down."
+        }
+      ],
+      "camera": "Slow rotational push-in on Leo and Mira staring into the floating holographic map made of green light and copper dust, framing their exhausted but resolute faces.",
+      "visual_prompt": "Cinematic 3D animation style. The cooling subterranean copper cavern, peaceful after the blast. Leo, 24, bruised and soot-stained in his gray hoodie, and Mira in her dark teal coat, stand alongside Silas Finch and Orin around the glowing copper pedestal. Suspended between them in mid-air is a luminous emerald holographic relief map of the Great Lakes basin. Two bright beacon points pulse distinctly: one in the deep waters of Isle Royale in Lake Superior, and one at the tip of Ontario's Bruce Peninsula in Lake Huron. Intimate golden-green volumetric lighting, high character detail, cinematic depth. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Gentle ethereal crystalline chime of the holographic map, distant dripping water in the cavern, soft determined breathing.",
+      "continuity_notes": "Five keystones now permanently synchronized. Mysteries m15 and m18 advanced: remaining two keystones revealed as Isle Royale and Bruce Peninsula."
+    }
+  ],
+  "ending_hook": "As the shattered orbital dreadnought vents blue-white plasma across the night sky, its ventral hangars drop dozens of heavy atmospheric descent pods straight toward the deep waters of Isle Royale, forcing Leo's battered team into an immediate nautical race to claim the sixth keystone before alien salvage legions arrive.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Cliff Mine Keystone Vault, Keweenaw Peninsula, Lake Superior",
+      "portal_status": "Five keystone nodes locked and synchronized (Dearborn, Calumet, Mackinac, Soo bypass, Keweenaw). Two remaining nodes revealed.",
+      "environmental_features": "Weaver Prime's orbital kinetic drill lance has been shattered by the planetary counter-pulse. The Keweenaw native copper vein is permanently stabilized as an emerald conduit."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      },
+      {
+        "name": "Overseer Malakor",
+        "age": 140,
+        "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+        "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+        "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+        "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+        "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+        "first_seen_episode": 21
+      },
+      {
+        "name": "Sergeant Daniel Miller",
+        "age": 48,
+        "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+        "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+        "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+        "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+        "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+        "first_seen_episode": 22
+      },
+      {
+        "name": "Silas Finch",
+        "age": 56,
+        "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+        "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+        "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+        "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+        "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+        "first_seen_episode": 26
+      },
+      {
+        "name": "Elena Ward",
+        "age": 34,
+        "appearance": "Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.",
+        "clothing": "High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors.",
+        "voice": "Direct, authoritative Great Lakes maritime cadence, clipped and calm under emergency conditions.",
+        "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
+        "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
+        "first_seen_episode": 28
+      },
+      {
+        "name": "Captain Reyes",
+        "first_seen_episode": 29
+      },
+      {
+        "name": "Sergeant Miller",
+        "first_seen_episode": 29
+      },
+      {
+        "name": "Douglas Chen",
+        "age": 50,
+        "appearance": "Broad-shouldered, weathered Chinese-American maritime keeper with close-shorn salt-and-pepper hair, keen calculating dark eyes, and a neat silver goatee.",
+        "clothing": "Heavy navy-blue Great Lakes maritime insulated flotation parka with reflective silver safety chevrons, thermal work gloves, and waterproof deck boots.",
+        "voice": "Deep, calm, raspy Great Lakes maritime cadence seasoned by decades of radio operations and icebreaking.",
+        "personality": "Stoic, duty-bound keeper of northern waterways, unshakeable in crises, deeply familiar with Lake Superior's sub-surface acoustic anomalies.",
+        "distinctive_prop": "Handheld vintage brass-cased marine aneroid barometer and military-grade long-range VHF emergency transceiver.",
+        "first_seen_episode": 32
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m15",
+        "description": "Can the crew reach the newly revealed final two keystones—the Isle Royale deep trench and the Bruce Peninsula master terminal—before Weaver Prime deploys ground reclamation legions?"
+      },
+      {
+        "mystery_id": "m17",
+        "description": "What secondary payload is Weaver Prime's crippled dreadnought preparing to drop now that its orbital kinetic lance is shattered?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e64",
+        "description": "The crew beached Elena Ward's supercharged patrol boat on the Keweenaw Peninsula during orbital kinetic bombardment."
+      },
+      {
+        "event_id": "e65",
+        "description": "Captain Reyes, Frank Kowalski, Cidra Vance, and Hector Cruz repelled Weaver burrower drones in the Cliff Mine upper drift."
+      },
+      {
+        "event_id": "e66",
+        "description": "Leo and Orin locked the fifth keystone into an 1893 Anchor Guild cradle within a massive native copper boulder, absorbing the orbital drill impact."
+      },
+      {
+        "event_id": "e67",
+        "description": "The synchronized five keystones discharged a massive emerald counter-pulse through the drill shaft, crippling Weaver Prime's dreadnought kinetic lance."
+      },
+      {
+        "event_id": "e68",
+        "description": "The stabilized copper network projected the final two keystone coordinates: the Isle Royale deep trench and the Bruce Peninsula."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "The patrol boat is currently grounded on the basalt shoreline of the Keweenaw Peninsula.",
+      "Five of seven keystones are permanently locked and synchronized (Dearborn, Calumet, Mackinac, Soo, Keweenaw).",
+      "Weaver Prime's dreadnought kinetic drill lance is disabled, preventing further orbital kinetic bombardment, but the dreadnought remains in orbit.",
+      "The remaining two anchor locations are strictly established as Isle Royale and Bruce Peninsula."
+    ],
+    "recent_episode_summaries": [
+      "Episode 33: Pursued by Weaver bio-skiffs through the treacherous St. Marys River shoals, Elena Ward and the crew race to reach Lake Superior but find the Soo Locks sealed in alien bio-resin. Under siege from climbing drones, Douglas Chen coordinates with Silas Finch to manually engage antique 1893 gravity culverts while Leo channels an emerald keystone blast to shatter the barrier. Rescuing Chen onto the deck, the patrol boat breaks into Whitefish Bay only to witness Weaver Prime's orbital dreadnought fire a kinetic drill lance directly into the Keweenaw Peninsula.",
+      "Episode 34: As Weaver Prime's orbital kinetic drill batters the ancient copper bedrock of Lake Superior's Keweenaw Peninsula, Elena Ward navigates the supercharged patrol boat through violent seismic swells. Silas Finch and Mira pinpoint the fifth keystone vault inside the historic Cliff Mine adit, while Leo, Captain Reyes, and Sergeant Miller prepare to beach the vessel and drive the anchor home before the collapsing chamber permanently seals.",
+      "Episode 35: Elena Ward beaches the patrol boat on the Keweenaw Peninsula under orbital fire. While Reyes and Kowalski hold off Weaver burrowers in the upper drift, Leo, Mira, Orin, Silas, and Tarek reach the Great Native Copper Cavern. Leo locks the fifth keystone into an 1893 brass cradle in solid float copper. When the orbital kinetic lance strikes, the copper grounds the energy and fires a colossal planetary counter-pulse into orbit, shattering the dreadnought's lance. The stabilized copper grid projects the locations of the final two keystones: Isle Royale and Bruce Peninsula.",
+      "Episode 35: Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper Cavern to seat the fifth keystone into an 1893 Anchor Guild cradle. When the dreadnought's kinetic lance pierces the cavern ceiling, the native copper vein grounds the catastrophic energy and unleashes a massive planetary counter-pulse into low orbit, shattering the dreadnought's lance and projecting holographic coordinates to the final two keystones at Isle Royale and Bruce Peninsula."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
