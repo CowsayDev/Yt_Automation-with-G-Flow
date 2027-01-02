@@ -6,11 +6,11 @@
     "identity": "to be organically established in Episode 1"
   },
   "creative_policy": "high creative freedom; no fixed plot or predetermined ending; preserve continuity",
-  "next_episode_number": 36,
+  "next_episode_number": 37,
   "world_state": {
-    "current_location": "Cliff Mine Keystone Vault, Keweenaw Peninsula, Lake Superior",
-    "portal_status": "Five keystone nodes locked and synchronized (Dearborn, Calumet, Mackinac, Soo bypass, Keweenaw). Two remaining nodes revealed.",
-    "environmental_features": "Weaver Prime's orbital kinetic drill lance has been shattered by the planetary counter-pulse. The Keweenaw native copper vein is permanently stabilized as an emerald conduit."
+    "current_location": "Rock Harbor Submersible Outpost, Isle Royale, Lake Superior",
+    "portal_status": "Five keystone nodes locked and synchronized (Dearborn, Calumet, Mackinac, Soo bypass, Keweenaw). Sixth node located in the 700-foot deep Siskiwit Trench; seventh node confirmed at Bruce Peninsula.",
+    "environmental_features": "Lake Superior is subject to subterranean acoustic shockwaves; Weaver Prime has dropped secondary bio-reclamation pods into the Siskiwit Trench."
   },
   "characters": [
     {
@@ -185,6 +185,16 @@
       "personality": "Stoic, duty-bound keeper of northern waterways, unshakeable in crises, deeply familiar with Lake Superior's sub-surface acoustic anomalies.",
       "distinctive_prop": "Handheld vintage brass-cased marine aneroid barometer and military-grade long-range VHF emergency transceiver.",
       "first_seen_episode": 32
+    },
+    {
+      "name": "Nora Lindqvist",
+      "age": 31,
+      "appearance": "Tall, athletic build, pale skin with wind-chapped red cheeks, tied-back copper-auburn hair in a practical knot, and keen gray-green eyes.",
+      "clothing": "Crimson heavy-duty neoprene technical diving drysuit beneath an olive-drab National Park Service insulated canvas parka, slip-resistant waterproof deck boots.",
+      "voice": "Measured, crisp Northwoods cadence, unflinching and precise under extreme cold-water operational stress.",
+      "personality": "Methodical acoustic scientist and deep-water submersible operator; fiercely protective of Lake Superior's sub-surface ecology and unawed by bizarre phenomena.",
+      "distinctive_prop": "Handheld hydro-acoustic sonobuoy receiver with analog brass dial gauges and an amber frequency display.",
+      "first_seen_episode": 36
     }
   ],
   "open_mysteries": [
@@ -203,45 +213,45 @@
     {
       "mystery_id": "m17",
       "description": "What secondary payload is Weaver Prime's crippled dreadnought preparing to drop now that its orbital kinetic lance is shattered?"
+    },
+    {
+      "mystery_id": "m18",
+      "description": "How will the 1893 pneumatic diving bell at the bottom of the 700-foot Siskiwit Trench withstand the pressure once Weaver bio-burrowers breach its hydrostatic shielding?"
     }
   ],
   "important_events": [
     {
-      "event_id": "e64",
-      "description": "The crew beached Elena Ward's supercharged patrol boat on the Keweenaw Peninsula during orbital kinetic bombardment."
+      "event_id": "e69",
+      "description": "Elena Ward, Cidra Vance, and Frank Kowalski successfully refloated the grounded patrol boat from the Keweenaw shoreline using copper-infused engine harmonics."
     },
     {
-      "event_id": "e65",
-      "description": "Captain Reyes, Frank Kowalski, Cidra Vance, and Hector Cruz repelled Weaver burrower drones in the Cliff Mine upper drift."
+      "event_id": "e70",
+      "description": "Weaver Prime deployed three secondary reclamation drop-pods into Lake Superior targeting the Siskiwit Trench off Isle Royale."
     },
     {
-      "event_id": "e66",
-      "description": "Leo and Orin locked the fifth keystone into an 1893 Anchor Guild cradle within a massive native copper boulder, absorbing the orbital drill impact."
+      "event_id": "e71",
+      "description": "The crew reached Rock Harbor on Isle Royale and allied with acoustic researcher Nora Lindqvist."
     },
     {
-      "event_id": "e67",
-      "description": "The synchronized five keystones discharged a massive emerald counter-pulse through the drill shaft, crippling Weaver Prime's dreadnought kinetic lance."
-    },
-    {
-      "event_id": "e68",
-      "description": "The stabilized copper network projected the final two keystone coordinates: the Isle Royale deep trench and the Bruce Peninsula."
+      "event_id": "e72",
+      "description": "Leo, Orin, and Nora boarded the deep-dive research submersible Nokomis to descend 700 feet into the Siskiwit Trench and secure the sixth keystone."
     }
   ],
   "continuity_rules": [
     "Keep recurring character identities, visual traits, and props consistent across all scenes.",
-    "The patrol boat is currently grounded on the basalt shoreline of the Keweenaw Peninsula.",
     "Five of seven keystones are permanently locked and synchronized (Dearborn, Calumet, Mackinac, Soo, Keweenaw).",
-    "Weaver Prime's dreadnought kinetic drill lance is disabled, preventing further orbital kinetic bombardment, but the dreadnought remains in orbit.",
-    "The remaining two anchor locations are strictly established as Isle Royale and Bruce Peninsula."
+    "Weaver Prime's dreadnought kinetic drill lance remains shattered, but atmospheric bio-reclamation pods are active in Lake Superior.",
+    "The sixth keystone vault is located 700 feet beneath the surface in the Siskiwit Trench off Isle Royale inside an 1893 Anchor Guild pneumatic bell.",
+    "The research submersible Nokomis has limited dive endurance and no heavy military armament."
   ],
   "recent_episode_summaries": [
-    "Episode 33: Pursued by Weaver bio-skiffs through the treacherous St. Marys River shoals, Elena Ward and the crew race to reach Lake Superior but find the Soo Locks sealed in alien bio-resin. Under siege from climbing drones, Douglas Chen coordinates with Silas Finch to manually engage antique 1893 gravity culverts while Leo channels an emerald keystone blast to shatter the barrier. Rescuing Chen onto the deck, the patrol boat breaks into Whitefish Bay only to witness Weaver Prime's orbital dreadnought fire a kinetic drill lance directly into the Keweenaw Peninsula.",
     "Episode 34: As Weaver Prime's orbital kinetic drill batters the ancient copper bedrock of Lake Superior's Keweenaw Peninsula, Elena Ward navigates the supercharged patrol boat through violent seismic swells. Silas Finch and Mira pinpoint the fifth keystone vault inside the historic Cliff Mine adit, while Leo, Captain Reyes, and Sergeant Miller prepare to beach the vessel and drive the anchor home before the collapsing chamber permanently seals.",
-    "Episode 35: Elena Ward beaches the patrol boat on the Keweenaw Peninsula under orbital fire. While Reyes and Kowalski hold off Weaver burrowers in the upper drift, Leo, Mira, Orin, Silas, and Tarek reach the Great Native Copper Cavern. Leo locks the fifth keystone into an 1893 brass cradle in solid float copper. When the orbital kinetic lance strikes, the copper grounds the energy and fires a colossal planetary counter-pulse into orbit, shattering the dreadnought's lance. The stabilized copper grid projects the locations of the final two keystones: Isle Royale and Bruce Peninsula.",
-    "Episode 35: Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper Cavern to seat the fifth keystone into an 1893 Anchor Guild cradle. When the dreadnought's kinetic lance pierces the cavern ceiling, the native copper vein grounds the catastrophic energy and unleashes a massive planetary counter-pulse into low orbit, shattering the dreadnought's lance and projecting holographic coordinates to the final two keystones at Isle Royale and Bruce Peninsula."
+    "Episode 35: Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper Cavern to seat the fifth keystone into an 1893 Anchor Guild cradle. When the dreadnought's kinetic lance pierces the cavern ceiling, the native copper vein grounds the catastrophic energy and unleashes a massive planetary counter-pulse into low orbit, shattering the dreadnought's lance and projecting holographic coordinates to the final two keystones at Isle Royale and Bruce Peninsula.",
+    "Episode 36: Refloating their grounded patrol boat from the Keweenaw basalt with copper-charged engine pulses, Elena Ward and Douglas Chen pilot the crew across Lake Superior while dodging three descending Weaver reclamation pods. Arriving at Isle Royale's foggy Rock Harbor station, they join forces with acoustic researcher Nora Lindqvist. Confirming that Weaver bio-burrowers are penetrating the submerged 1893 Anchor Guild diving bell 700 feet down in the Siskiwit Trench, Leo, Orin, and Nora board the vintage deep-dive submersible Nokomis to race into the abyss.",
+    "Episode 36: Triggered by the planetary counter-pulse that crippled Weaver Prime's kinetic lance, the crew refloats their grounded patrol boat from the Keweenaw shelf and races across misty Lake Superior while evading atmospheric drop-pods. Reaching Isle Royale's fog-cloaked Rock Harbor station, they ally with acoustic researcher Nora Lindqvist and discover Weaver reclamation burrowers actively dismantling an 1893 Anchor Guild diving bell 700 feet below in the Siskiwit Trench. Facing immediate catastrophic structural collapse, Leo, Orin, and Nora seal themselves within the vintage submersible Nokomis and plunge into the freezing black abyss to secure the sixth keystone."
   ],
-  "last_episode_title": "The Native Vein",
-  "last_updated_utc": "2026-12-31T14:51:48.531603+00:00",
+  "last_episode_title": "The Siskiwit Trench",
+  "last_updated_utc": "2027-01-02T14:00:58.377907+00:00",
   "format": "ongoing cinematic 3D animated series blending the real world with fantasy",
   "protagonist_age": 24,
   "last_reconciled_episode": 23,

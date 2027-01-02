@@ -1,0 +1,421 @@
+{
+  "episode_number": 36,
+  "title": "The Siskiwit Trench",
+  "logline": "Following the planetary counter-pulse that crippled Weaver Prime's kinetic lance, the crew races the patrol boat across Lake Superior to Isle Royale, where a submerged 1893 keystone vault lies threatened by atmospheric reclamation pods in the freezing 700-foot abyss.",
+  "previously_on": "Episode 35: Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper Cavern to seat the fifth keystone into an 1893 Anchor Guild cradle. When the dreadnought's kinetic lance pierces the cavern ceiling, the native copper vein grounds the catastrophic energy and unleashes a massive planetary counter-pulse into low orbit, shattering the dreadnought's lance and projecting holographic coordinates to the final two keystones at Isle Royale and Bruce Peninsula.",
+  "story_summary": "Triggered by the planetary counter-pulse that crippled Weaver Prime's kinetic lance, the crew refloats their grounded patrol boat from the Keweenaw shelf and races across misty Lake Superior while evading atmospheric drop-pods. Reaching Isle Royale's fog-cloaked Rock Harbor station, they ally with acoustic researcher Nora Lindqvist and discover Weaver reclamation burrowers actively dismantling an 1893 Anchor Guild diving bell 700 feet below in the Siskiwit Trench. Facing immediate catastrophic structural collapse, Leo, Orin, and Nora seal themselves within the vintage submersible Nokomis and plunge into the freezing black abyss to secure the sixth keystone.",
+  "new_characters": [
+    {
+      "name": "Nora Lindqvist",
+      "age": 31,
+      "appearance": "Tall, athletic build, pale skin with wind-chapped red cheeks, tied-back copper-auburn hair in a practical knot, and keen gray-green eyes.",
+      "clothing": "Crimson heavy-duty neoprene technical diving drysuit beneath an olive-drab National Park Service insulated canvas parka, slip-resistant waterproof deck boots.",
+      "voice": "Measured, crisp Northwoods cadence, unflinching and precise under extreme cold-water operational stress.",
+      "personality": "Methodical acoustic scientist and deep-water submersible operator; fiercely protective of Lake Superior's sub-surface ecology and unawed by bizarre phenomena.",
+      "distinctive_prop": "Handheld hydro-acoustic sonobuoy receiver with analog brass dial gauges and an amber frequency display.",
+      "first_seen_episode": 36
+    }
+  ],
+  "character_updates": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 8,
+      "location": "Cliff Mine Adit Ridge, Keweenaw Peninsula",
+      "characters": [
+        "Leo",
+        "Mira",
+        "Orin"
+      ],
+      "action": "Leo steps out from the fractured stone mine adit into the crisp dawn air, looking down at his hand which still hums with green static, while Orin aligns his brass astrolabe against the northern horizon across Lake Superior where twin coordinates shimmer.",
+      "dialogue": [
+        {
+          "character": "Orin",
+          "line": "The native copper held. Isle Royale's deep shelf is screaming back at us."
+        },
+        {
+          "character": "Leo",
+          "line": "Then we don't wait for Weaver Prime to rebuild."
+        }
+      ],
+      "camera": "Low-angle medium tracking shot moving backward ahead of Leo, Mira, and Orin as they emerge from the smoking mine opening, tilting up toward the pale dawn sky.",
+      "visual_prompt": "Cinematic 3D animation style. A windswept basalt cliff edge overlooking misty Lake Superior at dawn. Leo, a 24-year-old man with messy dark hair, athletic build, wearing a scuffed gray hoodie and dark jeans, walks with determined purpose. Beside him is Mira, sharp amber eyes, tied-back dark hair, in a teal trench coat clutching her archive notebook, and Orin, 40, weathered skin, short silver hair, heavy leather traveler's cloak, holding a glowing brass astrolabe that projects twin emerald light rays pointing north. Cold northern sunrise light, drifting pine mist, photorealistic stylized textures. Character continuity anchor for Orin: Weathered skin, short silver hair, rugged traveler's build; Heavy leather traveler's cloak, reinforced boots.",
+      "audio_prompt": "Whistling cold northern wind over rocky cliffs, distant rhythmic waves crashing on basalt shoreline, soft harmonic metallic hum from the astrolabe, Leo's heavy footsteps on loose slate.",
+      "continuity_notes": "Continuous from Episode 35 ending; the mine cavern behind them shows smoking green-glazed stone from the counter-pulse; five keystones are active."
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 8,
+      "location": "Keweenaw Basalt Shoreline",
+      "characters": [
+        "Elena Ward",
+        "Cidra Vance",
+        "Frank Kowalski"
+      ],
+      "action": "Elena Ward engages the boat's supercharged throttle while Cidra Vance and Frank Kowalski release the high-pressure pneumatic hydraulic lever, forcing the grounded maritime patrol boat to slide violently off the slick basalt rocks back into the surging lake waves.",
+      "dialogue": [
+        {
+          "character": "Elena Ward",
+          "line": "Hull integrity is holding! Twin diesels are firing on copper harmonics!"
+        },
+        {
+          "character": "Cidra Vance",
+          "line": "Hold onto your teeth, she's hitting the water!"
+        }
+      ],
+      "camera": "Dynamic wide profile tracking shot as the heavy steel patrol boat screeches across the wet shelf rock and slams into the churning lake foam with a dramatic spray of water.",
+      "visual_prompt": "Cinematic 3D animation style. A rocky northern shoreline with dark jagged basalt and foaming freshwater surf. The reinforced steel Great Lakes patrol boat, hulls scarred and glowing with faint emerald trace veins along its keel, slides down heavy timber skids. Elena Ward, 34, athletic build in high-visibility yellow maritime slicker and hardhat, grips the exterior throttle lever. Cidra Vance, 38, broad-shouldered with braided dark hair and red bandana, releases a massive pneumatic wrench. Frank Kowalski, 54, barrel-chested in lime-yellow coveralls, pushes off with an industrial pry bar. Dynamic splashing foam, crisp morning light, high-octane mechanical action. Character continuity anchor for Frank Kowalski: Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.; Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp..",
+      "audio_prompt": "Loud screech of metal and timber on wet rock, explosive splash of displacement waves, deep throaty roar of twin marine turbocharged diesel engines rumbling into life, mechanical hiss of pneumatic valves.",
+      "continuity_notes": "The patrol boat was beached in Episode 35; now refloated and operational using modified engine conduits."
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 9,
+      "location": "Lake Superior, Open Waters North of Keweenaw",
+      "characters": [
+        "Leo",
+        "Douglas Chen",
+        "Captain Angela Reyes"
+      ],
+      "action": "Standing at the spray-lashed wheelhouse window, Douglas Chen steers through towering cold-water swells while Leo and Captain Reyes watch three fiery purple atmospheric drop-pods streak down from the cloud cover, plunging into the distant northern water toward Isle Royale.",
+      "dialogue": [
+        {
+          "character": "Captain Angela Reyes",
+          "line": "Weaver Prime dropped secondary reclamation pods. They're heading for the trench bed."
+        },
+        {
+          "character": "Douglas Chen",
+          "line": "That's Siskiwit Bay. Seven hundred feet of black water. Nothing survives down there without armor."
+        }
+      ],
+      "camera": "Medium shot inside the vibrating wheelhouse looking past Douglas Chen's hands on the helm, panning across Leo and Reyes toward the reinforced glass showing the atmospheric entry streaks.",
+      "visual_prompt": "Cinematic 3D animation style. Cramped maritime wheelhouse washed in green sonar glow and spray-covered windows. Douglas Chen, 50, weathered Chinese-American keeper with silver goatee in a navy insulated parka, grips the brass ship helm. Leo, 24, messy dark hair, gray hoodie soaked at the shoulders, grips an overhead grab-rail beside Captain Angela Reyes, 42, sharp-featured Latina in a tactical CPD vest with silver star shield. Through the windshield, dark choppy Lake Superior waters stretch beneath gloomy clouds, pierced by three descending violet plasma fireballs hitting the horizon. Cinematic lighting, dramatic atmosphere. Character continuity anchor for Captain Angela Reyes: Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.; Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots..",
+      "audio_prompt": "Deep marine diesel engine vibration, wipers slapping rhythmically against heavy cold spray, distant sonic-boom thuds echoing through water and sky as the pods hit the lake surface.",
+      "continuity_notes": "Directly establishes Weaver Prime's secondary deployment following the destruction of the orbital kinetic lance."
+    },
+    {
+      "scene_number": 4,
+      "duration_seconds": 7,
+      "location": "Rock Harbor Timber Pier, Isle Royale",
+      "characters": [
+        "Nora Lindqvist",
+        "Elena Ward",
+        "Leo"
+      ],
+      "action": "The patrol boat cuts its engines and bumps against the heavy cedar-log dock of a fog-shrouded research outpost where Nora Lindqvist catches the tossed mooring line and secures it to an iron cleat, raising her sonobuoy receiver.",
+      "dialogue": [
+        {
+          "character": "Nora Lindqvist",
+          "line": "Whatever you did down in the mines, Lake Superior's floor is vibrating like a struck bell."
+        },
+        {
+          "character": "Elena Ward",
+          "line": "We need your deep submersible, Nora. Now."
+        }
+      ],
+      "camera": "Overhead high-angle shot descending smoothly onto the mist-veiled wooden dock as the dark boat glides in and Nora Lindqvist loops the thick hemp rope with expert speed.",
+      "visual_prompt": "Cinematic 3D animation style. A secluded wilderness research station at the edge of dense boreal pine forest enveloped in heavy northern fog. Weathered cedar dock pilings. Nora Lindqvist, 31, tall athletic researcher with wind-chapped red cheeks, copper-auburn hair tied back, wearing a crimson neoprene diving drysuit and olive-drab canvas parka, catches a heavy nylon mooring line. Elena Ward leans over the boat gunwale in yellow slicker. Leo stands on the forward deck, vigilant. Moody northern wilderness atmosphere, diffused cold morning fog, rich damp wood and rusted iron details. Character continuity anchor for Leo: Messy dark hair, expressive eyes, athletic build; Worn gray hoodie, dark jeans, canvas sneakers.",
+      "audio_prompt": "Gentle hollow bump of boat bumper against timber dock, squeak of taut wet mooring rope on iron cleat, loon call echoing across the misty bay, quiet idle hum of the boat's auxiliary generator.",
+      "continuity_notes": "First appearance of Nora Lindqvist; established location on Isle Royale's Rock Harbor outpost."
+    },
+    {
+      "scene_number": 5,
+      "duration_seconds": 8,
+      "location": "Rock Harbor Hydro-Acoustic Station",
+      "characters": [
+        "Silas Finch",
+        "Nora Lindqvist",
+        "Mira",
+        "Tarek"
+      ],
+      "action": "Silas Finch spreads an 1893 linen nautical survey across a zinc workbench beneath Nora Lindqvist's flickering monochrome CRT monitors, which display rhythmic bio-mechanical pulses swarming around a submerged iron dome symbol 700 feet deep.",
+      "dialogue": [
+        {
+          "character": "Silas Finch",
+          "line": "Look here—the Guild's 1893 pneumatic bell! Anchored directly into the subterranean fissure!"
+        },
+        {
+          "character": "Tarek",
+          "line": "The Weaver reclamation pods have already begun burrowing into the seal's hydrostatic casing."
+        }
+      ],
+      "camera": "Close-up slow tilt from the faded 1893 hand-drafted linen blueprint with brass surveyor weights up to the green phosphor CRT sonar screen pinging violently.",
+      "visual_prompt": "Cinematic 3D animation style. An austere mid-century research laboratory inside an insulated pine cabin. Silas Finch, 56, gaunt surveyor with wild gray beard and brass theodolite spectacles, points an ink-stained finger at an intricate blueprint of an underwater brass lock chamber. Nora Lindqvist leans over the console, tracking pulsating sonar returns. Mira, in teal trench coat, compares the blueprint notes in her open archive notebook. Tarek, 29, lean with bioluminescent cyan lines along his jawline and charcoal tunic, watches the pulsing screen with dark indigo eyes. Gritty historical-scientific fusion aesthetic, moody green CRT glow. Character continuity anchor for Tarek: Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.; Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs..",
+      "audio_prompt": "Rhythmic high-pitched sonar pings echoing at 1.5-second intervals, crackle of static over radio monitors, rustling of brittle linen paper, Tarek's soft acoustic-harmonic vocal undertone.",
+      "continuity_notes": "Silas Finch references the 1893 Anchor Guild historical foundation; Tarek's Weaver knowledge confirms enemy activity at the deep trench site."
+    },
+    {
+      "scene_number": 6,
+      "duration_seconds": 9,
+      "location": "Submersible Wet Berth, Rock Harbor",
+      "characters": [
+        "Leo",
+        "Orin",
+        "Nora Lindqvist"
+      ],
+      "action": "Nora Lindqvist swings open the heavy reinforced hatch of the vintage deep-dive research submersible 'Nokomis', while Leo and Orin step onto the steel gantry carrying the sixth keystone containment cylinder as an ominous deep seismic shockwave ripples the water beneath them.",
+      "dialogue": [
+        {
+          "character": "Nora Lindqvist",
+          "line": "The Nokomis wasn't built for combat, but she can dive seven hundred feet into black ice without cracking."
+        },
+        {
+          "character": "Leo",
+          "line": "Then let's get down there before Weaver Prime turns the cradle inside out."
+        }
+      ],
+      "camera": "Low-angle medium tracking shot following Leo and Orin as they cross the rusted metal gantry, looking up at the thick round acrylic viewport of the yellow spherical submersible while the black water below heaves with bubbles.",
+      "visual_prompt": "Cinematic 3D animation style. An industrial boathouse with an open water slip leading to Lake Superior. Suspended by heavy steel hoist cables is the 'Nokomis', a rugged, canary-yellow vintage deep-sea research submersible with twin manipulator arms and high-intensity quartz floodlamps. Nora Lindqvist stands on the upper boarding collar in her crimson drysuit, holding open the thick titanium hatch. Leo, in his gray hoodie with sleeves rolled up, grips the glowing bronze-and-emerald keystone case. Orin, cloak draped back, keeps one hand on his brass astrolabe. Below the gantry, dark freezing water churns with ominous purple luminescent bubbles rising from the depths. Atmospheric, suspenseful lighting. Character continuity anchor for Nora Lindqvist: Tall, athletic build, pale skin with wind-chapped red cheeks, tied-back copper-auburn hair in a practical knot, and keen gray-green eyes.; Crimson heavy-duty neoprene technical diving drysuit beneath an olive-drab National Park Service insulated canvas parka, slip-resistant waterproof deck boots..",
+      "audio_prompt": "Heavy metal clanking of boots on wet diamond-plate gantry, deep hydraulic whir of the submersible hoist crane, menacing underwater resonant rumble vibrating the timber slip, bubbling water churn.",
+      "continuity_notes": "Leads directly to Episode 37's deep-water plunge into the Siskiwit Trench to secure the sixth keystone."
+    }
+  ],
+  "ending_hook": "As the Nokomis reaches the lightless 700-foot floor of the Siskiwit Trench, its exterior floodlights illuminate the massive 1893 Guild pneumatic bell—just as three bio-mechanical Weaver burrowers rupture the iron pressure collar, unleashing an explosive decompression vortex that sucks the fragile yellow submarine straight toward the shearing rift.",
+  "next_episode_seeds": [],
+  "memory_update": {
+    "world_state": {
+      "current_location": "Rock Harbor Submersible Outpost, Isle Royale, Lake Superior",
+      "portal_status": "Five keystone nodes locked and synchronized (Dearborn, Calumet, Mackinac, Soo bypass, Keweenaw). Sixth node located in the 700-foot deep Siskiwit Trench; seventh node confirmed at Bruce Peninsula.",
+      "environmental_features": "Lake Superior is subject to subterranean acoustic shockwaves; Weaver Prime has dropped secondary bio-reclamation pods into the Siskiwit Trench."
+    },
+    "characters": [
+      {
+        "name": "Leo",
+        "age": 24,
+        "appearance": "Messy dark hair, expressive eyes, athletic build",
+        "clothing": "Worn gray hoodie, dark jeans, canvas sneakers",
+        "voice": "Casual, grounded, increasingly bewildered",
+        "personality": "Inquisitive, reluctant hero, quick to react",
+        "distinctive_prop": "Cracked porcelain coffee mug fragments in his apartment",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Mira",
+        "age": 26,
+        "appearance": "Sharp amber eyes, tied-back dark hair, focused expression",
+        "clothing": "Teal trench coat over practical urban wear",
+        "voice": "Analytical, sharp, knowledgeable",
+        "personality": "Cautious scholar, resourceful, protective",
+        "distinctive_prop": "Leather-bound archive notebook",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Orin",
+        "age": 40,
+        "appearance": "Weathered skin, short silver hair, rugged traveler's build",
+        "clothing": "Heavy leather traveler's cloak, reinforced boots",
+        "voice": "Gravelly, urgent, authoritative",
+        "personality": "Pragmatic survivalist, secretive, mission-driven",
+        "distinctive_prop": "Brass astrolabe that manipulates dimensional tethers",
+        "first_seen_episode": 2
+      },
+      {
+        "name": "Kaelen",
+        "age": 22,
+        "appearance": "Lean athletic build, copper skin, cropped black hair, brass flight goggles",
+        "clothing": "Patched chitin-plated flight duster, dark utility trousers",
+        "voice": "Brisk, irreverent, sharp-tongued",
+        "personality": "Street-smart scavenger, opportunistic, cautious ally",
+        "distinctive_prop": "Magnetic grapple gauntlet with glowing green induction coils",
+        "first_seen_episode": 3
+      },
+      {
+        "name": "A small",
+        "first_seen_episode": 5,
+        "appearance": "rusted open-air transit car carrying Leo, Mira, Orin, and Kaelen along a single suspended rail"
+      },
+      {
+        "name": "Varn",
+        "age": 45,
+        "appearance": "Massive brute, scarred ceramic jaw plate, heavy-set frame",
+        "clothing": "Heavy iron-plated Cartel work vest, reinforced utility belt",
+        "voice": "Gruff, commanding, menacing",
+        "personality": "Ruthless enforcer, territorial, greedy",
+        "distinctive_prop": "Hydraulic metal arm servos and shock-pike",
+        "first_seen_episode": 6
+      },
+      {
+        "name": "Archivist Selas",
+        "age": 62,
+        "appearance": "Gaunt, pale skin, white cropped hair, milky blind eyes fitted with brass monocular magnifying lenses and an external brass lumbar spine harness.",
+        "clothing": "Heavy leaded burgundy velvet robes with Cartel insignias and reinforced brass shoulder braces.",
+        "voice": "Hoarse, rattling whisper carrying an arrogant scholarly cadence.",
+        "personality": "Calculating, possessive, fanatical guardian of interdimensional contraband.",
+        "distinctive_prop": "Motorized brass lumbar spine harness with articulated caliper clamps.",
+        "first_seen_episode": 7
+      },
+      {
+        "name": "Tarek",
+        "age": 29,
+        "appearance": "Lean, agile build, iridescent pale skin with bioluminescent cyan geometric resonance lines along his jawline and throat, short silver-blue parted hair, intense dark indigo eyes.",
+        "clothing": "Asymmetrical silver pauldron over a charcoal silk tuning tunic, reinforced leather leg wraps, dual sheath harness across ribs.",
+        "voice": "Precise, resonant, soft-spoken with an acoustic harmonic undertone.",
+        "personality": "Calculating defector, pragmatic, observant, driven by an urgent desire to prevent Weaver Prime's planetary harvesting.",
+        "distinctive_prop": "Dual-pronged acoustic tuning daggers that generate directional vibrational frequencies.",
+        "first_seen_episode": 13
+      },
+      {
+        "name": "Cidra Vance",
+        "age": 38,
+        "appearance": "Broad-shouldered, warm brown skin, braided dark hair tied back in a red bandana, grease-smudged cheeks, keen calculating eyes.",
+        "clothing": "Hi-vis orange CTA work jacket patched with Vaelen chitin weave, heavy insulated cargo pants, steel-toed boots.",
+        "voice": "Raspy, dry Midwestern cadence, deadpan and unflinching.",
+        "personality": "Resilient, pragmatic mechanic, deeply skeptical of dimensional magic, fiercely protective of subterranean survival infrastructure.",
+        "distinctive_prop": "Customized pneumatic torque wrench with a luminous amber pressure gauge.",
+        "first_seen_episode": 14
+      },
+      {
+        "name": "Hector Cruz",
+        "age": 44,
+        "appearance": "Stocky, weathered Latino man with close-trimmed salt-and-pepper beard, intense dark eyes, and soot-streaked forehead.",
+        "clothing": "Heavy navy CTA transit supervisor insulated jumpsuit, scuffed high-visibility yellow harness, battered white safety hardhat.",
+        "voice": "Gravelly Chicago South Side accent, sharp, urgent, and practical.",
+        "personality": "Stubborn, duty-bound transit veteran who refuses to abandon his post even when dimensional invaders swarm the rails.",
+        "distinctive_prop": "Industrial steel bypass crowbar wrapped in yellow electrical insulation tape.",
+        "first_seen_episode": 16
+      },
+      {
+        "name": "Captain Angela Reyes",
+        "age": 42,
+        "appearance": "Athletic, sharp-featured Latina woman with close-cropped black hair, a jagged superficial scar across her left cheekbone, and piercing hazel eyes.",
+        "clothing": "Tactical high-collar ballistic vest over a dark navy Chicago Police Department uniform shirt, reinforced utility trousers, heavy tactical combat boots.",
+        "voice": "Crisp, commanding, gravelly urban cadence conditioned by decades of emergency command.",
+        "personality": "Pragmatic, fiercely protective of civilians, quick to adapt to unprecedented threats, skeptical yet decisive under fire.",
+        "distinctive_prop": "Scratched brass CPD Captain star shield (Badge #104) pinned to her tactical vest and an emergency tactical command radio.",
+        "first_seen_episode": 17
+      },
+      {
+        "name": "Frank Kowalski",
+        "age": 54,
+        "appearance": "Broad-shouldered, barrel-chested man with a thick salt-and-pepper mustache, tired gray eyes behind wire-rim safety glasses, and oil-stained work-worn hands.",
+        "clothing": "Soiled high-visibility lime-yellow Department of Water Management coveralls over a heavy gray thermal flannel, battered steel-toed rubber work boots, and an industrial hard hat equipped with a halogen headlamp.",
+        "voice": "Deep, rumbling Chicago accent, raspy from years in industrial pump facilities, blunt and unflappable under pressure.",
+        "personality": "Gruff, dedicated civil engineer, stubborn guardian of municipal infrastructure who treats Chicago's freshwater supply like sacred ground.",
+        "distinctive_prop": "Heavy brass valve wrench attached to a leather tether and a marine-grade orange emergency flare gun.",
+        "first_seen_episode": 19
+      },
+      {
+        "name": "Overseer Malakor",
+        "age": 140,
+        "appearance": "Seven-foot-tall gaunt humanoid Weaver officer with pale slate-gray chitinous facial plates and four narrow glowing amber optical lenses.",
+        "clothing": "Segmented iridescent chitin breastplate interlinked with translucent flexible conduits filled with glowing cyan coolant, dark fibrous battle kilt.",
+        "voice": "Resonant, layered mechanical rasp carrying cold aristocratic disdain.",
+        "personality": "Arrogant, fanatical Weaver engineer who views planetary ecosystems purely as fuel reserves.",
+        "distinctive_prop": "Three-pronged bio-resonance glaive that channels violet kinetic energy.",
+        "first_seen_episode": 21
+      },
+      {
+        "name": "Sergeant Daniel Miller",
+        "age": 48,
+        "appearance": "Weathered, square-jawed man with short-cropped iron-gray hair, wind-burned ruddy skin, and vigilant pale blue eyes.",
+        "clothing": "High-visibility foul-weather float coat over Chicago Police Marine Unit tactical gear, heavy waterproof gloves, and non-slip marine deck boots.",
+        "voice": "Loud, resonant, maritime bark honed over screaming diesel engines and rough water.",
+        "personality": "Stalwart, disciplined rescue specialist, fiercely protective of shoreline safety and unyielding in rough waters.",
+        "distinctive_prop": "High-intensity remote searchlight controller and tactical marine distress beacon.",
+        "first_seen_episode": 22
+      },
+      {
+        "name": "Silas Finch",
+        "age": 56,
+        "appearance": "Gaunt, sharp-jawed man with weathered skin, intense pale gray eyes behind thick round brass surveyor spectacles, and a wild iron-gray beard flecked with machine grease.",
+        "clothing": "Patched tweed vest reinforced with antique brass counterweight pulleys, heavy canvas surveyor trousers, high-traction leather work boots, and a cross-chest leather drafting satchel.",
+        "voice": "Cracked, rapid-fire Midwestern scholar's rasp, laced with dry historical humor and urgent conviction.",
+        "personality": "Obsessive subterranean historian, eccentric cartographer, fiercely committed to maintaining the clandestine 1893 Anchor Guild seals.",
+        "distinctive_prop": "Brass-cased optical surveyor's theodolite and an original 1893 linen blueprint of Chicago's subterranean anchor network.",
+        "first_seen_episode": 26
+      },
+      {
+        "name": "Elena Ward",
+        "age": 34,
+        "appearance": "Athletic build, olive skin, sharp intelligent hazel eyes, dark brown hair gathered in a tight work bun beneath an industrial hardhat, oil smudge across right jaw.",
+        "clothing": "High-visibility maritime yellow heavy-duty rain slicker over dark industrial denim coveralls, steel-toed rubber maritime dock boots, heavy utility belt with sensor monitors.",
+        "voice": "Direct, authoritative Great Lakes maritime cadence, clipped and calm under emergency conditions.",
+        "personality": "Pragmatic port engineer and hydro-infrastructure specialist who knows every conduit, dock, and shipping lane across southern Lake Michigan.",
+        "distinctive_prop": "Handheld ultrasonic river-bed depth sonar scanner with an illuminated monochrome green cathode-ray display.",
+        "first_seen_episode": 28
+      },
+      {
+        "name": "Captain Reyes",
+        "first_seen_episode": 29
+      },
+      {
+        "name": "Sergeant Miller",
+        "first_seen_episode": 29
+      },
+      {
+        "name": "Douglas Chen",
+        "age": 50,
+        "appearance": "Broad-shouldered, weathered Chinese-American maritime keeper with close-shorn salt-and-pepper hair, keen calculating dark eyes, and a neat silver goatee.",
+        "clothing": "Heavy navy-blue Great Lakes maritime insulated flotation parka with reflective silver safety chevrons, thermal work gloves, and waterproof deck boots.",
+        "voice": "Deep, calm, raspy Great Lakes maritime cadence seasoned by decades of radio operations and icebreaking.",
+        "personality": "Stoic, duty-bound keeper of northern waterways, unshakeable in crises, deeply familiar with Lake Superior's sub-surface acoustic anomalies.",
+        "distinctive_prop": "Handheld vintage brass-cased marine aneroid barometer and military-grade long-range VHF emergency transceiver.",
+        "first_seen_episode": 32
+      },
+      {
+        "name": "Nora Lindqvist",
+        "age": 31,
+        "appearance": "Tall, athletic build, pale skin with wind-chapped red cheeks, tied-back copper-auburn hair in a practical knot, and keen gray-green eyes.",
+        "clothing": "Crimson heavy-duty neoprene technical diving drysuit beneath an olive-drab National Park Service insulated canvas parka, slip-resistant waterproof deck boots.",
+        "voice": "Measured, crisp Northwoods cadence, unflinching and precise under extreme cold-water operational stress.",
+        "personality": "Methodical acoustic scientist and deep-water submersible operator; fiercely protective of Lake Superior's sub-surface ecology and unawed by bizarre phenomena.",
+        "distinctive_prop": "Handheld hydro-acoustic sonobuoy receiver with analog brass dial gauges and an amber frequency display.",
+        "first_seen_episode": 36
+      }
+    ],
+    "open_mysteries": [
+      {
+        "mystery_id": "m1",
+        "description": "What caused the glass pavement in Chicago to bleed magical resonance into Leo's apartment, and why is the astrolabe calibrated specifically to Dearborn Street?"
+      },
+      {
+        "mystery_id": "m2",
+        "description": "Can the party destroy or deactivate the remaining Weaver resonance spires across Chicago before orbital dreadnoughts completely harvest Earth's dimensional anchor?"
+      },
+      {
+        "mystery_id": "m15",
+        "description": "Can the crew reach the newly revealed final two keystones—the Isle Royale deep trench and the Bruce Peninsula master terminal—before Weaver Prime deploys ground reclamation legions?"
+      },
+      {
+        "mystery_id": "m17",
+        "description": "What secondary payload is Weaver Prime's crippled dreadnought preparing to drop now that its orbital kinetic lance is shattered?"
+      },
+      {
+        "mystery_id": "m18",
+        "description": "How will the 1893 pneumatic diving bell at the bottom of the 700-foot Siskiwit Trench withstand the pressure once Weaver bio-burrowers breach its hydrostatic shielding?"
+      }
+    ],
+    "important_events": [
+      {
+        "event_id": "e69",
+        "description": "Elena Ward, Cidra Vance, and Frank Kowalski successfully refloated the grounded patrol boat from the Keweenaw shoreline using copper-infused engine harmonics."
+      },
+      {
+        "event_id": "e70",
+        "description": "Weaver Prime deployed three secondary reclamation drop-pods into Lake Superior targeting the Siskiwit Trench off Isle Royale."
+      },
+      {
+        "event_id": "e71",
+        "description": "The crew reached Rock Harbor on Isle Royale and allied with acoustic researcher Nora Lindqvist."
+      },
+      {
+        "event_id": "e72",
+        "description": "Leo, Orin, and Nora boarded the deep-dive research submersible Nokomis to descend 700 feet into the Siskiwit Trench and secure the sixth keystone."
+      }
+    ],
+    "continuity_rules": [
+      "Keep recurring character identities, visual traits, and props consistent across all scenes.",
+      "Five of seven keystones are permanently locked and synchronized (Dearborn, Calumet, Mackinac, Soo, Keweenaw).",
+      "Weaver Prime's dreadnought kinetic drill lance remains shattered, but atmospheric bio-reclamation pods are active in Lake Superior.",
+      "The sixth keystone vault is located 700 feet beneath the surface in the Siskiwit Trench off Isle Royale inside an 1893 Anchor Guild pneumatic bell.",
+      "The research submersible Nokomis has limited dive endurance and no heavy military armament."
+    ],
+    "recent_episode_summaries": [
+      "Episode 34: As Weaver Prime's orbital kinetic drill batters the ancient copper bedrock of Lake Superior's Keweenaw Peninsula, Elena Ward navigates the supercharged patrol boat through violent seismic swells. Silas Finch and Mira pinpoint the fifth keystone vault inside the historic Cliff Mine adit, while Leo, Captain Reyes, and Sergeant Miller prepare to beach the vessel and drive the anchor home before the collapsing chamber permanently seals.",
+      "Episode 35: Under intense orbital bombardment from Weaver Prime's dreadnought, Elena Ward beaches the patrol boat along Lake Superior's Keweenaw shoreline. While Captain Reyes and the defensive team repel burrower drones in the historic Cliff Mine adit, Leo, Orin, and Silas Finch reach the Great Native Copper Cavern to seat the fifth keystone into an 1893 Anchor Guild cradle. When the dreadnought's kinetic lance pierces the cavern ceiling, the native copper vein grounds the catastrophic energy and unleashes a massive planetary counter-pulse into low orbit, shattering the dreadnought's lance and projecting holographic coordinates to the final two keystones at Isle Royale and Bruce Peninsula.",
+      "Episode 36: Refloating their grounded patrol boat from the Keweenaw basalt with copper-charged engine pulses, Elena Ward and Douglas Chen pilot the crew across Lake Superior while dodging three descending Weaver reclamation pods. Arriving at Isle Royale's foggy Rock Harbor station, they join forces with acoustic researcher Nora Lindqvist. Confirming that Weaver bio-burrowers are penetrating the submerged 1893 Anchor Guild diving bell 700 feet down in the Siskiwit Trench, Leo, Orin, and Nora board the vintage deep-dive submersible Nokomis to race into the abyss.",
+      "Episode 36: Triggered by the planetary counter-pulse that crippled Weaver Prime's kinetic lance, the crew refloats their grounded patrol boat from the Keweenaw shelf and races across misty Lake Superior while evading atmospheric drop-pods. Reaching Isle Royale's fog-cloaked Rock Harbor station, they ally with acoustic researcher Nora Lindqvist and discover Weaver reclamation burrowers actively dismantling an 1893 Anchor Guild diving bell 700 feet below in the Siskiwit Trench. Facing immediate catastrophic structural collapse, Leo, Orin, and Nora seal themselves within the vintage submersible Nokomis and plunge into the freezing black abyss to secure the sixth keystone."
+    ]
+  },
+  "generation_model": "gemini-3.7-flash"
+}
